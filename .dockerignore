@@ -1,0 +1,53 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.so
+*.pyo
+*.pyd
+*.log
+
+# Jupyter notebooks
+*.ipynb
+
+# Hidden files/folders
+.* 
+!.dockerignore
+!.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# VEP data cache (large)
+*.vep
+vep_cache/
+ensembl-vep-release-*/.vep/
+
+# Datasets
+data/*.fastq
+data/*.bam
+data/*.sam
+data/*.fasta
+data/*.vcf
+data/*.gz
+
+# Results (optional if you're regenerating them)
+results/
+diff_results/
+vcf_results/
+cnv_results/
+enrichment_results/
+grn_results/
+figures/
+*.h5ad
+final_report.html
+
+# Python virtual environment
+.venv/
+env/
+venv/

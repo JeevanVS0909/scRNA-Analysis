@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>scRNA-seq AI Pipeline Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    img { max-width: 600px; margin-bottom: 10px; display: block; }
+    h1, h2, h3 { color: #2c3e50; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+    th, td { border: 1px solid #ccc; padding: 6px; text-align: left; }
+    th { background-color: #f4f4f4; }
+    p.description { font-size: 14px; margin-bottom: 20px; color: #555; }
+  </style>
+</head>
+<body>
+
+<h1>scRNA-seq Analysis Report</h1>
+<p><strong>Generated:</strong> {{ timestamp }}</p>
+
+<h2>Clustering & UMAP</h2>
+<img src="figures/umap.png" alt="UMAP Clustering">
+<p class="description">This UMAP plot visualizes clusters of cells based on transcriptomic similarity. Each dot represents a single cell, colored by its assigned cluster.</p>
+
+<h2>Top Marker Genes</h2>
+<img src="figures/rank_genes_groups_leiden_markers.png" alt="Top Marker Genes">
+<p class="description">The plot shows the top marker genes for each cluster based on differential expression analysis, highlighting genes that are most characteristic of each group.</p>
+
+<h2>Copy Number Variation (CNV) Simulation</h2>
+<img src="figures/umap_cnv_profiles.png" alt="CNV UMAP">
+<p class="description">UMAP projection illustrating simulated CNV profiles across cells. Variations in color represent different inferred CNV patterns across the dataset.</p>
+
+<h2>Pseudotime Analysis</h2>
+<img src="figures/umap_pseudotime.png" alt="Pseudotime">
+<p class="description">This plot illustrates the pseudotime trajectory, indicating the progression of cells through a dynamic biological process, such as differentiation or disease progression.</p>
+
+<h2>EMT Score</h2>
+<img src="figures/umap_emt_score.png" alt="EMT Score">
+<p class="description">UMAP colored by epithelial-mesenchymal transition (EMT) scores, providing insights into cell state transitions relevant to metastasis and tumor progression.</p>
+
+<h2>Breast Cancer Subtypes</h2>
+<img src="figures/umap_subtypes.png" alt="Subtype Classification">
+<p class="description">Cells are colored according to their predicted breast cancer subtype (e.g., Luminal A/B, HER2-enriched, Basal-like), aiding in clinical subtype classification.</p>
+
+<h2>Top Genes per Cluster</h2>
+<table>
+  <tr><th>Cluster</th><th>Top Gene</th></tr>
+  {% for cl, gene in genes.items() %}
+  <tr><td>{{ cl }}</td><td>{{ gene }}</td></tr>
+  {% endfor %}
+</table>
+
+<h2>Pathway Enrichment</h2>
+{% for cl, df in enrichment.items() %}
+<h3>Cluster {{ cl }}</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  {% for _, r in df.head(5).iterrows() %}
+  <tr>
+    <td>{{ r['Term'] }}</td>
+    <td>{{ r['Adjusted P-value'] }}</td>
+    <td>{{ r['Genes'] }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endfor %}
+
+<h2>Gene Regulatory Network</h2>
+<p>The inferred GRN edge list has been saved to <code>grn_results/grn_edges.csv</code>, detailing regulatory interactions between transcription factors and their target genes.</p>
+
+<p><strong>Final Data:</strong> See <code>results/</code> folder for CSV exports.</p>
+
+</body>
+</html>

@@ -1,0 +1,8103 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>scRNA-seq AI Pipeline Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    img { max-width: 600px; margin-bottom: 10px; display: block; }
+    h1, h2, h3 { color: #2c3e50; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+    th, td { border: 1px solid #ccc; padding: 6px; text-align: left; }
+    th { background-color: #f4f4f4; }
+    p.description { font-size: 14px; margin-bottom: 20px; color: #555; }
+  </style>
+</head>
+<body>
+
+<h1>scRNA-seq Analysis Report</h1>
+<p><strong>Generated:</strong> 2025-07-15 11:20:41</p>
+
+<h2>Clustering & UMAP</h2>
+<img src="figures/umap.png" alt="UMAP Clustering">
+<p class="description">This UMAP plot visualizes clusters of cells based on transcriptomic similarity. Each dot represents a single cell, colored by its assigned cluster.</p>
+
+<h2>Top Marker Genes</h2>
+<img src="figures/rank_genes_groups_leiden_markers.png" alt="Top Marker Genes">
+<p class="description">The plot shows the top marker genes for each cluster based on differential expression analysis, highlighting genes that are most characteristic of each group.</p>
+
+<h2>Copy Number Variation (CNV) Simulation</h2>
+<img src="figures/umap_cnv_profiles.png" alt="CNV UMAP">
+<p class="description">UMAP projection illustrating simulated CNV profiles across cells. Variations in color represent different inferred CNV patterns across the dataset.</p>
+
+<h2>Pseudotime Analysis</h2>
+<img src="figures/umap_pseudotime.png" alt="Pseudotime">
+<p class="description">This plot illustrates the pseudotime trajectory, indicating the progression of cells through a dynamic biological process, such as differentiation or disease progression.</p>
+
+<h2>EMT Score</h2>
+<img src="figures/umap_emt_score.png" alt="EMT Score">
+<p class="description">UMAP colored by epithelial-mesenchymal transition (EMT) scores, providing insights into cell state transitions relevant to metastasis and tumor progression.</p>
+
+<h2>Breast Cancer Subtypes</h2>
+<img src="figures/umap_subtypes.png" alt="Subtype Classification">
+<p class="description">Cells are colored according to their predicted breast cancer subtype (e.g., Luminal A/B, HER2-enriched, Basal-like), aiding in clinical subtype classification.</p>
+
+<h2>Top Genes per Cluster</h2>
+<table>
+  <tr><th>Cluster</th><th>Top Gene</th></tr>
+  
+  <tr><td>0</td><td>CPB1</td></tr>
+  
+  <tr><td>1</td><td>CFB</td></tr>
+  
+  <tr><td>2</td><td>LINC02224</td></tr>
+  
+  <tr><td>3</td><td>H2AFJ</td></tr>
+  
+  <tr><td>4</td><td>ABHD2</td></tr>
+  
+  <tr><td>5</td><td>PVALB</td></tr>
+  
+  <tr><td>6</td><td>ERLIN2</td></tr>
+  
+  <tr><td>7</td><td>BAMBI</td></tr>
+  
+  <tr><td>8</td><td>TNFSF10</td></tr>
+  
+  <tr><td>9</td><td>TAP1</td></tr>
+  
+  <tr><td>10</td><td>TBC1D9</td></tr>
+  
+  <tr><td>11</td><td>FCGR3B</td></tr>
+  
+  <tr><td>12</td><td>SCD</td></tr>
+  
+  <tr><td>13</td><td>KLHDC7B</td></tr>
+  
+  <tr><td>14</td><td>UGCG</td></tr>
+  
+  <tr><td>15</td><td>TFF3</td></tr>
+  
+  <tr><td>16</td><td>EXOC2</td></tr>
+  
+  <tr><td>17</td><td>SCUBE3</td></tr>
+  
+  <tr><td>18</td><td>IFT122</td></tr>
+  
+  <tr><td>19</td><td>FCGRT</td></tr>
+  
+  <tr><td>20</td><td>SCGB1D2</td></tr>
+  
+  <tr><td>21</td><td>REPS2</td></tr>
+  
+  <tr><td>22</td><td>CSTA</td></tr>
+  
+  <tr><td>23</td><td>COLEC12</td></tr>
+  
+  <tr><td>24</td><td>SCGB2A2</td></tr>
+  
+  <tr><td>25</td><td>APOC1</td></tr>
+  
+  <tr><td>26</td><td>TCIM</td></tr>
+  
+  <tr><td>27</td><td>AC093001.1</td></tr>
+  
+  <tr><td>28</td><td>PHEX</td></tr>
+  
+  <tr><td>29</td><td>FAM234B</td></tr>
+  
+  <tr><td>30</td><td>IFITM1</td></tr>
+  
+  <tr><td>31</td><td>HK2</td></tr>
+  
+  <tr><td>32</td><td>NELL2</td></tr>
+  
+  <tr><td>33</td><td>MESP1</td></tr>
+  
+  <tr><td>34</td><td>GBP4</td></tr>
+  
+  <tr><td>35</td><td>IFIT1</td></tr>
+  
+  <tr><td>36</td><td>CXCL9</td></tr>
+  
+  <tr><td>37</td><td>CGA</td></tr>
+  
+  <tr><td>38</td><td>CTPS2</td></tr>
+  
+  <tr><td>39</td><td>HLA-DRA</td></tr>
+  
+  <tr><td>40</td><td>SLC39A6</td></tr>
+  
+  <tr><td>41</td><td>ACADSB</td></tr>
+  
+  <tr><td>42</td><td>LYZ</td></tr>
+  
+  <tr><td>43</td><td>STS</td></tr>
+  
+  <tr><td>44</td><td>ISG15</td></tr>
+  
+  <tr><td>45</td><td>APOL1</td></tr>
+  
+  <tr><td>46</td><td>HLA-DQA1</td></tr>
+  
+  <tr><td>47</td><td>AC026355.2</td></tr>
+  
+  <tr><td>48</td><td>HLA-DPA1</td></tr>
+  
+  <tr><td>49</td><td>ARHGAP32</td></tr>
+  
+  <tr><td>50</td><td>COL2A1</td></tr>
+  
+  <tr><td>51</td><td>UBD</td></tr>
+  
+  <tr><td>52</td><td>DYNC1LI1</td></tr>
+  
+  <tr><td>53</td><td>HLA-DQB1</td></tr>
+  
+  <tr><td>54</td><td>IER3</td></tr>
+  
+  <tr><td>55</td><td>SECTM1</td></tr>
+  
+  <tr><td>56</td><td>ST8SIA6-AS1</td></tr>
+  
+  <tr><td>57</td><td>XAF1</td></tr>
+  
+  <tr><td>58</td><td>WARS</td></tr>
+  
+  <tr><td>59</td><td>ASCL1</td></tr>
+  
+  <tr><td>60</td><td>HEBP1</td></tr>
+  
+  <tr><td>61</td><td>ACP5</td></tr>
+  
+  <tr><td>62</td><td>NPY1R</td></tr>
+  
+  <tr><td>63</td><td>HLA-DRB5</td></tr>
+  
+  <tr><td>64</td><td>ZNF703</td></tr>
+  
+  <tr><td>65</td><td>NDP</td></tr>
+  
+  <tr><td>66</td><td>CTSH</td></tr>
+  
+  <tr><td>67</td><td>XAB2</td></tr>
+  
+  <tr><td>68</td><td>LIN7A</td></tr>
+  
+  <tr><td>69</td><td>AFP</td></tr>
+  
+  <tr><td>70</td><td>LTF</td></tr>
+  
+  <tr><td>71</td><td>AL035661.1</td></tr>
+  
+  <tr><td>72</td><td>CST5</td></tr>
+  
+  <tr><td>73</td><td>MAPK8IP2</td></tr>
+  
+  <tr><td>74</td><td>AUTS2</td></tr>
+  
+  <tr><td>75</td><td>FCGR3A</td></tr>
+  
+  <tr><td>76</td><td>HLA-DRB1</td></tr>
+  
+  <tr><td>77</td><td>IFIT3</td></tr>
+  
+  <tr><td>78</td><td>C17orf49</td></tr>
+  
+  <tr><td>79</td><td>C1QB</td></tr>
+  
+  <tr><td>80</td><td>MTSS1</td></tr>
+  
+  <tr><td>81</td><td>HSPA6</td></tr>
+  
+  <tr><td>82</td><td>MYH10</td></tr>
+  
+  <tr><td>83</td><td>GBP2</td></tr>
+  
+  <tr><td>84</td><td>GSTZ1</td></tr>
+  
+  <tr><td>85</td><td>NLRC5</td></tr>
+  
+  <tr><td>86</td><td>ISG20</td></tr>
+  
+  <tr><td>87</td><td>CNNM3</td></tr>
+  
+  <tr><td>88</td><td>PTPRN2</td></tr>
+  
+  <tr><td>89</td><td>TCEAL4</td></tr>
+  
+  <tr><td>90</td><td>HLA-DPB1</td></tr>
+  
+  <tr><td>91</td><td>CXCL10</td></tr>
+  
+  <tr><td>92</td><td>SERPINA5</td></tr>
+  
+  <tr><td>93</td><td>ATP2A3</td></tr>
+  
+  <tr><td>94</td><td>IFI30</td></tr>
+  
+  <tr><td>95</td><td>AC103760.1</td></tr>
+  
+  <tr><td>96</td><td>TMEM150A</td></tr>
+  
+  <tr><td>97</td><td>HLA-DMB</td></tr>
+  
+  <tr><td>98</td><td>IDO1</td></tr>
+  
+  <tr><td>99</td><td>SERHL2</td></tr>
+  
+  <tr><td>100</td><td>TUBB3</td></tr>
+  
+  <tr><td>101</td><td>CAPG</td></tr>
+  
+  <tr><td>102</td><td>ADCY5</td></tr>
+  
+  <tr><td>103</td><td>FCER1G</td></tr>
+  
+  <tr><td>104</td><td>C1QC</td></tr>
+  
+  <tr><td>105</td><td>ADORA2A</td></tr>
+  
+  <tr><td>106</td><td>C2</td></tr>
+  
+  <tr><td>107</td><td>HLA-DMA</td></tr>
+  
+  <tr><td>108</td><td>RING1</td></tr>
+  
+  <tr><td>109</td><td>FCGR2A</td></tr>
+  
+  <tr><td>110</td><td>VAMP5</td></tr>
+  
+  <tr><td>111</td><td>RBM20</td></tr>
+  
+  <tr><td>112</td><td>CALHM6</td></tr>
+  
+  <tr><td>113</td><td>VARS</td></tr>
+  
+  <tr><td>114</td><td>TFF1</td></tr>
+  
+  <tr><td>115</td><td>CACNA1H</td></tr>
+  
+  <tr><td>116</td><td>RAMP2</td></tr>
+  
+  <tr><td>117</td><td>DHRS3</td></tr>
+  
+  <tr><td>118</td><td>PTPN6</td></tr>
+  
+  <tr><td>119</td><td>INO80B</td></tr>
+  
+  <tr><td>120</td><td>TBX1</td></tr>
+  
+  <tr><td>121</td><td>HLA-DQA2</td></tr>
+  
+  <tr><td>122</td><td>GBP5</td></tr>
+  
+  <tr><td>123</td><td>GHDC</td></tr>
+  
+  <tr><td>124</td><td>SEMA6B</td></tr>
+  
+  <tr><td>125</td><td>NFKBIE</td></tr>
+  
+  <tr><td>126</td><td>IFIT2</td></tr>
+  
+  <tr><td>127</td><td>GBP1</td></tr>
+  
+  <tr><td>128</td><td>ZFPM1</td></tr>
+  
+  <tr><td>129</td><td>SERPINA3</td></tr>
+  
+  <tr><td>130</td><td>TP53I3</td></tr>
+  
+  <tr><td>131</td><td>GADD45G</td></tr>
+  
+  <tr><td>132</td><td>BTN3A1</td></tr>
+  
+  <tr><td>133</td><td>MAN2B1</td></tr>
+  
+  <tr><td>134</td><td>CTSS</td></tr>
+  
+  <tr><td>135</td><td>TBX2-AS1</td></tr>
+  
+  <tr><td>136</td><td>ADGRE5</td></tr>
+  
+  <tr><td>137</td><td>NKG7</td></tr>
+  
+  <tr><td>138</td><td>SCO2</td></tr>
+  
+  <tr><td>139</td><td>LIPA</td></tr>
+  
+  <tr><td>140</td><td>CTSC</td></tr>
+  
+  <tr><td>141</td><td>LRRC73</td></tr>
+  
+  <tr><td>142</td><td>TNFAIP2</td></tr>
+  
+  <tr><td>143</td><td>SIRT2</td></tr>
+  
+  <tr><td>144</td><td>WDR54</td></tr>
+  
+  <tr><td>145</td><td>TNFSF12</td></tr>
+  
+  <tr><td>146</td><td>MAGI1</td></tr>
+  
+  <tr><td>147</td><td>SELENOP</td></tr>
+  
+  <tr><td>148</td><td>FAM98A</td></tr>
+  
+  <tr><td>149</td><td>NR1H3</td></tr>
+  
+  <tr><td>150</td><td>RERG</td></tr>
+  
+  <tr><td>151</td><td>AMFR</td></tr>
+  
+  <tr><td>152</td><td>CST3</td></tr>
+  
+  <tr><td>153</td><td>COA8</td></tr>
+  
+  <tr><td>154</td><td>ADA2</td></tr>
+  
+  <tr><td>155</td><td>EXD2</td></tr>
+  
+  <tr><td>156</td><td>CD320</td></tr>
+  
+  <tr><td>157</td><td>VPS13C</td></tr>
+  
+  <tr><td>158</td><td>NFKB2</td></tr>
+  
+  <tr><td>159</td><td>CCL5</td></tr>
+  
+  <tr><td>160</td><td>TGOLN2</td></tr>
+  
+  <tr><td>161</td><td>FAM228B</td></tr>
+  
+  <tr><td>162</td><td>RASSF6</td></tr>
+  
+  <tr><td>163</td><td>ELP6</td></tr>
+  
+  <tr><td>164</td><td>WDR81</td></tr>
+  
+  <tr><td>165</td><td>CXCL11</td></tr>
+  
+  <tr><td>166</td><td>GNLY</td></tr>
+  
+  <tr><td>167</td><td>RASSF4</td></tr>
+  
+  <tr><td>168</td><td>SDF2L1</td></tr>
+  
+  <tr><td>169</td><td>MMP7</td></tr>
+  
+  <tr><td>170</td><td>ECSIT</td></tr>
+  
+  <tr><td>171</td><td>RBM6</td></tr>
+  
+  <tr><td>172</td><td>GCDH</td></tr>
+  
+  <tr><td>173</td><td>ITGA3</td></tr>
+  
+  <tr><td>174</td><td>CXCL13</td></tr>
+  
+  <tr><td>175</td><td>FOXI1</td></tr>
+  
+  <tr><td>176</td><td>PARP12</td></tr>
+  
+  <tr><td>177</td><td>LGMN</td></tr>
+  
+  <tr><td>178</td><td>SUGP2</td></tr>
+  
+  <tr><td>179</td><td>CPA6</td></tr>
+  
+  <tr><td>180</td><td>MOV10</td></tr>
+  
+  <tr><td>181</td><td>MXRA7</td></tr>
+  
+  <tr><td>182</td><td>ICAM1</td></tr>
+  
+  <tr><td>183</td><td>TM2D2</td></tr>
+  
+  <tr><td>184</td><td>RBKS</td></tr>
+  
+  <tr><td>185</td><td>CDC27</td></tr>
+  
+  <tr><td>186</td><td>GM2A</td></tr>
+  
+  <tr><td>187</td><td>MAPK14</td></tr>
+  
+  <tr><td>188</td><td>TRIM21</td></tr>
+  
+  <tr><td>189</td><td>PLA2G2D</td></tr>
+  
+  <tr><td>190</td><td>C17orf82</td></tr>
+  
+  <tr><td>191</td><td>SYP</td></tr>
+  
+  <tr><td>192</td><td>SAMD9L</td></tr>
+  
+  <tr><td>193</td><td>PDK3</td></tr>
+  
+  <tr><td>194</td><td>TMEM61</td></tr>
+  
+  <tr><td>195</td><td>PLA2G4C</td></tr>
+  
+  <tr><td>196</td><td>WASF3</td></tr>
+  
+  <tr><td>197</td><td>HLF</td></tr>
+  
+  <tr><td>198</td><td>LMO4</td></tr>
+  
+  <tr><td>199</td><td>SDSL</td></tr>
+  
+  <tr><td>200</td><td>GMDS</td></tr>
+  
+  <tr><td>201</td><td>CACNA2D2</td></tr>
+  
+  <tr><td>202</td><td>RPIA</td></tr>
+  
+  <tr><td>203</td><td>IFI44L</td></tr>
+  
+  <tr><td>204</td><td>TMED8</td></tr>
+  
+  <tr><td>205</td><td>ATP1A4</td></tr>
+  
+  <tr><td>206</td><td>ITGB2</td></tr>
+  
+  <tr><td>207</td><td>GSDMB</td></tr>
+  
+  <tr><td>208</td><td>SHC2</td></tr>
+  
+  <tr><td>209</td><td>EMC7</td></tr>
+  
+  <tr><td>210</td><td>GOLGA8A</td></tr>
+  
+  <tr><td>211</td><td>CST1</td></tr>
+  
+  <tr><td>212</td><td>UBXN2B</td></tr>
+  
+  <tr><td>213</td><td>SH3BP5-AS1</td></tr>
+  
+  <tr><td>214</td><td>RAP1GAP</td></tr>
+  
+  <tr><td>215</td><td>FGFR4</td></tr>
+  
+  <tr><td>216</td><td>CSK</td></tr>
+  
+  <tr><td>217</td><td>SIRT6</td></tr>
+  
+  <tr><td>218</td><td>DSP</td></tr>
+  
+  <tr><td>219</td><td>UPK3A</td></tr>
+  
+  <tr><td>220</td><td>PORCN</td></tr>
+  
+  <tr><td>221</td><td>REEP2</td></tr>
+  
+  <tr><td>222</td><td>CD247</td></tr>
+  
+  <tr><td>223</td><td>TNS2</td></tr>
+  
+  <tr><td>224</td><td>IL2RG</td></tr>
+  
+  <tr><td>225</td><td>CD52</td></tr>
+  
+  <tr><td>226</td><td>NDUFS7</td></tr>
+  
+  <tr><td>227</td><td>CD48</td></tr>
+  
+  <tr><td>228</td><td>DEF6</td></tr>
+  
+  <tr><td>229</td><td>DDX24</td></tr>
+  
+  <tr><td>230</td><td>PTGDS</td></tr>
+  
+  <tr><td>231</td><td>POLG</td></tr>
+  
+  <tr><td>232</td><td>UBR2</td></tr>
+  
+  <tr><td>233</td><td>PDK2</td></tr>
+  
+  <tr><td>234</td><td>INF2</td></tr>
+  
+  <tr><td>235</td><td>MFSD12</td></tr>
+  
+  <tr><td>236</td><td>SGSM3</td></tr>
+  
+  <tr><td>237</td><td>CD7</td></tr>
+  
+  <tr><td>238</td><td>GP2</td></tr>
+  
+  <tr><td>239</td><td>LINC01956</td></tr>
+  
+  <tr><td>240</td><td>SCPEP1</td></tr>
+  
+  <tr><td>241</td><td>PRF1</td></tr>
+  
+  <tr><td>242</td><td>CCT6B</td></tr>
+  
+  <tr><td>243</td><td>MYO5A</td></tr>
+  
+  <tr><td>244</td><td>FCGR1A</td></tr>
+  
+  <tr><td>245</td><td>MSH5</td></tr>
+  
+  <tr><td>246</td><td>P2RX4</td></tr>
+  
+  <tr><td>247</td><td>GZMA</td></tr>
+  
+  <tr><td>248</td><td>MMP9</td></tr>
+  
+  <tr><td>249</td><td>S100G</td></tr>
+  
+  <tr><td>250</td><td>TRIM47</td></tr>
+  
+  <tr><td>251</td><td>LRRC37A3</td></tr>
+  
+  <tr><td>252</td><td>ZNF638</td></tr>
+  
+  <tr><td>253</td><td>DNM2</td></tr>
+  
+  <tr><td>254</td><td>LPIN1</td></tr>
+  
+  <tr><td>255</td><td>PHKA2</td></tr>
+  
+  <tr><td>256</td><td>RELL2</td></tr>
+  
+  <tr><td>257</td><td>MRTFB</td></tr>
+  
+  <tr><td>258</td><td>LRRC61</td></tr>
+  
+  <tr><td>259</td><td>SLAMF8</td></tr>
+  
+  <tr><td>260</td><td>MACF1</td></tr>
+  
+  <tr><td>261</td><td>HIVEP3</td></tr>
+  
+  <tr><td>262</td><td>DOC2A</td></tr>
+  
+  <tr><td>263</td><td>SMG6</td></tr>
+  
+  <tr><td>264</td><td>DENND6A</td></tr>
+  
+  <tr><td>265</td><td>LINC00865</td></tr>
+  
+  <tr><td>266</td><td>LRRK1</td></tr>
+  
+  <tr><td>267</td><td>SLC9A7</td></tr>
+  
+  <tr><td>268</td><td>PER1</td></tr>
+  
+  <tr><td>269</td><td>TRIM65</td></tr>
+  
+  <tr><td>270</td><td>MFAP3L</td></tr>
+  
+  <tr><td>271</td><td>TMEM99</td></tr>
+  
+  <tr><td>272</td><td>DNAJC21</td></tr>
+  
+  <tr><td>273</td><td>BAK1</td></tr>
+  
+  <tr><td>274</td><td>IGFLR1</td></tr>
+  
+  <tr><td>275</td><td>MPEG1</td></tr>
+  
+  <tr><td>276</td><td>TRAC</td></tr>
+  
+  <tr><td>277</td><td>DEF8</td></tr>
+  
+  <tr><td>278</td><td>NIPBL-DT</td></tr>
+  
+  <tr><td>279</td><td>FKBP8</td></tr>
+  
+  <tr><td>280</td><td>KCTD11</td></tr>
+  
+  <tr><td>281</td><td>DHRS4L2</td></tr>
+  
+  <tr><td>282</td><td>APBA3</td></tr>
+  
+  <tr><td>283</td><td>MORN1</td></tr>
+  
+  <tr><td>284</td><td>PIAS1</td></tr>
+  
+  <tr><td>285</td><td>LIPE-AS1</td></tr>
+  
+  <tr><td>286</td><td>FNTB</td></tr>
+  
+  <tr><td>287</td><td>EML4</td></tr>
+  
+  <tr><td>288</td><td>TWIST1</td></tr>
+  
+  <tr><td>289</td><td>MYO15B</td></tr>
+  
+  <tr><td>290</td><td>ALKBH7</td></tr>
+  
+  <tr><td>291</td><td>TTC7B</td></tr>
+  
+  <tr><td>292</td><td>SFXN2</td></tr>
+  
+  <tr><td>293</td><td>IL32</td></tr>
+  
+  <tr><td>294</td><td>MVB12B</td></tr>
+  
+  <tr><td>295</td><td>CD53</td></tr>
+  
+  <tr><td>296</td><td>SLAIN1</td></tr>
+  
+  <tr><td>297</td><td>CDKAL1</td></tr>
+  
+  <tr><td>298</td><td>METTL16</td></tr>
+  
+  <tr><td>299</td><td>EAF2</td></tr>
+  
+  <tr><td>300</td><td>NUP62</td></tr>
+  
+  <tr><td>301</td><td>PRCP</td></tr>
+  
+  <tr><td>302</td><td>ZNF671</td></tr>
+  
+  <tr><td>303</td><td>NLGN2</td></tr>
+  
+  <tr><td>304</td><td>APOBEC3G</td></tr>
+  
+  <tr><td>305</td><td>LILRB4</td></tr>
+  
+  <tr><td>306</td><td>LCP1</td></tr>
+  
+  <tr><td>307</td><td>TINF2</td></tr>
+  
+  <tr><td>308</td><td>CTSW</td></tr>
+  
+  <tr><td>309</td><td>SIN3B</td></tr>
+  
+  <tr><td>310</td><td>NF2</td></tr>
+  
+  <tr><td>311</td><td>SUN2</td></tr>
+  
+  <tr><td>312</td><td>TXNRD2</td></tr>
+  
+  <tr><td>313</td><td>TESC</td></tr>
+  
+  <tr><td>314</td><td>PCNX1</td></tr>
+  
+  <tr><td>315</td><td>ADCY3</td></tr>
+  
+  <tr><td>316</td><td>PLEK</td></tr>
+  
+  <tr><td>317</td><td>MAPK12</td></tr>
+  
+  <tr><td>318</td><td>CCDC43</td></tr>
+  
+  <tr><td>319</td><td>ATR</td></tr>
+  
+  <tr><td>320</td><td>TRIM22</td></tr>
+  
+  <tr><td>321</td><td>PLA2G15</td></tr>
+  
+  <tr><td>322</td><td>TMEM145</td></tr>
+  
+  <tr><td>323</td><td>Z82246.1</td></tr>
+  
+  <tr><td>324</td><td>NICN1</td></tr>
+  
+  <tr><td>325</td><td>PTK6</td></tr>
+  
+  <tr><td>326</td><td>STOML1</td></tr>
+  
+  <tr><td>327</td><td>ZNF337</td></tr>
+  
+  <tr><td>328</td><td>TRBC1</td></tr>
+  
+  <tr><td>329</td><td>LCP2</td></tr>
+  
+  <tr><td>330</td><td>GFER</td></tr>
+  
+  <tr><td>331</td><td>TMA16</td></tr>
+  
+  <tr><td>332</td><td>TNFRSF14</td></tr>
+  
+  <tr><td>333</td><td>COTL1</td></tr>
+  
+  <tr><td>334</td><td>MVD</td></tr>
+  
+  <tr><td>335</td><td>OLFM1</td></tr>
+  
+  <tr><td>336</td><td>PIP4P2</td></tr>
+  
+  <tr><td>337</td><td>BEST4</td></tr>
+  
+  <tr><td>338</td><td>TRBC2</td></tr>
+  
+  <tr><td>339</td><td>AC100793.4</td></tr>
+  
+  <tr><td>340</td><td>ARL2</td></tr>
+  
+  <tr><td>341</td><td>SLC39A3</td></tr>
+  
+  <tr><td>342</td><td>ARHGEF1</td></tr>
+  
+  <tr><td>343</td><td>BTN2A1</td></tr>
+  
+  <tr><td>344</td><td>COPG2</td></tr>
+  
+  <tr><td>345</td><td>AMY2B</td></tr>
+  
+  <tr><td>346</td><td>MOCS1</td></tr>
+  
+  <tr><td>347</td><td>ACRBP</td></tr>
+  
+  <tr><td>348</td><td>EIF5AL1</td></tr>
+  
+  <tr><td>349</td><td>CD276</td></tr>
+  
+  <tr><td>350</td><td>CD2</td></tr>
+  
+  <tr><td>351</td><td>PARL</td></tr>
+  
+  <tr><td>352</td><td>RRM2</td></tr>
+  
+  <tr><td>353</td><td>ZNF563</td></tr>
+  
+  <tr><td>354</td><td>RAC2</td></tr>
+  
+  <tr><td>355</td><td>SEPTIN1</td></tr>
+  
+  <tr><td>356</td><td>ZBTB45</td></tr>
+  
+  <tr><td>357</td><td>ZC3H12C</td></tr>
+  
+  <tr><td>358</td><td>LHPP</td></tr>
+  
+  <tr><td>359</td><td>CAMSAP1</td></tr>
+  
+  <tr><td>360</td><td>MCCD1</td></tr>
+  
+  <tr><td>361</td><td>SYNGAP1</td></tr>
+  
+  <tr><td>362</td><td>PHF1</td></tr>
+  
+  <tr><td>363</td><td>TBC1D12</td></tr>
+  
+  <tr><td>364</td><td>RAD9A</td></tr>
+  
+  <tr><td>365</td><td>TNNT2</td></tr>
+  
+  <tr><td>366</td><td>GPNMB</td></tr>
+  
+  <tr><td>367</td><td>C16orf86</td></tr>
+  
+  <tr><td>368</td><td>AC005229.4</td></tr>
+  
+  <tr><td>369</td><td>SPN</td></tr>
+  
+  <tr><td>370</td><td>COBL</td></tr>
+  
+  <tr><td>371</td><td>SMPD1</td></tr>
+  
+  <tr><td>372</td><td>VAV1</td></tr>
+  
+  <tr><td>373</td><td>TPGS1</td></tr>
+  
+  <tr><td>374</td><td>RASL10B</td></tr>
+  
+  <tr><td>375</td><td>MCOLN1</td></tr>
+  
+  <tr><td>376</td><td>UBXN6</td></tr>
+  
+  <tr><td>377</td><td>FOXJ2</td></tr>
+  
+  <tr><td>378</td><td>SERPINA1</td></tr>
+  
+  <tr><td>379</td><td>MAP3K9</td></tr>
+  
+  <tr><td>380</td><td>SNAI3-AS1</td></tr>
+  
+  <tr><td>381</td><td>PIMREG</td></tr>
+  
+  <tr><td>382</td><td>FAM86C1</td></tr>
+  
+  <tr><td>383</td><td>PLXNA1</td></tr>
+  
+  <tr><td>384</td><td>CD163L1</td></tr>
+  
+  <tr><td>385</td><td>FUCA1</td></tr>
+  
+  <tr><td>386</td><td>PDZD4</td></tr>
+  
+  <tr><td>387</td><td>RALGDS</td></tr>
+  
+  <tr><td>388</td><td>CRTAC1</td></tr>
+  
+  <tr><td>389</td><td>SEMA4F</td></tr>
+  
+  <tr><td>390</td><td>SREBF1</td></tr>
+  
+  <tr><td>391</td><td>KLC3</td></tr>
+  
+  <tr><td>392</td><td>CASTOR1</td></tr>
+  
+  <tr><td>393</td><td>LINC02688</td></tr>
+  
+  <tr><td>394</td><td>RAB36</td></tr>
+  
+  <tr><td>395</td><td>DOT1L</td></tr>
+  
+  <tr><td>396</td><td>RHOG</td></tr>
+  
+  <tr><td>397</td><td>LAIR1</td></tr>
+  
+  <tr><td>398</td><td>CCL4</td></tr>
+  
+  <tr><td>399</td><td>MXD4</td></tr>
+  
+  <tr><td>400</td><td>PNPLA6</td></tr>
+  
+  <tr><td>401</td><td>CRTC3</td></tr>
+  
+  <tr><td>402</td><td>SHROOM1</td></tr>
+  
+  <tr><td>403</td><td>TPT1-AS1</td></tr>
+  
+  <tr><td>404</td><td>AC002470.1</td></tr>
+  
+  <tr><td>405</td><td>MIER2</td></tr>
+  
+  <tr><td>406</td><td>FZR1</td></tr>
+  
+  <tr><td>407</td><td>SLC15A3</td></tr>
+  
+  <tr><td>408</td><td>TLR5</td></tr>
+  
+  <tr><td>409</td><td>SLTM</td></tr>
+  
+  <tr><td>410</td><td>C1QA</td></tr>
+  
+  <tr><td>411</td><td>GIMAP5</td></tr>
+  
+  <tr><td>412</td><td>RUNX3</td></tr>
+  
+  <tr><td>413</td><td>PDE8A</td></tr>
+  
+  <tr><td>414</td><td>OSBPL5</td></tr>
+  
+  <tr><td>415</td><td>AL603839.3</td></tr>
+  
+  <tr><td>416</td><td>LRRC46</td></tr>
+  
+  <tr><td>417</td><td>AC132938.1</td></tr>
+  
+  <tr><td>418</td><td>AC008124.1</td></tr>
+  
+  <tr><td>419</td><td>CD96</td></tr>
+  
+  <tr><td>420</td><td>ZNF446</td></tr>
+  
+  <tr><td>421</td><td>PCIF1</td></tr>
+  
+  <tr><td>422</td><td>MOB3A</td></tr>
+  
+  <tr><td>423</td><td>TTLL3</td></tr>
+  
+  <tr><td>424</td><td>TMEM121</td></tr>
+  
+  <tr><td>425</td><td>CIITA</td></tr>
+  
+  <tr><td>426</td><td>SPTBN1</td></tr>
+  
+  <tr><td>427</td><td>MRPS30-DT</td></tr>
+  
+  <tr><td>428</td><td>TLCD2</td></tr>
+  
+  <tr><td>429</td><td>ARRDC2</td></tr>
+  
+  <tr><td>430</td><td>NEK11</td></tr>
+  
+  <tr><td>431</td><td>SYNGR1</td></tr>
+  
+  <tr><td>432</td><td>SNUPN</td></tr>
+  
+  <tr><td>433</td><td>REELD1</td></tr>
+  
+  <tr><td>434</td><td>CCRL2</td></tr>
+  
+  <tr><td>435</td><td>SENP3</td></tr>
+  
+  <tr><td>436</td><td>TACSTD2</td></tr>
+  
+  <tr><td>437</td><td>GNAZ</td></tr>
+  
+  <tr><td>438</td><td>U47924.2</td></tr>
+  
+  <tr><td>439</td><td>EIF3J-DT</td></tr>
+  
+  <tr><td>440</td><td>LINC02560</td></tr>
+  
+  <tr><td>441</td><td>NPL</td></tr>
+  
+  <tr><td>442</td><td>ACSL5</td></tr>
+  
+  <tr><td>443</td><td>MMP17</td></tr>
+  
+  <tr><td>444</td><td>LRRK2</td></tr>
+  
+  <tr><td>445</td><td>RIMKLA</td></tr>
+  
+  <tr><td>446</td><td>ADARB2-AS1</td></tr>
+  
+  <tr><td>447</td><td>IGLC7</td></tr>
+  
+  <tr><td>448</td><td>AC016747.1</td></tr>
+  
+  <tr><td>449</td><td>TSPAN6</td></tr>
+  
+  <tr><td>450</td><td>TMEM200B</td></tr>
+  
+  <tr><td>451</td><td>CDC42EP3</td></tr>
+  
+  <tr><td>452</td><td>UNC119B</td></tr>
+  
+  <tr><td>453</td><td>RSAD2</td></tr>
+  
+  <tr><td>454</td><td>TEN1</td></tr>
+  
+  <tr><td>455</td><td>IFT88</td></tr>
+  
+  <tr><td>456</td><td>KLRD1</td></tr>
+  
+  <tr><td>457</td><td>AC026979.2</td></tr>
+  
+  <tr><td>458</td><td>GZMK</td></tr>
+  
+  <tr><td>459</td><td>CD3D</td></tr>
+  
+  <tr><td>460</td><td>EIF3G</td></tr>
+  
+  <tr><td>461</td><td>CEP95</td></tr>
+  
+  <tr><td>462</td><td>AC010864.1</td></tr>
+  
+  <tr><td>463</td><td>GLIPR2</td></tr>
+  
+  <tr><td>464</td><td>SLC30A8</td></tr>
+  
+  <tr><td>465</td><td>PMS2</td></tr>
+  
+  <tr><td>466</td><td>CLEC2D</td></tr>
+  
+  <tr><td>467</td><td>ACTL10</td></tr>
+  
+  <tr><td>468</td><td>S100A8</td></tr>
+  
+  <tr><td>469</td><td>RLN2</td></tr>
+  
+  <tr><td>470</td><td>SEC14L2</td></tr>
+  
+  <tr><td>471</td><td>HCLS1</td></tr>
+  
+  <tr><td>472</td><td>TMEM140</td></tr>
+  
+  <tr><td>473</td><td>ACSL3</td></tr>
+  
+  <tr><td>474</td><td>IFT22</td></tr>
+  
+  <tr><td>475</td><td>TSPOAP1-AS1</td></tr>
+  
+  <tr><td>476</td><td>CYBB</td></tr>
+  
+  <tr><td>477</td><td>CAMK1</td></tr>
+  
+  <tr><td>478</td><td>SF3A1</td></tr>
+  
+  <tr><td>479</td><td>NEBL-AS1</td></tr>
+  
+  <tr><td>480</td><td>PIGU</td></tr>
+  
+  <tr><td>481</td><td>MUC19</td></tr>
+  
+  <tr><td>482</td><td>AC005840.4</td></tr>
+  
+  <tr><td>483</td><td>CAPN3</td></tr>
+  
+  <tr><td>484</td><td>MATK</td></tr>
+  
+  <tr><td>485</td><td>SLA</td></tr>
+  
+  <tr><td>486</td><td>HLA-DOA</td></tr>
+  
+  <tr><td>487</td><td>IRF8</td></tr>
+  
+  <tr><td>488</td><td>ILF3-DT</td></tr>
+  
+  <tr><td>489</td><td>MBD3</td></tr>
+  
+  <tr><td>490</td><td>FGL2</td></tr>
+  
+  <tr><td>491</td><td>LRCH3</td></tr>
+  
+  <tr><td>492</td><td>FAM160A2</td></tr>
+  
+  <tr><td>493</td><td>EXOC3L1</td></tr>
+  
+  <tr><td>494</td><td>ADAM32</td></tr>
+  
+  <tr><td>495</td><td>KLHDC4</td></tr>
+  
+  <tr><td>496</td><td>LIN28A</td></tr>
+  
+  <tr><td>497</td><td>HDC</td></tr>
+  
+  <tr><td>498</td><td>LTB</td></tr>
+  
+  <tr><td>499</td><td>THAP10</td></tr>
+  
+  <tr><td>500</td><td>TUBGCP6</td></tr>
+  
+  <tr><td>501</td><td>ZNF790-AS1</td></tr>
+  
+  <tr><td>502</td><td>HDAC10</td></tr>
+  
+  <tr><td>503</td><td>MPST</td></tr>
+  
+  <tr><td>504</td><td>ZNF469</td></tr>
+  
+  <tr><td>505</td><td>RPRD1B</td></tr>
+  
+  <tr><td>506</td><td>PIK3IP1</td></tr>
+  
+  <tr><td>507</td><td>SMIM25</td></tr>
+  
+  <tr><td>508</td><td>ZNF335</td></tr>
+  
+  <tr><td>509</td><td>EMID1</td></tr>
+  
+  <tr><td>510</td><td>NOP14-AS1</td></tr>
+  
+  <tr><td>511</td><td>LAMP3</td></tr>
+  
+  <tr><td>512</td><td>RTN4R</td></tr>
+  
+  <tr><td>513</td><td>SLC26A1</td></tr>
+  
+  <tr><td>514</td><td>EEF1A2</td></tr>
+  
+  <tr><td>515</td><td>TIGIT</td></tr>
+  
+  <tr><td>516</td><td>LRRC57</td></tr>
+  
+  <tr><td>517</td><td>MYO18A</td></tr>
+  
+  <tr><td>518</td><td>RASSF7</td></tr>
+  
+  <tr><td>519</td><td>SLC25A27</td></tr>
+  
+  <tr><td>520</td><td>ZSWIM8</td></tr>
+  
+  <tr><td>521</td><td>GID4</td></tr>
+  
+  <tr><td>522</td><td>CD84</td></tr>
+  
+  <tr><td>523</td><td>MFSD13A</td></tr>
+  
+  <tr><td>524</td><td>AC068338.2</td></tr>
+  
+  <tr><td>525</td><td>SNX20</td></tr>
+  
+  <tr><td>526</td><td>AL161457.2</td></tr>
+  
+  <tr><td>527</td><td>AC021016.3</td></tr>
+  
+  <tr><td>528</td><td>LINC00339</td></tr>
+  
+  <tr><td>529</td><td>AC026726.1</td></tr>
+  
+  <tr><td>530</td><td>FMNL1</td></tr>
+  
+  <tr><td>531</td><td>LY75</td></tr>
+  
+  <tr><td>532</td><td>AL135999.1</td></tr>
+  
+  <tr><td>533</td><td>CRY2</td></tr>
+  
+  <tr><td>534</td><td>ZNF394</td></tr>
+  
+  <tr><td>535</td><td>ETFB</td></tr>
+  
+  <tr><td>536</td><td>KCNAB2</td></tr>
+  
+  <tr><td>537</td><td>TYROBP</td></tr>
+  
+  <tr><td>538</td><td>LINC01431</td></tr>
+  
+  <tr><td>539</td><td>A2M</td></tr>
+  
+  <tr><td>540</td><td>ADCK2</td></tr>
+  
+  <tr><td>541</td><td>CD3E</td></tr>
+  
+  <tr><td>542</td><td>FBXL15</td></tr>
+  
+  <tr><td>543</td><td>ZNF101</td></tr>
+  
+  <tr><td>544</td><td>CPVL</td></tr>
+  
+  <tr><td>545</td><td>MAP4K3-DT</td></tr>
+  
+  <tr><td>546</td><td>EML3</td></tr>
+  
+  <tr><td>547</td><td>TTBK2</td></tr>
+  
+  <tr><td>548</td><td>TNFRSF14-AS1</td></tr>
+  
+  <tr><td>549</td><td>AGBL5</td></tr>
+  
+  <tr><td>550</td><td>LCK</td></tr>
+  
+  <tr><td>551</td><td>TBC1D5</td></tr>
+  
+  <tr><td>552</td><td>TNRC6C-AS1</td></tr>
+  
+  <tr><td>553</td><td>NMB</td></tr>
+  
+  <tr><td>554</td><td>ANKRD13D</td></tr>
+  
+  <tr><td>555</td><td>THEMIS2</td></tr>
+  
+  <tr><td>556</td><td>ITSN2</td></tr>
+  
+  <tr><td>557</td><td>STIM2</td></tr>
+  
+  <tr><td>558</td><td>YJEFN3</td></tr>
+  
+  <tr><td>559</td><td>STYX</td></tr>
+  
+  <tr><td>560</td><td>HCST</td></tr>
+  
+  <tr><td>561</td><td>EXTL1</td></tr>
+  
+  <tr><td>562</td><td>HCG18</td></tr>
+  
+  <tr><td>563</td><td>ZNF266</td></tr>
+  
+  <tr><td>564</td><td>LYSMD4</td></tr>
+  
+  <tr><td>565</td><td>HAPLN3</td></tr>
+  
+  <tr><td>566</td><td>OSER1-DT</td></tr>
+  
+  <tr><td>567</td><td>ZNF282</td></tr>
+  
+  <tr><td>568</td><td>ELL</td></tr>
+  
+  <tr><td>569</td><td>SOD2</td></tr>
+  
+  <tr><td>570</td><td>BCL2L12</td></tr>
+  
+  <tr><td>571</td><td>VAC14</td></tr>
+  
+  <tr><td>572</td><td>IL18BP</td></tr>
+  
+  <tr><td>573</td><td>CCND2</td></tr>
+  
+  <tr><td>574</td><td>PATL2</td></tr>
+  
+  <tr><td>575</td><td>LGALS2</td></tr>
+  
+  <tr><td>576</td><td>CXCR3</td></tr>
+  
+  <tr><td>577</td><td>ASPHD2</td></tr>
+  
+  <tr><td>578</td><td>AMN1</td></tr>
+  
+  <tr><td>579</td><td>NSUN5</td></tr>
+  
+  <tr><td>580</td><td>SGK1</td></tr>
+  
+  <tr><td>581</td><td>PITPNM2</td></tr>
+  
+  <tr><td>582</td><td>AC090114.2</td></tr>
+  
+  <tr><td>583</td><td>AGGF1</td></tr>
+  
+  <tr><td>584</td><td>MAP4K2</td></tr>
+  
+  <tr><td>585</td><td>TBXAS1</td></tr>
+  
+  <tr><td>586</td><td>CCNJ</td></tr>
+  
+  <tr><td>587</td><td>ZNF550</td></tr>
+  
+  <tr><td>588</td><td>CORO1A</td></tr>
+  
+  <tr><td>589</td><td>MARK1</td></tr>
+  
+  <tr><td>590</td><td>DNMT1</td></tr>
+  
+  <tr><td>591</td><td>CHI3L2</td></tr>
+  
+  <tr><td>592</td><td>AIF1</td></tr>
+  
+  <tr><td>593</td><td>FRS2</td></tr>
+  
+  <tr><td>594</td><td>ARHGAP45</td></tr>
+  
+  <tr><td>595</td><td>VILL</td></tr>
+  
+  <tr><td>596</td><td>TPPP</td></tr>
+  
+  <tr><td>597</td><td>FAM200A</td></tr>
+  
+  <tr><td>598</td><td>SPI1</td></tr>
+  
+  <tr><td>599</td><td>SLC35A1</td></tr>
+  
+  <tr><td>600</td><td>JAK2</td></tr>
+  
+  <tr><td>601</td><td>FBXL22</td></tr>
+  
+  <tr><td>602</td><td>AP000438.1</td></tr>
+  
+  <tr><td>603</td><td>AL136295.6</td></tr>
+  
+  <tr><td>604</td><td>CYP4V2</td></tr>
+  
+  <tr><td>605</td><td>AC023632.2</td></tr>
+  
+  <tr><td>606</td><td>ACHE</td></tr>
+  
+  <tr><td>607</td><td>CELF6</td></tr>
+  
+  <tr><td>608</td><td>ZNF431</td></tr>
+  
+  <tr><td>609</td><td>TNFAIP3</td></tr>
+  
+  <tr><td>610</td><td>MRAS</td></tr>
+  
+  <tr><td>611</td><td>EML2-AS1</td></tr>
+  
+  <tr><td>612</td><td>PRKCH</td></tr>
+  
+  <tr><td>613</td><td>IKZF3</td></tr>
+  
+  <tr><td>614</td><td>MAP3K14</td></tr>
+  
+  <tr><td>615</td><td>ZKSCAN2-DT</td></tr>
+  
+  <tr><td>616</td><td>APCDD1</td></tr>
+  
+  <tr><td>617</td><td>AP003419.3</td></tr>
+  
+  <tr><td>618</td><td>RGCC</td></tr>
+  
+  <tr><td>619</td><td>SASH3</td></tr>
+  
+  <tr><td>620</td><td>MUL1</td></tr>
+  
+  <tr><td>621</td><td>GMPPB</td></tr>
+  
+  <tr><td>622</td><td>ERV3-1</td></tr>
+  
+  <tr><td>623</td><td>CHI3L1</td></tr>
+  
+  <tr><td>624</td><td>SERPINB9</td></tr>
+  
+  <tr><td>625</td><td>RHOF</td></tr>
+  
+  <tr><td>626</td><td>AC015849.1</td></tr>
+  
+  <tr><td>627</td><td>RMC1</td></tr>
+  
+  <tr><td>628</td><td>MED4</td></tr>
+  
+  <tr><td>629</td><td>NPC1L1</td></tr>
+  
+  <tr><td>630</td><td>CCDC90B</td></tr>
+  
+  <tr><td>631</td><td>INPP5D</td></tr>
+  
+  <tr><td>632</td><td>LAPTM5</td></tr>
+  
+  <tr><td>633</td><td>TTLL5</td></tr>
+  
+  <tr><td>634</td><td>CROCC</td></tr>
+  
+  <tr><td>635</td><td>CNOT6L</td></tr>
+  
+  <tr><td>636</td><td>KLHDC1</td></tr>
+  
+  <tr><td>637</td><td>BCL2A1</td></tr>
+  
+  <tr><td>638</td><td>ACIN1</td></tr>
+  
+  <tr><td>639</td><td>ARHGAP30</td></tr>
+  
+  <tr><td>640</td><td>MAP4K1</td></tr>
+  
+  <tr><td>641</td><td>UGT3A2</td></tr>
+  
+  <tr><td>642</td><td>FLVCR2</td></tr>
+  
+  <tr><td>643</td><td>AL356056.2</td></tr>
+  
+  <tr><td>644</td><td>MYO9B</td></tr>
+  
+  <tr><td>645</td><td>ABCD4</td></tr>
+  
+  <tr><td>646</td><td>PTPRC</td></tr>
+  
+  <tr><td>647</td><td>ANKRD49</td></tr>
+  
+  <tr><td>648</td><td>SNX7</td></tr>
+  
+  <tr><td>649</td><td>AL590705.1</td></tr>
+  
+  <tr><td>650</td><td>CYTIP</td></tr>
+  
+  <tr><td>651</td><td>NR2F2</td></tr>
+  
+  <tr><td>652</td><td>DHX36</td></tr>
+  
+  <tr><td>653</td><td>STAT4</td></tr>
+  
+  <tr><td>654</td><td>DNAJB14</td></tr>
+  
+  <tr><td>655</td><td>AKR1B1</td></tr>
+  
+  <tr><td>656</td><td>DHODH</td></tr>
+  
+  <tr><td>657</td><td>MED16</td></tr>
+  
+  <tr><td>658</td><td>ZCWPW1</td></tr>
+  
+  <tr><td>659</td><td>SLC24A1</td></tr>
+  
+  <tr><td>660</td><td>MIR3142HG</td></tr>
+  
+  <tr><td>661</td><td>TGS1</td></tr>
+  
+  <tr><td>662</td><td>ABCD1</td></tr>
+  
+  <tr><td>663</td><td>KLF15</td></tr>
+  
+  <tr><td>664</td><td>AOAH</td></tr>
+  
+  <tr><td>665</td><td>SNX33</td></tr>
+  
+  <tr><td>666</td><td>AC009802.1</td></tr>
+  
+  <tr><td>667</td><td>SIT1</td></tr>
+  
+  <tr><td>668</td><td>PPP1R18</td></tr>
+  
+  <tr><td>669</td><td>UBLCP1</td></tr>
+  
+  <tr><td>670</td><td>ZNF581</td></tr>
+  
+  <tr><td>671</td><td>PTAFR</td></tr>
+  
+  <tr><td>672</td><td>TMEM164</td></tr>
+  
+  <tr><td>673</td><td>AC092329.4</td></tr>
+  
+  <tr><td>674</td><td>TBL2</td></tr>
+  
+  <tr><td>675</td><td>BISPR</td></tr>
+  
+  <tr><td>676</td><td>TBC1D23</td></tr>
+  
+  <tr><td>677</td><td>CCR7</td></tr>
+  
+  <tr><td>678</td><td>CD5</td></tr>
+  
+  <tr><td>679</td><td>SRGN</td></tr>
+  
+  <tr><td>680</td><td>APOBEC3C</td></tr>
+  
+  <tr><td>681</td><td>AL390037.1</td></tr>
+  
+  <tr><td>682</td><td>SMPDL3A</td></tr>
+  
+  <tr><td>683</td><td>CGRRF1</td></tr>
+  
+  <tr><td>684</td><td>ABCC8</td></tr>
+  
+  <tr><td>685</td><td>OSGIN1</td></tr>
+  
+  <tr><td>686</td><td>CD40</td></tr>
+  
+  <tr><td>687</td><td>GNA14</td></tr>
+  
+  <tr><td>688</td><td>ALOX15B</td></tr>
+  
+  <tr><td>689</td><td>NLRC3</td></tr>
+  
+  <tr><td>690</td><td>LILRB3</td></tr>
+  
+  <tr><td>691</td><td>TOM1L2</td></tr>
+  
+  <tr><td>692</td><td>TGFB3</td></tr>
+  
+  <tr><td>693</td><td>DENND1A</td></tr>
+  
+  <tr><td>694</td><td>AC010329.1</td></tr>
+  
+  <tr><td>695</td><td>F5</td></tr>
+  
+  <tr><td>696</td><td>GLTP</td></tr>
+  
+  <tr><td>697</td><td>GALK1</td></tr>
+  
+  <tr><td>698</td><td>RXRA</td></tr>
+  
+  <tr><td>699</td><td>IL21R</td></tr>
+  
+  <tr><td>700</td><td>CD83</td></tr>
+  
+  <tr><td>701</td><td>TSTD2</td></tr>
+  
+  <tr><td>702</td><td>AC010331.1</td></tr>
+  
+  <tr><td>703</td><td>SEL1L3</td></tr>
+  
+  <tr><td>704</td><td>PROSER1</td></tr>
+  
+  <tr><td>705</td><td>TRMT61B</td></tr>
+  
+  <tr><td>706</td><td>ZNF426</td></tr>
+  
+  <tr><td>707</td><td>EXOC3L4</td></tr>
+  
+  <tr><td>708</td><td>ERP27</td></tr>
+  
+  <tr><td>709</td><td>RIN1</td></tr>
+  
+  <tr><td>710</td><td>AC080129.2</td></tr>
+  
+  <tr><td>711</td><td>NFKBIB</td></tr>
+  
+  <tr><td>712</td><td>ZBTB17</td></tr>
+  
+  <tr><td>713</td><td>TBC1D10C</td></tr>
+  
+  <tr><td>714</td><td>ZBTB47</td></tr>
+  
+  <tr><td>715</td><td>ZNF549</td></tr>
+  
+  <tr><td>716</td><td>SOCS5</td></tr>
+  
+  <tr><td>717</td><td>MDN1</td></tr>
+  
+  <tr><td>718</td><td>LMF2</td></tr>
+  
+  <tr><td>719</td><td>ATAD2B</td></tr>
+  
+  <tr><td>720</td><td>PROSER2</td></tr>
+  
+  <tr><td>721</td><td>RNF115</td></tr>
+  
+  <tr><td>722</td><td>MYO1F</td></tr>
+  
+  <tr><td>723</td><td>GET4</td></tr>
+  
+  <tr><td>724</td><td>WIPF1</td></tr>
+  
+  <tr><td>725</td><td>ALDH1A1</td></tr>
+  
+  <tr><td>726</td><td>AC007663.3</td></tr>
+  
+  <tr><td>727</td><td>U91328.1</td></tr>
+  
+  <tr><td>728</td><td>ST6GALNAC6</td></tr>
+  
+  <tr><td>729</td><td>SLC25A21-AS1</td></tr>
+  
+  <tr><td>730</td><td>RASSF5</td></tr>
+  
+  <tr><td>731</td><td>ENHO</td></tr>
+  
+  <tr><td>732</td><td>NAGA</td></tr>
+  
+  <tr><td>733</td><td>FMNL2</td></tr>
+  
+  <tr><td>734</td><td>DNMBP</td></tr>
+  
+  <tr><td>735</td><td>DELE1</td></tr>
+  
+  <tr><td>736</td><td>TIGAR</td></tr>
+  
+  <tr><td>737</td><td>GCLM</td></tr>
+  
+  <tr><td>738</td><td>RFX7</td></tr>
+  
+  <tr><td>739</td><td>MT2A</td></tr>
+  
+  <tr><td>740</td><td>STK17A</td></tr>
+  
+  <tr><td>741</td><td>ZBTB48</td></tr>
+  
+  <tr><td>742</td><td>RCN3</td></tr>
+  
+  <tr><td>743</td><td>PPP2R5B</td></tr>
+  
+  <tr><td>744</td><td>B3GNTL1</td></tr>
+  
+  <tr><td>745</td><td>TNFSF13B</td></tr>
+  
+  <tr><td>746</td><td>LST1</td></tr>
+  
+  <tr><td>747</td><td>KLRK1</td></tr>
+  
+  <tr><td>748</td><td>ARHGEF3</td></tr>
+  
+  <tr><td>749</td><td>RASSF1</td></tr>
+  
+  <tr><td>750</td><td>TPRA1</td></tr>
+  
+  <tr><td>751</td><td>TRUB1</td></tr>
+  
+  <tr><td>752</td><td>TOGARAM1</td></tr>
+  
+  <tr><td>753</td><td>CD4</td></tr>
+  
+  <tr><td>754</td><td>PSMA3-AS1</td></tr>
+  
+  <tr><td>755</td><td>GMDS-DT</td></tr>
+  
+  <tr><td>756</td><td>ZNF160</td></tr>
+  
+  <tr><td>757</td><td>STMN3</td></tr>
+  
+  <tr><td>758</td><td>CCDC28B</td></tr>
+  
+  <tr><td>759</td><td>AC027020.2</td></tr>
+  
+  <tr><td>760</td><td>C19orf38</td></tr>
+  
+  <tr><td>761</td><td>ITGAX</td></tr>
+  
+  <tr><td>762</td><td>AL596244.1</td></tr>
+  
+  <tr><td>763</td><td>SNX19</td></tr>
+  
+  <tr><td>764</td><td>C11orf68</td></tr>
+  
+  <tr><td>765</td><td>RNF216</td></tr>
+  
+  <tr><td>766</td><td>LINC00896</td></tr>
+  
+  <tr><td>767</td><td>ABTB1</td></tr>
+  
+  <tr><td>768</td><td>SLC8B1</td></tr>
+  
+  <tr><td>769</td><td>ZNF354A</td></tr>
+  
+  <tr><td>770</td><td>RARA-AS1</td></tr>
+  
+  <tr><td>771</td><td>AL162458.1</td></tr>
+  
+  <tr><td>772</td><td>GRWD1</td></tr>
+  
+  <tr><td>773</td><td>KRBA1</td></tr>
+  
+  <tr><td>774</td><td>RINL</td></tr>
+  
+  <tr><td>775</td><td>GOLGA7B</td></tr>
+  
+  <tr><td>776</td><td>EHD1</td></tr>
+  
+  <tr><td>777</td><td>DCUN1D1</td></tr>
+  
+  <tr><td>778</td><td>ZNF106</td></tr>
+  
+  <tr><td>779</td><td>AP002387.2</td></tr>
+  
+  <tr><td>780</td><td>TNRC6B</td></tr>
+  
+  <tr><td>781</td><td>LIME1</td></tr>
+  
+  <tr><td>782</td><td>TNFSF4</td></tr>
+  
+  <tr><td>783</td><td>ATG7</td></tr>
+  
+  <tr><td>784</td><td>ATG13</td></tr>
+  
+  <tr><td>785</td><td>GIMAP6</td></tr>
+  
+  <tr><td>786</td><td>KIF7</td></tr>
+  
+  <tr><td>787</td><td>MSL3</td></tr>
+  
+  <tr><td>788</td><td>THUMPD1</td></tr>
+  
+  <tr><td>789</td><td>AJM1</td></tr>
+  
+  <tr><td>790</td><td>CD3G</td></tr>
+  
+  <tr><td>791</td><td>RARRES1</td></tr>
+  
+  <tr><td>792</td><td>PTPN7</td></tr>
+  
+  <tr><td>793</td><td>CCSER2</td></tr>
+  
+  <tr><td>794</td><td>CCND3</td></tr>
+  
+  <tr><td>795</td><td>GNMT</td></tr>
+  
+  <tr><td>796</td><td>LNCTAM34A</td></tr>
+  
+  <tr><td>797</td><td>LINC01311</td></tr>
+  
+  <tr><td>798</td><td>PIGQ</td></tr>
+  
+  <tr><td>799</td><td>LIMK1</td></tr>
+  
+  <tr><td>800</td><td>PPP1R1A</td></tr>
+  
+  <tr><td>801</td><td>ST7</td></tr>
+  
+  <tr><td>802</td><td>C11orf21</td></tr>
+  
+  <tr><td>803</td><td>POPDC2</td></tr>
+  
+  <tr><td>804</td><td>RGS20</td></tr>
+  
+  <tr><td>805</td><td>NSG2</td></tr>
+  
+  <tr><td>806</td><td>GLIDR</td></tr>
+  
+  <tr><td>807</td><td>RASAL3</td></tr>
+  
+  <tr><td>808</td><td>SMIM5</td></tr>
+  
+  <tr><td>809</td><td>LYPD5</td></tr>
+  
+  <tr><td>810</td><td>ATAD3A</td></tr>
+  
+  <tr><td>811</td><td>HLA-DOB</td></tr>
+  
+  <tr><td>812</td><td>PELI2</td></tr>
+  
+  <tr><td>813</td><td>PIK3CD</td></tr>
+  
+  <tr><td>814</td><td>AC021097.1</td></tr>
+  
+  <tr><td>815</td><td>C1orf229</td></tr>
+  
+  <tr><td>816</td><td>FYN</td></tr>
+  
+  <tr><td>817</td><td>IL9R</td></tr>
+  
+  <tr><td>818</td><td>TRADD</td></tr>
+  
+  <tr><td>819</td><td>NUDT18</td></tr>
+  
+  <tr><td>820</td><td>PRDM10</td></tr>
+  
+  <tr><td>821</td><td>CCDC151</td></tr>
+  
+  <tr><td>822</td><td>SAMD14</td></tr>
+  
+  <tr><td>823</td><td>RAPGEF1</td></tr>
+  
+  <tr><td>824</td><td>AGAP2-AS1</td></tr>
+  
+  <tr><td>825</td><td>RHBDD2</td></tr>
+  
+  <tr><td>826</td><td>TMC8</td></tr>
+  
+  <tr><td>827</td><td>SWT1</td></tr>
+  
+  <tr><td>828</td><td>UBE2J2</td></tr>
+  
+  <tr><td>829</td><td>RCBTB1</td></tr>
+  
+  <tr><td>830</td><td>CTSZ</td></tr>
+  
+  <tr><td>831</td><td>LRCH4</td></tr>
+  
+  <tr><td>832</td><td>ZNF710</td></tr>
+  
+  <tr><td>833</td><td>FOXC1</td></tr>
+  
+  <tr><td>834</td><td>ZNF37A</td></tr>
+  
+  <tr><td>835</td><td>BRMS1</td></tr>
+  
+  <tr><td>836</td><td>PARM1</td></tr>
+  
+  <tr><td>837</td><td>RCOR1</td></tr>
+  
+  <tr><td>838</td><td>CLDN15</td></tr>
+  
+  <tr><td>839</td><td>CARF</td></tr>
+  
+  <tr><td>840</td><td>MIB2</td></tr>
+  
+  <tr><td>841</td><td>FAM78A</td></tr>
+  
+  <tr><td>842</td><td>SLC9B2</td></tr>
+  
+  <tr><td>843</td><td>KIF1B</td></tr>
+  
+  <tr><td>844</td><td>GMFG</td></tr>
+  
+  <tr><td>845</td><td>IGSF6</td></tr>
+  
+  <tr><td>846</td><td>ICAM3</td></tr>
+  
+  <tr><td>847</td><td>DOK2</td></tr>
+  
+  <tr><td>848</td><td>VSTM2A</td></tr>
+  
+  <tr><td>849</td><td>TSC2</td></tr>
+  
+  <tr><td>850</td><td>MBNL1</td></tr>
+  
+  <tr><td>851</td><td>HNRNPA1L2</td></tr>
+  
+  <tr><td>852</td><td>TRIM13</td></tr>
+  
+  <tr><td>853</td><td>AC010809.2</td></tr>
+  
+  <tr><td>854</td><td>CCDC180</td></tr>
+  
+  <tr><td>855</td><td>TAF5L</td></tr>
+  
+  <tr><td>856</td><td>SF3A2</td></tr>
+  
+  <tr><td>857</td><td>HAUS8</td></tr>
+  
+  <tr><td>858</td><td>APBB1</td></tr>
+  
+  <tr><td>859</td><td>CLN8</td></tr>
+  
+  <tr><td>860</td><td>CGNL1</td></tr>
+  
+  <tr><td>861</td><td>ZNF195</td></tr>
+  
+  <tr><td>862</td><td>RGMB-AS1</td></tr>
+  
+  <tr><td>863</td><td>CAPN11</td></tr>
+  
+  <tr><td>864</td><td>AL117335.1</td></tr>
+  
+  <tr><td>865</td><td>CHFR</td></tr>
+  
+  <tr><td>866</td><td>AC025171.2</td></tr>
+  
+  <tr><td>867</td><td>GRIPAP1</td></tr>
+  
+  <tr><td>868</td><td>LPP-AS2</td></tr>
+  
+  <tr><td>869</td><td>ACAP1</td></tr>
+  
+  <tr><td>870</td><td>SSH2</td></tr>
+  
+  <tr><td>871</td><td>VCAM1</td></tr>
+  
+  <tr><td>872</td><td>ABI3BP</td></tr>
+  
+  <tr><td>873</td><td>FBXO33</td></tr>
+  
+  <tr><td>874</td><td>SELL</td></tr>
+  
+  <tr><td>875</td><td>N4BP2</td></tr>
+  
+  <tr><td>876</td><td>ITM2A</td></tr>
+  
+  <tr><td>877</td><td>DAB2IP</td></tr>
+  
+  <tr><td>878</td><td>DCUN1D3</td></tr>
+  
+  <tr><td>879</td><td>DMTF1</td></tr>
+  
+  <tr><td>880</td><td>MED21</td></tr>
+  
+  <tr><td>881</td><td>CST7</td></tr>
+  
+  <tr><td>882</td><td>ZSWIM7</td></tr>
+  
+  <tr><td>883</td><td>HAVCR2</td></tr>
+  
+  <tr><td>884</td><td>BRD4</td></tr>
+  
+  <tr><td>885</td><td>AC007566.1</td></tr>
+  
+  <tr><td>886</td><td>CSF2RA</td></tr>
+  
+  <tr><td>887</td><td>CEP170</td></tr>
+  
+  <tr><td>888</td><td>NXPH3</td></tr>
+  
+  <tr><td>889</td><td>SPOCK2</td></tr>
+  
+  <tr><td>890</td><td>KRBOX4</td></tr>
+  
+  <tr><td>891</td><td>WAS</td></tr>
+  
+  <tr><td>892</td><td>TCAP</td></tr>
+  
+  <tr><td>893</td><td>SAT1</td></tr>
+  
+  <tr><td>894</td><td>PNPLA7</td></tr>
+  
+  <tr><td>895</td><td>ST3GAL5</td></tr>
+  
+  <tr><td>896</td><td>SLC25A25-AS1</td></tr>
+  
+  <tr><td>897</td><td>SPIB</td></tr>
+  
+  <tr><td>898</td><td>P2RY11</td></tr>
+  
+  <tr><td>899</td><td>TMPRSS6</td></tr>
+  
+  <tr><td>900</td><td>CTR9</td></tr>
+  
+  <tr><td>901</td><td>BIRC3</td></tr>
+  
+  <tr><td>902</td><td>SHLD2</td></tr>
+  
+  <tr><td>903</td><td>ATP11B</td></tr>
+  
+  <tr><td>904</td><td>SNCG</td></tr>
+  
+  <tr><td>905</td><td>PLIN4</td></tr>
+  
+  <tr><td>906</td><td>ZNF684</td></tr>
+  
+  <tr><td>907</td><td>PLEKHO1</td></tr>
+  
+  <tr><td>908</td><td>STK17B</td></tr>
+  
+  <tr><td>909</td><td>CARD9</td></tr>
+  
+  <tr><td>910</td><td>AC004687.1</td></tr>
+  
+  <tr><td>911</td><td>ZNF791</td></tr>
+  
+  <tr><td>912</td><td>SH3TC1</td></tr>
+  
+  <tr><td>913</td><td>ECEL1</td></tr>
+  
+  <tr><td>914</td><td>ZNF182</td></tr>
+  
+  <tr><td>915</td><td>ANKRD29</td></tr>
+  
+  <tr><td>916</td><td>NFAM1</td></tr>
+  
+  <tr><td>917</td><td>MFNG</td></tr>
+  
+  <tr><td>918</td><td>GARNL3</td></tr>
+  
+  <tr><td>919</td><td>N4BP2L1</td></tr>
+  
+  <tr><td>920</td><td>IL16</td></tr>
+  
+  <tr><td>921</td><td>SP140L</td></tr>
+  
+  <tr><td>922</td><td>SIDT2</td></tr>
+  
+  <tr><td>923</td><td>LEPROTL1</td></tr>
+  
+  <tr><td>924</td><td>GPSM3</td></tr>
+  
+  <tr><td>925</td><td>AL359921.2</td></tr>
+  
+  <tr><td>926</td><td>TMEM210</td></tr>
+  
+  <tr><td>927</td><td>AC020928.1</td></tr>
+  
+  <tr><td>928</td><td>CCNL1</td></tr>
+  
+  <tr><td>929</td><td>ZNF562</td></tr>
+  
+  <tr><td>930</td><td>PAQR8</td></tr>
+  
+  <tr><td>931</td><td>ANAPC2</td></tr>
+  
+  <tr><td>932</td><td>NRIP3</td></tr>
+  
+  <tr><td>933</td><td>CEP41</td></tr>
+  
+  <tr><td>934</td><td>FOXP3</td></tr>
+  
+  <tr><td>935</td><td>DHRS1</td></tr>
+  
+  <tr><td>936</td><td>MS4A6A</td></tr>
+  
+  <tr><td>937</td><td>DYSF</td></tr>
+  
+  <tr><td>938</td><td>APOBEC3H</td></tr>
+  
+  <tr><td>939</td><td>LINC00899</td></tr>
+  
+  <tr><td>940</td><td>KIDINS220</td></tr>
+  
+  <tr><td>941</td><td>FGR</td></tr>
+  
+  <tr><td>942</td><td>AC007996.1</td></tr>
+  
+  <tr><td>943</td><td>TIPIN</td></tr>
+  
+  <tr><td>944</td><td>ITM2C</td></tr>
+  
+  <tr><td>945</td><td>CCR5</td></tr>
+  
+  <tr><td>946</td><td>LARP7</td></tr>
+  
+  <tr><td>947</td><td>GIMAP4</td></tr>
+  
+  <tr><td>948</td><td>GTPBP8</td></tr>
+  
+  <tr><td>949</td><td>DMTN</td></tr>
+  
+  <tr><td>950</td><td>XRCC4</td></tr>
+  
+  <tr><td>951</td><td>ZNF616</td></tr>
+  
+  <tr><td>952</td><td>CLTCL1</td></tr>
+  
+  <tr><td>953</td><td>RELA</td></tr>
+  
+  <tr><td>954</td><td>MLKL</td></tr>
+  
+  <tr><td>955</td><td>AC108134.3</td></tr>
+  
+  <tr><td>956</td><td>MAP7D1</td></tr>
+  
+  <tr><td>957</td><td>CLEC7A</td></tr>
+  
+  <tr><td>958</td><td>TOP3B</td></tr>
+  
+  <tr><td>959</td><td>SERPING1</td></tr>
+  
+  <tr><td>960</td><td>PARP4</td></tr>
+  
+  <tr><td>961</td><td>PRKAA1</td></tr>
+  
+  <tr><td>962</td><td>PRR12</td></tr>
+  
+  <tr><td>963</td><td>LAT</td></tr>
+  
+  <tr><td>964</td><td>PLCG1</td></tr>
+  
+  <tr><td>965</td><td>SLK</td></tr>
+  
+  <tr><td>966</td><td>ARHGAP25</td></tr>
+  
+  <tr><td>967</td><td>ABLIM1</td></tr>
+  
+  <tr><td>968</td><td>EBI3</td></tr>
+  
+  <tr><td>969</td><td>INTS9</td></tr>
+  
+  <tr><td>970</td><td>CMKLR1</td></tr>
+  
+  <tr><td>971</td><td>C16orf71</td></tr>
+  
+  <tr><td>972</td><td>LCN12</td></tr>
+  
+  <tr><td>973</td><td>STC1</td></tr>
+  
+  <tr><td>974</td><td>MLXIPL</td></tr>
+  
+  <tr><td>975</td><td>AC087742.1</td></tr>
+  
+  <tr><td>976</td><td>GJD3</td></tr>
+  
+  <tr><td>977</td><td>AC106881.1</td></tr>
+  
+  <tr><td>978</td><td>STK10</td></tr>
+  
+  <tr><td>979</td><td>CEP164</td></tr>
+  
+  <tr><td>980</td><td>CPNE7</td></tr>
+  
+  <tr><td>981</td><td>FAM135A</td></tr>
+  
+  <tr><td>982</td><td>IKZF1</td></tr>
+  
+  <tr><td>983</td><td>SLAMF1</td></tr>
+  
+  <tr><td>984</td><td>Z83843.1</td></tr>
+  
+  <tr><td>985</td><td>TNFRSF6B</td></tr>
+  
+  <tr><td>986</td><td>PRNP</td></tr>
+  
+  <tr><td>987</td><td>CST6</td></tr>
+  
+  <tr><td>988</td><td>AC093673.1</td></tr>
+  
+  <tr><td>989</td><td>AQP3</td></tr>
+  
+  <tr><td>990</td><td>APBB1IP</td></tr>
+  
+  <tr><td>991</td><td>RNF150</td></tr>
+  
+  <tr><td>992</td><td>TRIP11</td></tr>
+  
+  <tr><td>993</td><td>NR4A3</td></tr>
+  
+  <tr><td>994</td><td>PLAT</td></tr>
+  
+  <tr><td>995</td><td>GRK2</td></tr>
+  
+  <tr><td>996</td><td>CEL</td></tr>
+  
+  <tr><td>997</td><td>SLC27A1</td></tr>
+  
+  <tr><td>998</td><td>SLCO2B1</td></tr>
+  
+  <tr><td>999</td><td>ZP3</td></tr>
+  
+  <tr><td>1000</td><td>RBM12B</td></tr>
+  
+  <tr><td>1001</td><td>TRIOBP</td></tr>
+  
+  <tr><td>1002</td><td>AC093157.1</td></tr>
+  
+  <tr><td>1003</td><td>ENTR1</td></tr>
+  
+  <tr><td>1004</td><td>CCL17</td></tr>
+  
+  <tr><td>1005</td><td>ARL11</td></tr>
+  
+  <tr><td>1006</td><td>AIM2</td></tr>
+  
+  <tr><td>1007</td><td>FXYD2</td></tr>
+  
+  <tr><td>1008</td><td>ADAM22</td></tr>
+  
+  <tr><td>1009</td><td>P2RY10</td></tr>
+  
+  <tr><td>1010</td><td>TMEM8A</td></tr>
+  
+  <tr><td>1011</td><td>MSR1</td></tr>
+  
+  <tr><td>1012</td><td>NIBAN1</td></tr>
+  
+  <tr><td>1013</td><td>CDKN1C</td></tr>
+  
+  <tr><td>1014</td><td>TSEN2</td></tr>
+  
+  <tr><td>1015</td><td>SYT11</td></tr>
+  
+  <tr><td>1016</td><td>MTFP1</td></tr>
+  
+  <tr><td>1017</td><td>CRYBA2</td></tr>
+  
+  <tr><td>1018</td><td>SH3KBP1</td></tr>
+  
+  <tr><td>1019</td><td>AVEN</td></tr>
+  
+  <tr><td>1020</td><td>AC106820.4</td></tr>
+  
+  <tr><td>1021</td><td>SNHG14</td></tr>
+  
+  <tr><td>1022</td><td>SLC6A16</td></tr>
+  
+  <tr><td>1023</td><td>TECPR1</td></tr>
+  
+  <tr><td>1024</td><td>CILP</td></tr>
+  
+  <tr><td>1025</td><td>VNN2</td></tr>
+  
+  <tr><td>1026</td><td>LINC01116</td></tr>
+  
+  <tr><td>1027</td><td>FAM53A</td></tr>
+  
+  <tr><td>1028</td><td>FMNL3</td></tr>
+  
+  <tr><td>1029</td><td>DIAPH1</td></tr>
+  
+  <tr><td>1030</td><td>AC239799.1</td></tr>
+  
+  <tr><td>1031</td><td>TBX2</td></tr>
+  
+  <tr><td>1032</td><td>PALM</td></tr>
+  
+  <tr><td>1033</td><td>PIWIL4</td></tr>
+  
+  <tr><td>1034</td><td>CCL8</td></tr>
+  
+  <tr><td>1035</td><td>TOMM40L</td></tr>
+  
+  <tr><td>1036</td><td>HSD17B12</td></tr>
+  
+  <tr><td>1037</td><td>LINC02193</td></tr>
+  
+  <tr><td>1038</td><td>AP002360.1</td></tr>
+  
+  <tr><td>1039</td><td>ITGAD</td></tr>
+  
+  <tr><td>1040</td><td>SPTAN1</td></tr>
+  
+  <tr><td>1041</td><td>NATD1</td></tr>
+  
+  <tr><td>1042</td><td>CTLA4</td></tr>
+  
+  <tr><td>1043</td><td>REC8</td></tr>
+  
+  <tr><td>1044</td><td>AC005332.7</td></tr>
+  
+  <tr><td>1045</td><td>AXL</td></tr>
+  
+  <tr><td>1046</td><td>RBPJ</td></tr>
+  
+  <tr><td>1047</td><td>ST8SIA1</td></tr>
+  
+  <tr><td>1048</td><td>LILRB2</td></tr>
+  
+  <tr><td>1049</td><td>CTC1</td></tr>
+  
+  <tr><td>1050</td><td>JAK3</td></tr>
+  
+  <tr><td>1051</td><td>TOX2</td></tr>
+  
+  <tr><td>1052</td><td>GEN1</td></tr>
+  
+  <tr><td>1053</td><td>TCFL5</td></tr>
+  
+  <tr><td>1054</td><td>GPR68</td></tr>
+  
+  <tr><td>1055</td><td>ASTE1</td></tr>
+  
+  <tr><td>1056</td><td>LOXL3</td></tr>
+  
+  <tr><td>1057</td><td>HSD17B7</td></tr>
+  
+  <tr><td>1058</td><td>FAM124A</td></tr>
+  
+  <tr><td>1059</td><td>RNF38</td></tr>
+  
+  <tr><td>1060</td><td>ZDHHC2</td></tr>
+  
+  <tr><td>1061</td><td>PGM5</td></tr>
+  
+  <tr><td>1062</td><td>IFI44</td></tr>
+  
+  <tr><td>1063</td><td>KDM4C</td></tr>
+  
+  <tr><td>1064</td><td>AC005899.6</td></tr>
+  
+  <tr><td>1065</td><td>ARMC5</td></tr>
+  
+  <tr><td>1066</td><td>NAA25</td></tr>
+  
+  <tr><td>1067</td><td>CXCR4</td></tr>
+  
+  <tr><td>1068</td><td>TNIK</td></tr>
+  
+  <tr><td>1069</td><td>CEP104</td></tr>
+  
+  <tr><td>1070</td><td>LDLRAD1</td></tr>
+  
+  <tr><td>1071</td><td>ANKMY2</td></tr>
+  
+  <tr><td>1072</td><td>PHACTR4</td></tr>
+  
+  <tr><td>1073</td><td>AFAP1</td></tr>
+  
+  <tr><td>1074</td><td>TRGC2</td></tr>
+  
+  <tr><td>1075</td><td>ZSCAN30</td></tr>
+  
+  <tr><td>1076</td><td>SNTB2</td></tr>
+  
+  <tr><td>1077</td><td>AC008915.2</td></tr>
+  
+  <tr><td>1078</td><td>ITGAM</td></tr>
+  
+  <tr><td>1079</td><td>KIF3A</td></tr>
+  
+  <tr><td>1080</td><td>FAM219A</td></tr>
+  
+  <tr><td>1081</td><td>SPHK2</td></tr>
+  
+  <tr><td>1082</td><td>GSTM1</td></tr>
+  
+  <tr><td>1083</td><td>GAPVD1</td></tr>
+  
+  <tr><td>1084</td><td>CYB561D2-1</td></tr>
+  
+  <tr><td>1085</td><td>ST3GAL2</td></tr>
+  
+  <tr><td>1086</td><td>ZNF518A</td></tr>
+  
+  <tr><td>1087</td><td>MAST3</td></tr>
+  
+  <tr><td>1088</td><td>TRAF6</td></tr>
+  
+  <tr><td>1089</td><td>PLAC8L1</td></tr>
+  
+  <tr><td>1090</td><td>NRF1</td></tr>
+  
+  <tr><td>1091</td><td>KAT2B</td></tr>
+  
+  <tr><td>1092</td><td>PGGHG</td></tr>
+  
+  <tr><td>1093</td><td>AL031847.1</td></tr>
+  
+  <tr><td>1094</td><td>SUSD2</td></tr>
+  
+  <tr><td>1095</td><td>TLR1</td></tr>
+  
+  <tr><td>1096</td><td>CCDC30</td></tr>
+  
+  <tr><td>1097</td><td>CCDC66</td></tr>
+  
+  <tr><td>1098</td><td>REL</td></tr>
+  
+  <tr><td>1099</td><td>NRROS</td></tr>
+  
+  <tr><td>1100</td><td>TAZ</td></tr>
+  
+  <tr><td>1101</td><td>RGS3</td></tr>
+  
+  <tr><td>1102</td><td>CPM</td></tr>
+  
+  <tr><td>1103</td><td>CCDC84</td></tr>
+  
+  <tr><td>1104</td><td>WAC-AS1</td></tr>
+  
+  <tr><td>1105</td><td>FOXRED2</td></tr>
+  
+  <tr><td>1106</td><td>ZSWIM4</td></tr>
+  
+  <tr><td>1107</td><td>ADAP2</td></tr>
+  
+  <tr><td>1108</td><td>SEC24C</td></tr>
+  
+  <tr><td>1109</td><td>AC083798.2</td></tr>
+  
+  <tr><td>1110</td><td>ZNF473</td></tr>
+  
+  <tr><td>1111</td><td>IGHM</td></tr>
+  
+  <tr><td>1112</td><td>GAB2</td></tr>
+  
+  <tr><td>1113</td><td>ICOS</td></tr>
+  
+  <tr><td>1114</td><td>STX11</td></tr>
+  
+  <tr><td>1115</td><td>PARD6A</td></tr>
+  
+  <tr><td>1116</td><td>MICAL1</td></tr>
+  
+  <tr><td>1117</td><td>LFNG</td></tr>
+  
+  <tr><td>1118</td><td>ZNF594</td></tr>
+  
+  <tr><td>1119</td><td>AL358852.1</td></tr>
+  
+  <tr><td>1120</td><td>TRIM38</td></tr>
+  
+  <tr><td>1121</td><td>IPCEF1</td></tr>
+  
+  <tr><td>1122</td><td>EVI2A</td></tr>
+  
+  <tr><td>1123</td><td>SERPINB9P1</td></tr>
+  
+  <tr><td>1124</td><td>CCDC154</td></tr>
+  
+  <tr><td>1125</td><td>CACNB1</td></tr>
+  
+  <tr><td>1126</td><td>LINC01963</td></tr>
+  
+  <tr><td>1127</td><td>PSTPIP1</td></tr>
+  
+  <tr><td>1128</td><td>SLC30A4</td></tr>
+  
+  <tr><td>1129</td><td>TMEM178A</td></tr>
+  
+  <tr><td>1130</td><td>ZNF493</td></tr>
+  
+  <tr><td>1131</td><td>AGFG2</td></tr>
+  
+  <tr><td>1132</td><td>APOL4</td></tr>
+  
+  <tr><td>1133</td><td>TMEM44</td></tr>
+  
+  <tr><td>1134</td><td>AC008105.3</td></tr>
+  
+  <tr><td>1135</td><td>ALOX5AP</td></tr>
+  
+  <tr><td>1136</td><td>FAM183A</td></tr>
+  
+  <tr><td>1137</td><td>NFIC</td></tr>
+  
+  <tr><td>1138</td><td>ERP44</td></tr>
+  
+  <tr><td>1139</td><td>OTX1</td></tr>
+  
+  <tr><td>1140</td><td>CDK14</td></tr>
+  
+  <tr><td>1141</td><td>NOTCH2NLA</td></tr>
+  
+  <tr><td>1142</td><td>MCOLN2</td></tr>
+  
+  <tr><td>1143</td><td>ZSWIM6</td></tr>
+  
+  <tr><td>1144</td><td>ZNF883</td></tr>
+  
+  <tr><td>1145</td><td>ATPAF2</td></tr>
+  
+  <tr><td>1146</td><td>LAT2</td></tr>
+  
+  <tr><td>1147</td><td>SCN1B</td></tr>
+  
+  <tr><td>1148</td><td>LZIC</td></tr>
+  
+  <tr><td>1149</td><td>GSTM4</td></tr>
+  
+  <tr><td>1150</td><td>CCDC25</td></tr>
+  
+  <tr><td>1151</td><td>AC040977.1</td></tr>
+  
+  <tr><td>1152</td><td>DOCK4</td></tr>
+  
+  <tr><td>1153</td><td>TNFAIP8</td></tr>
+  
+  <tr><td>1154</td><td>TESPA1</td></tr>
+  
+  <tr><td>1155</td><td>AL021707.2</td></tr>
+  
+  <tr><td>1156</td><td>BPIFB1</td></tr>
+  
+  <tr><td>1157</td><td>C1orf162</td></tr>
+  
+  <tr><td>1158</td><td>ZMAT1</td></tr>
+  
+  <tr><td>1159</td><td>LUZP1</td></tr>
+  
+  <tr><td>1160</td><td>POP1</td></tr>
+  
+  <tr><td>1161</td><td>DNM3</td></tr>
+  
+  <tr><td>1162</td><td>LINC00685</td></tr>
+  
+  <tr><td>1163</td><td>ARHGAP44</td></tr>
+  
+  <tr><td>1164</td><td>STK11</td></tr>
+  
+  <tr><td>1165</td><td>GNL3L</td></tr>
+  
+  <tr><td>1166</td><td>RAPGEF3</td></tr>
+  
+  <tr><td>1167</td><td>TLR2</td></tr>
+  
+  <tr><td>1168</td><td>LINC01871</td></tr>
+  
+  <tr><td>1169</td><td>XK</td></tr>
+  
+  <tr><td>1170</td><td>GFI1</td></tr>
+  
+  <tr><td>1171</td><td>SLC15A2</td></tr>
+  
+  <tr><td>1172</td><td>ZBTB40</td></tr>
+  
+  <tr><td>1173</td><td>HSD11B1</td></tr>
+  
+  <tr><td>1174</td><td>ADM2</td></tr>
+  
+  <tr><td>1175</td><td>INAFM2</td></tr>
+  
+  <tr><td>1176</td><td>PRXL2B</td></tr>
+  
+  <tr><td>1177</td><td>TRAF3IP3</td></tr>
+  
+  <tr><td>1178</td><td>RBFOX2</td></tr>
+  
+  <tr><td>1179</td><td>FAM167B</td></tr>
+  
+  <tr><td>1180</td><td>LIPE</td></tr>
+  
+  <tr><td>1181</td><td>FDCSP</td></tr>
+  
+  <tr><td>1182</td><td>FAM13A-AS1</td></tr>
+  
+  <tr><td>1183</td><td>IGHGP</td></tr>
+  
+  <tr><td>1184</td><td>CHIT1</td></tr>
+  
+  <tr><td>1185</td><td>ICMT</td></tr>
+  
+  <tr><td>1186</td><td>LIN52</td></tr>
+  
+  <tr><td>1187</td><td>ANOS1</td></tr>
+  
+  <tr><td>1188</td><td>GNG2</td></tr>
+  
+  <tr><td>1189</td><td>ARHGAP5-AS1</td></tr>
+  
+  <tr><td>1190</td><td>DPEP2</td></tr>
+  
+  <tr><td>1191</td><td>MICAL3</td></tr>
+  
+  <tr><td>1192</td><td>BACE1</td></tr>
+  
+  <tr><td>1193</td><td>ZSCAN22</td></tr>
+  
+  <tr><td>1194</td><td>AL049795.2</td></tr>
+  
+  <tr><td>1195</td><td>KLHL5</td></tr>
+  
+  <tr><td>1196</td><td>TRPC1</td></tr>
+  
+  <tr><td>1197</td><td>PTGES</td></tr>
+  
+  <tr><td>1198</td><td>MPP5</td></tr>
+  
+  <tr><td>1199</td><td>CLEC10A</td></tr>
+  
+  <tr><td>1200</td><td>ERICH1</td></tr>
+  
+  <tr><td>1201</td><td>DLG5-AS1</td></tr>
+  
+  <tr><td>1202</td><td>UPF2</td></tr>
+  
+  <tr><td>1203</td><td>NCKAP1L</td></tr>
+  
+  <tr><td>1204</td><td>CLU</td></tr>
+  
+  <tr><td>1205</td><td>BTBD8</td></tr>
+  
+  <tr><td>1206</td><td>MERTK</td></tr>
+  
+  <tr><td>1207</td><td>BTLA</td></tr>
+  
+  <tr><td>1208</td><td>TCEANC2</td></tr>
+  
+  <tr><td>1209</td><td>SREK1</td></tr>
+  
+  <tr><td>1210</td><td>RIPOR2</td></tr>
+  
+  <tr><td>1211</td><td>FUT7</td></tr>
+  
+  <tr><td>1212</td><td>BMP2K</td></tr>
+  
+  <tr><td>1213</td><td>FRMD8</td></tr>
+  
+  <tr><td>1214</td><td>PIK3R5</td></tr>
+  
+  <tr><td>1215</td><td>TM6SF1</td></tr>
+  
+  <tr><td>1216</td><td>TTC21A</td></tr>
+  
+  <tr><td>1217</td><td>ZNF518B</td></tr>
+  
+  <tr><td>1218</td><td>FGF13</td></tr>
+  
+  <tr><td>1219</td><td>GHR</td></tr>
+  
+  <tr><td>1220</td><td>MIER1</td></tr>
+  
+  <tr><td>1221</td><td>ANKS3</td></tr>
+  
+  <tr><td>1222</td><td>BX255925.1</td></tr>
+  
+  <tr><td>1223</td><td>AC004889.1</td></tr>
+  
+  <tr><td>1224</td><td>IRS2</td></tr>
+  
+  <tr><td>1225</td><td>PTPDC1</td></tr>
+  
+  <tr><td>1226</td><td>CATSPER2</td></tr>
+  
+  <tr><td>1227</td><td>WTIP</td></tr>
+  
+  <tr><td>1228</td><td>ERCC4</td></tr>
+  
+  <tr><td>1229</td><td>AC026740.1</td></tr>
+  
+  <tr><td>1230</td><td>AP5S1</td></tr>
+  
+  <tr><td>1231</td><td>NPIPB2</td></tr>
+  
+  <tr><td>1232</td><td>AC008555.4</td></tr>
+  
+  <tr><td>1233</td><td>LINC00667</td></tr>
+  
+  <tr><td>1234</td><td>WDR89</td></tr>
+  
+  <tr><td>1235</td><td>MRTFA</td></tr>
+  
+  <tr><td>1236</td><td>H6PD</td></tr>
+  
+  <tr><td>1237</td><td>PARPBP</td></tr>
+  
+  <tr><td>1238</td><td>ZNF615</td></tr>
+  
+  <tr><td>1239</td><td>ANO9</td></tr>
+  
+  <tr><td>1240</td><td>APAF1</td></tr>
+  
+  <tr><td>1241</td><td>PIK3AP1</td></tr>
+  
+  <tr><td>1242</td><td>WDR19</td></tr>
+  
+  <tr><td>1243</td><td>ANKDD1A</td></tr>
+  
+  <tr><td>1244</td><td>AC018553.1</td></tr>
+  
+  <tr><td>1245</td><td>CHD2</td></tr>
+  
+  <tr><td>1246</td><td>RHCG</td></tr>
+  
+  <tr><td>1247</td><td>TRIM56</td></tr>
+  
+  <tr><td>1248</td><td>LIG1</td></tr>
+  
+  <tr><td>1249</td><td>SACM1L</td></tr>
+  
+  <tr><td>1250</td><td>ATP8A1</td></tr>
+  
+  <tr><td>1251</td><td>C1QTNF12</td></tr>
+  
+  <tr><td>1252</td><td>OASL</td></tr>
+  
+  <tr><td>1253</td><td>TIMP3</td></tr>
+  
+  <tr><td>1254</td><td>HUNK</td></tr>
+  
+  <tr><td>1255</td><td>MBLAC1</td></tr>
+  
+  <tr><td>1256</td><td>LINC02609</td></tr>
+  
+  <tr><td>1257</td><td>ITGB2-AS1</td></tr>
+  
+  <tr><td>1258</td><td>MAD1L1</td></tr>
+  
+  <tr><td>1259</td><td>CCDC69</td></tr>
+  
+  <tr><td>1260</td><td>NRXN2</td></tr>
+  
+  <tr><td>1261</td><td>ABCA7</td></tr>
+  
+  <tr><td>1262</td><td>SNRK-AS1</td></tr>
+  
+  <tr><td>1263</td><td>CAPN6</td></tr>
+  
+  <tr><td>1264</td><td>ZNF133</td></tr>
+  
+  <tr><td>1265</td><td>GRAP2</td></tr>
+  
+  <tr><td>1266</td><td>ZFHX2</td></tr>
+  
+  <tr><td>1267</td><td>PCAT19</td></tr>
+  
+  <tr><td>1268</td><td>TSPAN4</td></tr>
+  
+  <tr><td>1269</td><td>NOL3</td></tr>
+  
+  <tr><td>1270</td><td>MSANTD4</td></tr>
+  
+  <tr><td>1271</td><td>SH2D2A</td></tr>
+  
+  <tr><td>1272</td><td>NR5A2</td></tr>
+  
+  <tr><td>1273</td><td>STX1B</td></tr>
+  
+  <tr><td>1274</td><td>RNF146</td></tr>
+  
+  <tr><td>1275</td><td>MYO1E</td></tr>
+  
+  <tr><td>1276</td><td>LINC01411</td></tr>
+  
+  <tr><td>1277</td><td>PLEKHO2</td></tr>
+  
+  <tr><td>1278</td><td>GIMAP8</td></tr>
+  
+  <tr><td>1279</td><td>ZNF341</td></tr>
+  
+  <tr><td>1280</td><td>PPP1R16B</td></tr>
+  
+  <tr><td>1281</td><td>TBC1D2</td></tr>
+  
+  <tr><td>1282</td><td>AP001816.1</td></tr>
+  
+  <tr><td>1283</td><td>FAM160B2</td></tr>
+  
+  <tr><td>1284</td><td>IRX6</td></tr>
+  
+  <tr><td>1285</td><td>AAK1</td></tr>
+  
+  <tr><td>1286</td><td>IGFL1</td></tr>
+  
+  <tr><td>1287</td><td>PTGER4</td></tr>
+  
+  <tr><td>1288</td><td>SIRPG</td></tr>
+  
+  <tr><td>1289</td><td>TBX21</td></tr>
+  
+  <tr><td>1290</td><td>CDC6</td></tr>
+  
+  <tr><td>1291</td><td>NCALD</td></tr>
+  
+  <tr><td>1292</td><td>TBXA2R</td></tr>
+  
+  <tr><td>1293</td><td>LINC01857</td></tr>
+  
+  <tr><td>1294</td><td>WDR35</td></tr>
+  
+  <tr><td>1295</td><td>TMEM222</td></tr>
+  
+  <tr><td>1296</td><td>TNFRSF1B</td></tr>
+  
+  <tr><td>1297</td><td>FBXO8</td></tr>
+  
+  <tr><td>1298</td><td>PAQR3</td></tr>
+  
+  <tr><td>1299</td><td>ADCY7</td></tr>
+  
+  <tr><td>1300</td><td>SLA2</td></tr>
+  
+  <tr><td>1301</td><td>CBX6</td></tr>
+  
+  <tr><td>1302</td><td>CASS4</td></tr>
+  
+  <tr><td>1303</td><td>RRP7A</td></tr>
+  
+  <tr><td>1304</td><td>ATP9B</td></tr>
+  
+  <tr><td>1305</td><td>JMJD7</td></tr>
+  
+  <tr><td>1306</td><td>GZMM</td></tr>
+  
+  <tr><td>1307</td><td>ZNF610</td></tr>
+  
+  <tr><td>1308</td><td>NLRP3</td></tr>
+  
+  <tr><td>1309</td><td>PRKCQ-AS1</td></tr>
+  
+  <tr><td>1310</td><td>LINC002481</td></tr>
+  
+  <tr><td>1311</td><td>GNRH1</td></tr>
+  
+  <tr><td>1312</td><td>PHF2</td></tr>
+  
+  <tr><td>1313</td><td>RPUSD4</td></tr>
+  
+  <tr><td>1314</td><td>PINX1</td></tr>
+  
+  <tr><td>1315</td><td>FCHSD1</td></tr>
+  
+  <tr><td>1316</td><td>LRG1</td></tr>
+  
+  <tr><td>1317</td><td>CLDN11</td></tr>
+  
+  <tr><td>1318</td><td>TNRC6A</td></tr>
+  
+  <tr><td>1319</td><td>CHD7</td></tr>
+  
+  <tr><td>1320</td><td>AKAP13</td></tr>
+  
+  <tr><td>1321</td><td>DOCK11</td></tr>
+  
+  <tr><td>1322</td><td>ZNF774</td></tr>
+  
+  <tr><td>1323</td><td>PRDM8</td></tr>
+  
+  <tr><td>1324</td><td>AQP11</td></tr>
+  
+  <tr><td>1325</td><td>SH3BGRL3</td></tr>
+  
+  <tr><td>1326</td><td>GSTM2</td></tr>
+  
+  <tr><td>1327</td><td>RERE</td></tr>
+  
+  <tr><td>1328</td><td>KANSL1</td></tr>
+  
+  <tr><td>1329</td><td>EPSTI1</td></tr>
+  
+  <tr><td>1330</td><td>RAB8B</td></tr>
+  
+  <tr><td>1331</td><td>IL7R</td></tr>
+  
+  <tr><td>1332</td><td>IL17RA</td></tr>
+  
+  <tr><td>1333</td><td>AP000866.1</td></tr>
+  
+  <tr><td>1334</td><td>SLC47A1</td></tr>
+  
+  <tr><td>1335</td><td>AKNA</td></tr>
+  
+  <tr><td>1336</td><td>MARCO</td></tr>
+  
+  <tr><td>1337</td><td>RNF169</td></tr>
+  
+  <tr><td>1338</td><td>AC068587.4</td></tr>
+  
+  <tr><td>1339</td><td>SNAI3</td></tr>
+  
+  <tr><td>1340</td><td>ZNF436-AS1</td></tr>
+  
+  <tr><td>1341</td><td>CRTAM</td></tr>
+  
+  <tr><td>1342</td><td>MBNL2</td></tr>
+  
+  <tr><td>1343</td><td>ZNF77</td></tr>
+  
+  <tr><td>1344</td><td>ARGLU1</td></tr>
+  
+  <tr><td>1345</td><td>CEP290</td></tr>
+  
+  <tr><td>1346</td><td>AC015726.1</td></tr>
+  
+  <tr><td>1347</td><td>AL645933.2</td></tr>
+  
+  <tr><td>1348</td><td>CD14</td></tr>
+  
+  <tr><td>1349</td><td>NUP214</td></tr>
+  
+  <tr><td>1350</td><td>TSPAN17</td></tr>
+  
+  <tr><td>1351</td><td>AC147651.1</td></tr>
+  
+  <tr><td>1352</td><td>SCART1</td></tr>
+  
+  <tr><td>1353</td><td>KLF13</td></tr>
+  
+  <tr><td>1354</td><td>FERMT1</td></tr>
+  
+  <tr><td>1355</td><td>SLC9A9</td></tr>
+  
+  <tr><td>1356</td><td>AGER</td></tr>
+  
+  <tr><td>1357</td><td>RCSD1</td></tr>
+  
+  <tr><td>1358</td><td>CACNA1D</td></tr>
+  
+  <tr><td>1359</td><td>ZHX3</td></tr>
+  
+  <tr><td>1360</td><td>RBP5</td></tr>
+  
+  <tr><td>1361</td><td>CLIP1</td></tr>
+  
+  <tr><td>1362</td><td>MTHFR</td></tr>
+  
+  <tr><td>1363</td><td>PYHIN1</td></tr>
+  
+  <tr><td>1364</td><td>DPYD</td></tr>
+  
+  <tr><td>1365</td><td>OSBPL10</td></tr>
+  
+  <tr><td>1366</td><td>RASA3</td></tr>
+  
+  <tr><td>1367</td><td>ZNF441</td></tr>
+  
+  <tr><td>1368</td><td>CMTM7</td></tr>
+  
+  <tr><td>1369</td><td>ICA1L</td></tr>
+  
+  <tr><td>1370</td><td>FERMT3</td></tr>
+  
+  <tr><td>1371</td><td>SLC8A1</td></tr>
+  
+  <tr><td>1372</td><td>AGAP2</td></tr>
+  
+  <tr><td>1373</td><td>RAB27A</td></tr>
+  
+  <tr><td>1374</td><td>PACS1</td></tr>
+  
+  <tr><td>1375</td><td>ARHGEF6</td></tr>
+  
+  <tr><td>1376</td><td>NFKBID</td></tr>
+  
+  <tr><td>1377</td><td>VIM-AS1</td></tr>
+  
+  <tr><td>1378</td><td>AUH</td></tr>
+  
+  <tr><td>1379</td><td>WNT6</td></tr>
+  
+  <tr><td>1380</td><td>SIGLEC7</td></tr>
+  
+  <tr><td>1381</td><td>PIEZO2</td></tr>
+  
+  <tr><td>1382</td><td>SH3BGRL2</td></tr>
+  
+  <tr><td>1383</td><td>WDR31</td></tr>
+  
+  <tr><td>1384</td><td>TRAT1</td></tr>
+  
+  <tr><td>1385</td><td>FGD2</td></tr>
+  
+  <tr><td>1386</td><td>GPR35</td></tr>
+  
+  <tr><td>1387</td><td>FAM89B</td></tr>
+  
+  <tr><td>1388</td><td>DGKA</td></tr>
+  
+  <tr><td>1389</td><td>HMGXB4</td></tr>
+  
+  <tr><td>1390</td><td>STK4</td></tr>
+  
+  <tr><td>1391</td><td>MBNL1-AS1</td></tr>
+  
+  <tr><td>1392</td><td>ZFHX2-AS1</td></tr>
+  
+  <tr><td>1393</td><td>LRRC8C</td></tr>
+  
+  <tr><td>1394</td><td>NDUFS1</td></tr>
+  
+  <tr><td>1395</td><td>ZNF528</td></tr>
+  
+  <tr><td>1396</td><td>LINC00893</td></tr>
+  
+  <tr><td>1397</td><td>ARRDC4</td></tr>
+  
+  <tr><td>1398</td><td>DNAJC24</td></tr>
+  
+  <tr><td>1399</td><td>CCDC18-AS1</td></tr>
+  
+  <tr><td>1400</td><td>PLPP6</td></tr>
+  
+  <tr><td>1401</td><td>FLII</td></tr>
+  
+  <tr><td>1402</td><td>AC080013.1</td></tr>
+  
+  <tr><td>1403</td><td>CDC42EP2</td></tr>
+  
+  <tr><td>1404</td><td>CNPY4</td></tr>
+  
+  <tr><td>1405</td><td>TRPM2</td></tr>
+  
+  <tr><td>1406</td><td>RBM26</td></tr>
+  
+  <tr><td>1407</td><td>GIMAP7</td></tr>
+  
+  <tr><td>1408</td><td>PML</td></tr>
+  
+  <tr><td>1409</td><td>FCHO1</td></tr>
+  
+  <tr><td>1410</td><td>TLR4</td></tr>
+  
+  <tr><td>1411</td><td>AC092944.1</td></tr>
+  
+  <tr><td>1412</td><td>RBM28</td></tr>
+  
+  <tr><td>1413</td><td>NIPBL</td></tr>
+  
+  <tr><td>1414</td><td>RGS1</td></tr>
+  
+  <tr><td>1415</td><td>TPR</td></tr>
+  
+  <tr><td>1416</td><td>RNASEL</td></tr>
+  
+  <tr><td>1417</td><td>SLC12A9</td></tr>
+  
+  <tr><td>1418</td><td>COLGALT1</td></tr>
+  
+  <tr><td>1419</td><td>PODXL</td></tr>
+  
+  <tr><td>1420</td><td>IL6R</td></tr>
+  
+  <tr><td>1421</td><td>TRAPPC11</td></tr>
+  
+  <tr><td>1422</td><td>MAP2K3</td></tr>
+  
+  <tr><td>1423</td><td>IGFBP3</td></tr>
+  
+  <tr><td>1424</td><td>LGALS9</td></tr>
+  
+  <tr><td>1425</td><td>LY6H</td></tr>
+  
+  <tr><td>1426</td><td>CD33</td></tr>
+  
+  <tr><td>1427</td><td>KLRG1</td></tr>
+  
+  <tr><td>1428</td><td>SPEGNB</td></tr>
+  
+  <tr><td>1429</td><td>AC138696.2</td></tr>
+  
+  <tr><td>1430</td><td>DHRS9</td></tr>
+  
+  <tr><td>1431</td><td>GIN1</td></tr>
+  
+  <tr><td>1432</td><td>SLC30A7</td></tr>
+  
+  <tr><td>1433</td><td>PCBP3</td></tr>
+  
+  <tr><td>1434</td><td>ABCA2</td></tr>
+  
+  <tr><td>1435</td><td>SYNGR3</td></tr>
+  
+  <tr><td>1436</td><td>LRRC8D</td></tr>
+  
+  <tr><td>1437</td><td>TMEM88</td></tr>
+  
+  <tr><td>1438</td><td>KANK1</td></tr>
+  
+  <tr><td>1439</td><td>CCL3</td></tr>
+  
+  <tr><td>1440</td><td>GLIPR1</td></tr>
+  
+  <tr><td>1441</td><td>WDFY4</td></tr>
+  
+  <tr><td>1442</td><td>ENPP4</td></tr>
+  
+  <tr><td>1443</td><td>UHRF2</td></tr>
+  
+  <tr><td>1444</td><td>CCDC74B</td></tr>
+  
+  <tr><td>1445</td><td>PKN3</td></tr>
+  
+  <tr><td>1446</td><td>KCNK3</td></tr>
+  
+  <tr><td>1447</td><td>C16orf54</td></tr>
+  
+  <tr><td>1448</td><td>CRMP1</td></tr>
+  
+  <tr><td>1449</td><td>MIAT</td></tr>
+  
+  <tr><td>1450</td><td>RALB</td></tr>
+  
+  <tr><td>1451</td><td>CNOT7</td></tr>
+  
+  <tr><td>1452</td><td>ZNF646</td></tr>
+  
+  <tr><td>1453</td><td>AL355297.4</td></tr>
+  
+  <tr><td>1454</td><td>SERPINI1</td></tr>
+  
+  <tr><td>1455</td><td>GORAB</td></tr>
+  
+  <tr><td>1456</td><td>PARP15</td></tr>
+  
+  <tr><td>1457</td><td>ZNF483</td></tr>
+  
+  <tr><td>1458</td><td>NCF1</td></tr>
+  
+  <tr><td>1459</td><td>SLFN13</td></tr>
+  
+  <tr><td>1460</td><td>RAB42</td></tr>
+  
+  <tr><td>1461</td><td>UPF3B</td></tr>
+  
+  <tr><td>1462</td><td>LINC00641</td></tr>
+  
+  <tr><td>1463</td><td>ACSL4</td></tr>
+  
+  <tr><td>1464</td><td>PITPNM1</td></tr>
+  
+  <tr><td>1465</td><td>ITK</td></tr>
+  
+  <tr><td>1466</td><td>TRABD2A</td></tr>
+  
+  <tr><td>1467</td><td>MITF</td></tr>
+  
+  <tr><td>1468</td><td>CDK8</td></tr>
+  
+  <tr><td>1469</td><td>LRP5</td></tr>
+  
+  <tr><td>1470</td><td>ZNF789</td></tr>
+  
+  <tr><td>1471</td><td>TNRC6C</td></tr>
+  
+  <tr><td>1472</td><td>NPFF</td></tr>
+  
+  <tr><td>1473</td><td>ZNF831</td></tr>
+  
+  <tr><td>1474</td><td>BRICD5</td></tr>
+  
+  <tr><td>1475</td><td>CD22</td></tr>
+  
+  <tr><td>1476</td><td>SP140</td></tr>
+  
+  <tr><td>1477</td><td>LINC-PINT</td></tr>
+  
+  <tr><td>1478</td><td>SLFN12L</td></tr>
+  
+  <tr><td>1479</td><td>AC018638.7</td></tr>
+  
+  <tr><td>1480</td><td>SLC2A3</td></tr>
+  
+  <tr><td>1481</td><td>PPP1R15A</td></tr>
+  
+  <tr><td>1482</td><td>SFMBT2</td></tr>
+  
+  <tr><td>1483</td><td>LIFR</td></tr>
+  
+  <tr><td>1484</td><td>TACC1</td></tr>
+  
+  <tr><td>1485</td><td>CABP1</td></tr>
+  
+  <tr><td>1486</td><td>LRRC10B</td></tr>
+  
+  <tr><td>1487</td><td>SMIM1</td></tr>
+  
+  <tr><td>1488</td><td>CCDC136</td></tr>
+  
+  <tr><td>1489</td><td>LILRB5</td></tr>
+  
+  <tr><td>1490</td><td>AL117329.1</td></tr>
+  
+  <tr><td>1491</td><td>AC016957.2</td></tr>
+  
+  <tr><td>1492</td><td>RNF215</td></tr>
+  
+  <tr><td>1493</td><td>SNX29</td></tr>
+  
+  <tr><td>1494</td><td>PLCD1</td></tr>
+  
+  <tr><td>1495</td><td>BTBD11</td></tr>
+  
+  <tr><td>1496</td><td>AC008875.3</td></tr>
+  
+  <tr><td>1497</td><td>VPS51</td></tr>
+  
+  <tr><td>1498</td><td>CD2BP2-DT</td></tr>
+  
+  <tr><td>1499</td><td>CD68</td></tr>
+  
+  <tr><td>1500</td><td>EGFL6</td></tr>
+  
+  <tr><td>1501</td><td>AIP</td></tr>
+  
+  <tr><td>1502</td><td>CCR1</td></tr>
+  
+  <tr><td>1503</td><td>ATXN7L2</td></tr>
+  
+  <tr><td>1504</td><td>SLFN11</td></tr>
+  
+  <tr><td>1505</td><td>IRAK1BP1</td></tr>
+  
+  <tr><td>1506</td><td>LIMD2</td></tr>
+  
+  <tr><td>1507</td><td>INTS6L</td></tr>
+  
+  <tr><td>1508</td><td>SRGAP3</td></tr>
+  
+  <tr><td>1509</td><td>REM2</td></tr>
+  
+  <tr><td>1510</td><td>OSR2</td></tr>
+  
+  <tr><td>1511</td><td>NHSL2</td></tr>
+  
+  <tr><td>1512</td><td>FBXO16</td></tr>
+  
+  <tr><td>1513</td><td>S100PBP</td></tr>
+  
+  <tr><td>1514</td><td>CD3EAP</td></tr>
+  
+  <tr><td>1515</td><td>LGI2</td></tr>
+  
+  <tr><td>1516</td><td>HOMER3</td></tr>
+  
+  <tr><td>1517</td><td>ZNF708</td></tr>
+  
+  <tr><td>1518</td><td>PACRGL</td></tr>
+  
+  <tr><td>1519</td><td>SHANK3</td></tr>
+  
+  <tr><td>1520</td><td>PRMT2</td></tr>
+  
+  <tr><td>1521</td><td>KRT32</td></tr>
+  
+  <tr><td>1522</td><td>TCF7</td></tr>
+  
+  <tr><td>1523</td><td>GMEB1</td></tr>
+  
+  <tr><td>1524</td><td>NABP1</td></tr>
+  
+  <tr><td>1525</td><td>RAB11B-AS1</td></tr>
+  
+  <tr><td>1526</td><td>TVP23C</td></tr>
+  
+  <tr><td>1527</td><td>RHOBTB2</td></tr>
+  
+  <tr><td>1528</td><td>FPR3</td></tr>
+  
+  <tr><td>1529</td><td>AC093627.5</td></tr>
+  
+  <tr><td>1530</td><td>SLC41A2</td></tr>
+  
+  <tr><td>1531</td><td>CROT</td></tr>
+  
+  <tr><td>1532</td><td>TAGAP</td></tr>
+  
+  <tr><td>1533</td><td>PAXBP1</td></tr>
+  
+  <tr><td>1534</td><td>POLR3G</td></tr>
+  
+  <tr><td>1535</td><td>KMT2C</td></tr>
+  
+  <tr><td>1536</td><td>SELE</td></tr>
+  
+  <tr><td>1537</td><td>MS4A4A</td></tr>
+  
+  <tr><td>1538</td><td>TULP3</td></tr>
+  
+  <tr><td>1539</td><td>POLQ</td></tr>
+  
+  <tr><td>1540</td><td>TBC1D32</td></tr>
+  
+  <tr><td>1541</td><td>GALNT12</td></tr>
+  
+  <tr><td>1542</td><td>SSH1</td></tr>
+  
+  <tr><td>1543</td><td>SLC35G1</td></tr>
+  
+  <tr><td>1544</td><td>NR6A1</td></tr>
+  
+  <tr><td>1545</td><td>ANAPC4</td></tr>
+  
+  <tr><td>1546</td><td>EPHA4</td></tr>
+  
+  <tr><td>1547</td><td>TUBA4A</td></tr>
+  
+  <tr><td>1548</td><td>PLXNC1</td></tr>
+  
+  <tr><td>1549</td><td>UBASH3A</td></tr>
+  
+  <tr><td>1550</td><td>PANX2</td></tr>
+  
+  <tr><td>1551</td><td>TMEM91</td></tr>
+  
+  <tr><td>1552</td><td>NAMPT</td></tr>
+  
+  <tr><td>1553</td><td>TRAF1</td></tr>
+  
+  <tr><td>1554</td><td>AL391832.2</td></tr>
+  
+  <tr><td>1555</td><td>SLC14A1</td></tr>
+  
+  <tr><td>1556</td><td>SELPLG</td></tr>
+  
+  <tr><td>1557</td><td>C1orf54</td></tr>
+  
+  <tr><td>1558</td><td>FANCE</td></tr>
+  
+  <tr><td>1559</td><td>CCR10</td></tr>
+  
+  <tr><td>1560</td><td>GPR183</td></tr>
+  
+  <tr><td>1561</td><td>ITPR1</td></tr>
+  
+  <tr><td>1562</td><td>EEA1</td></tr>
+  
+  <tr><td>1563</td><td>GDF11</td></tr>
+  
+  <tr><td>1564</td><td>SPRED3</td></tr>
+  
+  <tr><td>1565</td><td>ABCB8</td></tr>
+  
+  <tr><td>1566</td><td>COL27A1</td></tr>
+  
+  <tr><td>1567</td><td>ASB3</td></tr>
+  
+  <tr><td>1568</td><td>AC017104.1</td></tr>
+  
+  <tr><td>1569</td><td>DUSP8</td></tr>
+  
+  <tr><td>1570</td><td>CD37</td></tr>
+  
+  <tr><td>1571</td><td>AC092119.2</td></tr>
+  
+  <tr><td>1572</td><td>QSER1</td></tr>
+  
+  <tr><td>1573</td><td>SLFN5</td></tr>
+  
+  <tr><td>1574</td><td>ZNF419</td></tr>
+  
+  <tr><td>1575</td><td>AC234582.1</td></tr>
+  
+  <tr><td>1576</td><td>BCL11B</td></tr>
+  
+  <tr><td>1577</td><td>ATP8B4</td></tr>
+  
+  <tr><td>1578</td><td>SLC37A2</td></tr>
+  
+  <tr><td>1579</td><td>DOP1A</td></tr>
+  
+  <tr><td>1580</td><td>NASP</td></tr>
+  
+  <tr><td>1581</td><td>ZNF18</td></tr>
+  
+  <tr><td>1582</td><td>ZMAT3</td></tr>
+  
+  <tr><td>1583</td><td>GIMAP1</td></tr>
+  
+  <tr><td>1584</td><td>CYP2S1</td></tr>
+  
+  <tr><td>1585</td><td>PAXIP1-AS2</td></tr>
+  
+  <tr><td>1586</td><td>TENM3</td></tr>
+  
+  <tr><td>1587</td><td>ADAM28</td></tr>
+  
+  <tr><td>1588</td><td>SYT15</td></tr>
+  
+  <tr><td>1589</td><td>ZAP70</td></tr>
+  
+  <tr><td>1590</td><td>CCDC82</td></tr>
+  
+  <tr><td>1591</td><td>GATA2-AS1</td></tr>
+  
+  <tr><td>1592</td><td>GFRA1</td></tr>
+  
+  <tr><td>1593</td><td>SNAPC3</td></tr>
+  
+  <tr><td>1594</td><td>GPD1</td></tr>
+  
+  <tr><td>1595</td><td>FBXO10</td></tr>
+  
+  <tr><td>1596</td><td>LINS1</td></tr>
+  
+  <tr><td>1597</td><td>CCDC107</td></tr>
+  
+  <tr><td>1598</td><td>INHA</td></tr>
+  
+  <tr><td>1599</td><td>RPS6KA3</td></tr>
+  
+  <tr><td>1600</td><td>C1GALT1</td></tr>
+  
+  <tr><td>1601</td><td>KCNJ5</td></tr>
+  
+  <tr><td>1602</td><td>AC016590.3</td></tr>
+  
+  <tr><td>1603</td><td>ITGA9</td></tr>
+  
+  <tr><td>1604</td><td>TMEM64</td></tr>
+  
+  <tr><td>1605</td><td>MTUS1</td></tr>
+  
+  <tr><td>1606</td><td>S1PR4</td></tr>
+  
+  <tr><td>1607</td><td>SHF</td></tr>
+  
+  <tr><td>1608</td><td>NOC3L</td></tr>
+  
+  <tr><td>1609</td><td>KHDC1</td></tr>
+  
+  <tr><td>1610</td><td>GNAI2</td></tr>
+  
+  <tr><td>1611</td><td>DZIP1</td></tr>
+  
+  <tr><td>1612</td><td>GAREM1</td></tr>
+  
+  <tr><td>1613</td><td>THEMIS</td></tr>
+  
+  <tr><td>1614</td><td>ARHGAP42</td></tr>
+  
+  <tr><td>1615</td><td>CBX7</td></tr>
+  
+  <tr><td>1616</td><td>FBXO30</td></tr>
+  
+  <tr><td>1617</td><td>ZCCHC8</td></tr>
+  
+  <tr><td>1618</td><td>EVI2B</td></tr>
+  
+  <tr><td>1619</td><td>FNDC3A</td></tr>
+  
+  <tr><td>1620</td><td>SCMH1</td></tr>
+  
+  <tr><td>1621</td><td>STK32B</td></tr>
+  
+  <tr><td>1622</td><td>ZBTB18</td></tr>
+  
+  <tr><td>1623</td><td>GAS7</td></tr>
+  
+  <tr><td>1624</td><td>COL23A1</td></tr>
+  
+  <tr><td>1625</td><td>TBRG4</td></tr>
+  
+  <tr><td>1626</td><td>KIF21B</td></tr>
+  
+  <tr><td>1627</td><td>TNFRSF25</td></tr>
+  
+  <tr><td>1628</td><td>ATF7IP2</td></tr>
+  
+  <tr><td>1629</td><td>LPCAT4</td></tr>
+  
+  <tr><td>1630</td><td>CILP2</td></tr>
+  
+  <tr><td>1631</td><td>FKBP2</td></tr>
+  
+  <tr><td>1632</td><td>RFTN1</td></tr>
+  
+  <tr><td>1633</td><td>IQGAP2</td></tr>
+  
+  <tr><td>1634</td><td>PLIN3</td></tr>
+  
+  <tr><td>1635</td><td>WDR74</td></tr>
+  
+  <tr><td>1636</td><td>CCDC85B</td></tr>
+  
+  <tr><td>1637</td><td>PEMT</td></tr>
+  
+  <tr><td>1638</td><td>IRAK2</td></tr>
+  
+  <tr><td>1639</td><td>NCF2</td></tr>
+  
+  <tr><td>1640</td><td>INKA2</td></tr>
+  
+  <tr><td>1641</td><td>SNCA</td></tr>
+  
+  <tr><td>1642</td><td>PPARG</td></tr>
+  
+  <tr><td>1643</td><td>IGFBP4</td></tr>
+  
+  <tr><td>1644</td><td>MFSD2A</td></tr>
+  
+  <tr><td>1645</td><td>GLI2</td></tr>
+  
+  <tr><td>1646</td><td>HECTD1</td></tr>
+  
+  <tr><td>1647</td><td>ARHGAP9</td></tr>
+  
+  <tr><td>1648</td><td>GSDMC</td></tr>
+  
+  <tr><td>1649</td><td>TIAM1</td></tr>
+  
+  <tr><td>1650</td><td>CELF2</td></tr>
+  
+  <tr><td>1651</td><td>AP007216.2</td></tr>
+  
+  <tr><td>1652</td><td>AL121601.1</td></tr>
+  
+  <tr><td>1653</td><td>SIGLEC5</td></tr>
+  
+  <tr><td>1654</td><td>ABHD18</td></tr>
+  
+  <tr><td>1655</td><td>WDR70</td></tr>
+  
+  <tr><td>1656</td><td>ACER3</td></tr>
+  
+  <tr><td>1657</td><td>PIM2</td></tr>
+  
+  <tr><td>1658</td><td>CCDC148</td></tr>
+  
+  <tr><td>1659</td><td>TFPT</td></tr>
+  
+  <tr><td>1660</td><td>LRRC17</td></tr>
+  
+  <tr><td>1661</td><td>H3F3A</td></tr>
+  
+  <tr><td>1662</td><td>ACOT9</td></tr>
+  
+  <tr><td>1663</td><td>ELMO1</td></tr>
+  
+  <tr><td>1664</td><td>FZD8</td></tr>
+  
+  <tr><td>1665</td><td>CD36</td></tr>
+  
+  <tr><td>1666</td><td>SCAPER</td></tr>
+  
+  <tr><td>1667</td><td>ZNF225</td></tr>
+  
+  <tr><td>1668</td><td>ABL2</td></tr>
+  
+  <tr><td>1669</td><td>PRAM1</td></tr>
+  
+  <tr><td>1670</td><td>RECQL</td></tr>
+  
+  <tr><td>1671</td><td>PRSS36</td></tr>
+  
+  <tr><td>1672</td><td>ARHGAP15</td></tr>
+  
+  <tr><td>1673</td><td>ZBTB14</td></tr>
+  
+  <tr><td>1674</td><td>LHFPL2</td></tr>
+  
+  <tr><td>1675</td><td>HEATR5A</td></tr>
+  
+  <tr><td>1676</td><td>DAGLA</td></tr>
+  
+  <tr><td>1677</td><td>PARVG</td></tr>
+  
+  <tr><td>1678</td><td>SRGAP1</td></tr>
+  
+  <tr><td>1679</td><td>CLIC2</td></tr>
+  
+  <tr><td>1680</td><td>AP000525.1</td></tr>
+  
+  <tr><td>1681</td><td>SUMO3</td></tr>
+  
+  <tr><td>1682</td><td>HAS2</td></tr>
+  
+  <tr><td>1683</td><td>ZNF813</td></tr>
+  
+  <tr><td>1684</td><td>NLRP2</td></tr>
+  
+  <tr><td>1685</td><td>LINC00861</td></tr>
+  
+  <tr><td>1686</td><td>FAM49A</td></tr>
+  
+  <tr><td>1687</td><td>PKD1</td></tr>
+  
+  <tr><td>1688</td><td>KDM5A</td></tr>
+  
+  <tr><td>1689</td><td>RAPGEFL1</td></tr>
+  
+  <tr><td>1690</td><td>CHD9</td></tr>
+  
+  <tr><td>1691</td><td>DENND1C</td></tr>
+  
+  <tr><td>1692</td><td>RTL5</td></tr>
+  
+  <tr><td>1693</td><td>CABYR</td></tr>
+  
+  <tr><td>1694</td><td>GDPD1</td></tr>
+  
+  <tr><td>1695</td><td>SMC5</td></tr>
+  
+  <tr><td>1696</td><td>SIGLEC8</td></tr>
+  
+  <tr><td>1697</td><td>FRMD6</td></tr>
+  
+  <tr><td>1698</td><td>ANKRD44</td></tr>
+  
+  <tr><td>1699</td><td>ZNF668</td></tr>
+  
+  <tr><td>1700</td><td>TANGO6</td></tr>
+  
+  <tr><td>1701</td><td>VMO1</td></tr>
+  
+  <tr><td>1702</td><td>SLC26A10</td></tr>
+  
+  <tr><td>1703</td><td>SLC18B1</td></tr>
+  
+  <tr><td>1704</td><td>CCL2</td></tr>
+  
+  <tr><td>1705</td><td>IL10RB</td></tr>
+  
+  <tr><td>1706</td><td>FLT3</td></tr>
+  
+  <tr><td>1707</td><td>AC025164.1</td></tr>
+  
+  <tr><td>1708</td><td>PLCL1</td></tr>
+  
+  <tr><td>1709</td><td>LINC02611</td></tr>
+  
+  <tr><td>1710</td><td>PPP2R3C</td></tr>
+  
+  <tr><td>1711</td><td>LYVE1</td></tr>
+  
+  <tr><td>1712</td><td>FAM107A</td></tr>
+  
+  <tr><td>1713</td><td>ARHGAP22</td></tr>
+  
+  <tr><td>1714</td><td>FAM168B</td></tr>
+  
+  <tr><td>1715</td><td>SPECC1</td></tr>
+  
+  <tr><td>1716</td><td>MX1</td></tr>
+  
+  <tr><td>1717</td><td>MAPK7</td></tr>
+  
+  <tr><td>1718</td><td>HOOK1</td></tr>
+  
+  <tr><td>1719</td><td>KCND1</td></tr>
+  
+  <tr><td>1720</td><td>CLCF1</td></tr>
+  
+  <tr><td>1721</td><td>PCDHB14</td></tr>
+  
+  <tr><td>1722</td><td>IL10RA</td></tr>
+  
+  <tr><td>1723</td><td>PCDHB13</td></tr>
+  
+  <tr><td>1724</td><td>ZNF624</td></tr>
+  
+  <tr><td>1725</td><td>NUDT13</td></tr>
+  
+  <tr><td>1726</td><td>PPP1R12B</td></tr>
+  
+  <tr><td>1727</td><td>DNAJC8</td></tr>
+  
+  <tr><td>1728</td><td>SPSB3</td></tr>
+  
+  <tr><td>1729</td><td>DKK2</td></tr>
+  
+  <tr><td>1730</td><td>ABCC9</td></tr>
+  
+  <tr><td>1731</td><td>AP002840.2</td></tr>
+  
+  <tr><td>1732</td><td>HYAL2</td></tr>
+  
+  <tr><td>1733</td><td>THAP3</td></tr>
+  
+  <tr><td>1734</td><td>CD28</td></tr>
+  
+  <tr><td>1735</td><td>MS4A14</td></tr>
+  
+  <tr><td>1736</td><td>CCL18</td></tr>
+  
+  <tr><td>1737</td><td>ZNF626</td></tr>
+  
+  <tr><td>1738</td><td>TTLL11</td></tr>
+  
+  <tr><td>1739</td><td>RDX</td></tr>
+  
+  <tr><td>1740</td><td>GIPC3</td></tr>
+  
+  <tr><td>1741</td><td>EGLN3</td></tr>
+  
+  <tr><td>1742</td><td>MAPK11</td></tr>
+  
+  <tr><td>1743</td><td>SLC2A5</td></tr>
+  
+  <tr><td>1744</td><td>HOOK3</td></tr>
+  
+  <tr><td>1745</td><td>ZNF891</td></tr>
+  
+  <tr><td>1746</td><td>DFFB</td></tr>
+  
+  <tr><td>1747</td><td>POGLUT3</td></tr>
+  
+  <tr><td>1748</td><td>ORAI2</td></tr>
+  
+  <tr><td>1749</td><td>TMEM52</td></tr>
+  
+  <tr><td>1750</td><td>LMBR1</td></tr>
+  
+  <tr><td>1751</td><td>NOM1</td></tr>
+  
+  <tr><td>1752</td><td>ERCC5</td></tr>
+  
+  <tr><td>1753</td><td>LYAR</td></tr>
+  
+  <tr><td>1754</td><td>RASAL2-AS1</td></tr>
+  
+  <tr><td>1755</td><td>MNDA</td></tr>
+  
+  <tr><td>1756</td><td>ATP2B1-AS1</td></tr>
+  
+  <tr><td>1757</td><td>PRSS22</td></tr>
+  
+  <tr><td>1758</td><td>LPP</td></tr>
+  
+  <tr><td>1759</td><td>PLCXD2</td></tr>
+  
+  <tr><td>1760</td><td>TTN-AS1</td></tr>
+  
+  <tr><td>1761</td><td>CLIP2</td></tr>
+  
+  <tr><td>1762</td><td>EWSAT1</td></tr>
+  
+  <tr><td>1763</td><td>ASL</td></tr>
+  
+  <tr><td>1764</td><td>SBSPON</td></tr>
+  
+  <tr><td>1765</td><td>CSGALNACT1</td></tr>
+  
+  <tr><td>1766</td><td>LAMC1</td></tr>
+  
+  <tr><td>1767</td><td>TFE3</td></tr>
+  
+  <tr><td>1768</td><td>CENPJ</td></tr>
+  
+  <tr><td>1769</td><td>FAS</td></tr>
+  
+  <tr><td>1770</td><td>STX2</td></tr>
+  
+  <tr><td>1771</td><td>SORBS1</td></tr>
+  
+  <tr><td>1772</td><td>ZYG11A</td></tr>
+  
+  <tr><td>1773</td><td>CNTRL</td></tr>
+  
+  <tr><td>1774</td><td>PCDHB16</td></tr>
+  
+  <tr><td>1775</td><td>ETS1</td></tr>
+  
+  <tr><td>1776</td><td>ADAM17</td></tr>
+  
+  <tr><td>1777</td><td>CEP350</td></tr>
+  
+  <tr><td>1778</td><td>SAMD8</td></tr>
+  
+  <tr><td>1779</td><td>HACD1</td></tr>
+  
+  <tr><td>1780</td><td>PTPN22</td></tr>
+  
+  <tr><td>1781</td><td>DISP1</td></tr>
+  
+  <tr><td>1782</td><td>CD163</td></tr>
+  
+  <tr><td>1783</td><td>HS3ST3B1</td></tr>
+  
+  <tr><td>1784</td><td>F2RL2</td></tr>
+  
+  <tr><td>1785</td><td>MPDZ</td></tr>
+  
+  <tr><td>1786</td><td>RAB12</td></tr>
+  
+  <tr><td>1787</td><td>PKD2</td></tr>
+  
+  <tr><td>1788</td><td>NFAT5</td></tr>
+  
+  <tr><td>1789</td><td>ITGAL</td></tr>
+  
+  <tr><td>1790</td><td>DCLRE1C</td></tr>
+  
+  <tr><td>1791</td><td>KANK3</td></tr>
+  
+  <tr><td>1792</td><td>AC020659.1</td></tr>
+  
+  <tr><td>1793</td><td>CASP4</td></tr>
+  
+  <tr><td>1794</td><td>F10</td></tr>
+  
+  <tr><td>1795</td><td>RIPK3</td></tr>
+  
+  <tr><td>1796</td><td>CEP85L</td></tr>
+  
+  <tr><td>1797</td><td>AGO3</td></tr>
+  
+  <tr><td>1798</td><td>AP003068.2</td></tr>
+  
+  <tr><td>1799</td><td>CD1E</td></tr>
+  
+  <tr><td>1800</td><td>LINC01094</td></tr>
+  
+  <tr><td>1801</td><td>CERCAM</td></tr>
+  
+  <tr><td>1802</td><td>HHEX</td></tr>
+  
+  <tr><td>1803</td><td>ATG9A</td></tr>
+  
+  <tr><td>1804</td><td>EGR2</td></tr>
+  
+  <tr><td>1805</td><td>PPTC7</td></tr>
+  
+  <tr><td>1806</td><td>TOPORS</td></tr>
+  
+  <tr><td>1807</td><td>CPLX1</td></tr>
+  
+  <tr><td>1808</td><td>TMCC2</td></tr>
+  
+  <tr><td>1809</td><td>CSF3R</td></tr>
+  
+  <tr><td>1810</td><td>S100B</td></tr>
+  
+  <tr><td>1811</td><td>MSN</td></tr>
+  
+  <tr><td>1812</td><td>NPAT</td></tr>
+  
+  <tr><td>1813</td><td>PAPLN</td></tr>
+  
+  <tr><td>1814</td><td>ATRX</td></tr>
+  
+  <tr><td>1815</td><td>USP48</td></tr>
+  
+  <tr><td>1816</td><td>TNNC1</td></tr>
+  
+  <tr><td>1817</td><td>TRPT1</td></tr>
+  
+  <tr><td>1818</td><td>SERPINF2</td></tr>
+  
+  <tr><td>1819</td><td>DBF4</td></tr>
+  
+  <tr><td>1820</td><td>PLA1A</td></tr>
+  
+  <tr><td>1821</td><td>DSE</td></tr>
+  
+  <tr><td>1822</td><td>HGF</td></tr>
+  
+  <tr><td>1823</td><td>TTK</td></tr>
+  
+  <tr><td>1824</td><td>GPM6B</td></tr>
+  
+  <tr><td>1825</td><td>DOCK10</td></tr>
+  
+  <tr><td>1826</td><td>MMP19</td></tr>
+  
+  <tr><td>1827</td><td>MYBPH</td></tr>
+  
+  <tr><td>1828</td><td>FAM71D</td></tr>
+  
+  <tr><td>1829</td><td>B3GNT5</td></tr>
+  
+  <tr><td>1830</td><td>FNBP4</td></tr>
+  
+  <tr><td>1831</td><td>EMILIN2</td></tr>
+  
+  <tr><td>1832</td><td>CLSTN3</td></tr>
+  
+  <tr><td>1833</td><td>ST3GAL3</td></tr>
+  
+  <tr><td>1834</td><td>DNAJC2</td></tr>
+  
+  <tr><td>1835</td><td>APLN</td></tr>
+  
+  <tr><td>1836</td><td>CCR2</td></tr>
+  
+  <tr><td>1837</td><td>RBBP6</td></tr>
+  
+  <tr><td>1838</td><td>ZBED1</td></tr>
+  
+  <tr><td>1839</td><td>LY86</td></tr>
+  
+  <tr><td>1840</td><td>PLIN1</td></tr>
+  
+  <tr><td>1841</td><td>CLIP4</td></tr>
+  
+  <tr><td>1842</td><td>CYTH4</td></tr>
+  
+  <tr><td>1843</td><td>CRYBG1</td></tr>
+  
+  <tr><td>1844</td><td>KYAT3</td></tr>
+  
+  <tr><td>1845</td><td>THBD</td></tr>
+  
+  <tr><td>1846</td><td>RSRC1</td></tr>
+  
+  <tr><td>1847</td><td>GPR174</td></tr>
+  
+  <tr><td>1848</td><td>PRICKLE1</td></tr>
+  
+  <tr><td>1849</td><td>GSTT2B</td></tr>
+  
+  <tr><td>1850</td><td>SLC45A4</td></tr>
+  
+  <tr><td>1851</td><td>GPR132</td></tr>
+  
+  <tr><td>1852</td><td>CYP2A6</td></tr>
+  
+  <tr><td>1853</td><td>LINC02693</td></tr>
+  
+  <tr><td>1854</td><td>LINC01342</td></tr>
+  
+  <tr><td>1855</td><td>ZNF709</td></tr>
+  
+  <tr><td>1856</td><td>TRAF5</td></tr>
+  
+  <tr><td>1857</td><td>PELI1</td></tr>
+  
+  <tr><td>1858</td><td>STAP1</td></tr>
+  
+  <tr><td>1859</td><td>ENTPD1</td></tr>
+  
+  <tr><td>1860</td><td>AL590999.1</td></tr>
+  
+  <tr><td>1861</td><td>TNFSF14</td></tr>
+  
+  <tr><td>1862</td><td>FADS3</td></tr>
+  
+  <tr><td>1863</td><td>AC138969.1</td></tr>
+  
+  <tr><td>1864</td><td>HERC5</td></tr>
+  
+  <tr><td>1865</td><td>KCNMB3</td></tr>
+  
+  <tr><td>1866</td><td>GPR146</td></tr>
+  
+  <tr><td>1867</td><td>SSPN</td></tr>
+  
+  <tr><td>1868</td><td>ZNF559</td></tr>
+  
+  <tr><td>1869</td><td>ATP11C</td></tr>
+  
+  <tr><td>1870</td><td>LINC00426</td></tr>
+  
+  <tr><td>1871</td><td>KIAA2026</td></tr>
+  
+  <tr><td>1872</td><td>RRAS</td></tr>
+  
+  <tr><td>1873</td><td>IRF3</td></tr>
+  
+  <tr><td>1874</td><td>FZD5</td></tr>
+  
+  <tr><td>1875</td><td>NFKB1</td></tr>
+  
+  <tr><td>1876</td><td>DGCR8</td></tr>
+  
+  <tr><td>1877</td><td>JAKMIP3</td></tr>
+  
+  <tr><td>1878</td><td>MAN1C1</td></tr>
+  
+  <tr><td>1879</td><td>LAYN</td></tr>
+  
+  <tr><td>1880</td><td>ITGA10</td></tr>
+  
+  <tr><td>1881</td><td>RPGR</td></tr>
+  
+  <tr><td>1882</td><td>C11orf80</td></tr>
+  
+  <tr><td>1883</td><td>NCAPD3</td></tr>
+  
+  <tr><td>1884</td><td>LPAR1</td></tr>
+  
+  <tr><td>1885</td><td>HNMT</td></tr>
+  
+  <tr><td>1886</td><td>ATP2A1-AS1</td></tr>
+  
+  <tr><td>1887</td><td>RASGEF1B</td></tr>
+  
+  <tr><td>1888</td><td>BRD9</td></tr>
+  
+  <tr><td>1889</td><td>MYO1G</td></tr>
+  
+  <tr><td>1890</td><td>TLE4</td></tr>
+  
+  <tr><td>1891</td><td>CDC14B</td></tr>
+  
+  <tr><td>1892</td><td>POLR3GL</td></tr>
+  
+  <tr><td>1893</td><td>MGAT1</td></tr>
+  
+  <tr><td>1894</td><td>CBARP</td></tr>
+  
+  <tr><td>1895</td><td>SPNS3</td></tr>
+  
+  <tr><td>1896</td><td>ZC3H13</td></tr>
+  
+  <tr><td>1897</td><td>EVA1C</td></tr>
+  
+  <tr><td>1898</td><td>HMGN5</td></tr>
+  
+  <tr><td>1899</td><td>RGMA</td></tr>
+  
+  <tr><td>1900</td><td>MPP3</td></tr>
+  
+  <tr><td>1901</td><td>RMDN2</td></tr>
+  
+  <tr><td>1902</td><td>GFPT2</td></tr>
+  
+  <tr><td>1903</td><td>MET</td></tr>
+  
+  <tr><td>1904</td><td>TBX5</td></tr>
+  
+  <tr><td>1905</td><td>AHR</td></tr>
+  
+  <tr><td>1906</td><td>UBR4</td></tr>
+  
+  <tr><td>1907</td><td>INCENP</td></tr>
+  
+  <tr><td>1908</td><td>TRPV2</td></tr>
+  
+  <tr><td>1909</td><td>MAML2</td></tr>
+  
+  <tr><td>1910</td><td>MEIS1</td></tr>
+  
+  <tr><td>1911</td><td>ADAMTS10</td></tr>
+  
+  <tr><td>1912</td><td>CBLB</td></tr>
+  
+  <tr><td>1913</td><td>SUCNR1</td></tr>
+  
+  <tr><td>1914</td><td>CFAP69</td></tr>
+  
+  <tr><td>1915</td><td>CDA</td></tr>
+  
+  <tr><td>1916</td><td>CSRP1</td></tr>
+  
+  <tr><td>1917</td><td>TOR4A</td></tr>
+  
+  <tr><td>1918</td><td>MX2</td></tr>
+  
+  <tr><td>1919</td><td>LSP1</td></tr>
+  
+  <tr><td>1920</td><td>KIAA0930</td></tr>
+  
+  <tr><td>1921</td><td>ALG9</td></tr>
+  
+  <tr><td>1922</td><td>SERPINB8</td></tr>
+  
+  <tr><td>1923</td><td>MOXD1</td></tr>
+  
+  <tr><td>1924</td><td>DOCK8</td></tr>
+  
+  <tr><td>1925</td><td>PRKCA</td></tr>
+  
+  <tr><td>1926</td><td>SERTAD4-AS1</td></tr>
+  
+  <tr><td>1927</td><td>AP002807.1</td></tr>
+  
+  <tr><td>1928</td><td>AL135905.2</td></tr>
+  
+  <tr><td>1929</td><td>ZNF528-AS1</td></tr>
+  
+  <tr><td>1930</td><td>TMUB1</td></tr>
+  
+  <tr><td>1931</td><td>TYW1B</td></tr>
+  
+  <tr><td>1932</td><td>CACHD1</td></tr>
+  
+  <tr><td>1933</td><td>IRF4</td></tr>
+  
+  <tr><td>1934</td><td>TMEM154</td></tr>
+  
+  <tr><td>1935</td><td>SLAMF6</td></tr>
+  
+  <tr><td>1936</td><td>IFNAR2</td></tr>
+  
+  <tr><td>1937</td><td>CSF1</td></tr>
+  
+  <tr><td>1938</td><td>SIGLEC1</td></tr>
+  
+  <tr><td>1939</td><td>SIPA1</td></tr>
+  
+  <tr><td>1940</td><td>ZNF853</td></tr>
+  
+  <tr><td>1941</td><td>EXOSC8</td></tr>
+  
+  <tr><td>1942</td><td>CD1C</td></tr>
+  
+  <tr><td>1943</td><td>AC090559.1</td></tr>
+  
+  <tr><td>1944</td><td>HMCN2</td></tr>
+  
+  <tr><td>1945</td><td>LY9</td></tr>
+  
+  <tr><td>1946</td><td>LRRC23</td></tr>
+  
+  <tr><td>1947</td><td>WFIKKN1</td></tr>
+  
+  <tr><td>1948</td><td>TWF2</td></tr>
+  
+  <tr><td>1949</td><td>CLDN23</td></tr>
+  
+  <tr><td>1950</td><td>LHX6</td></tr>
+  
+  <tr><td>1951</td><td>ANXA2R</td></tr>
+  
+  <tr><td>1952</td><td>MDFIC</td></tr>
+  
+  <tr><td>1953</td><td>ELFN1</td></tr>
+  
+  <tr><td>1954</td><td>AC009404.1</td></tr>
+  
+  <tr><td>1955</td><td>CD6</td></tr>
+  
+  <tr><td>1956</td><td>AC124045.1</td></tr>
+  
+  <tr><td>1957</td><td>AL158206.1</td></tr>
+  
+  <tr><td>1958</td><td>ZBTB8A</td></tr>
+  
+  <tr><td>1959</td><td>GPR34</td></tr>
+  
+  <tr><td>1960</td><td>CTBS</td></tr>
+  
+  <tr><td>1961</td><td>AC022706.1</td></tr>
+  
+  <tr><td>1962</td><td>FHOD3</td></tr>
+  
+  <tr><td>1963</td><td>DLEU1</td></tr>
+  
+  <tr><td>1964</td><td>SAP25</td></tr>
+  
+  <tr><td>1965</td><td>GSTA4</td></tr>
+  
+  <tr><td>1966</td><td>USF1</td></tr>
+  
+  <tr><td>1967</td><td>LY96</td></tr>
+  
+  <tr><td>1968</td><td>LPAR6</td></tr>
+  
+  <tr><td>1969</td><td>RBM25</td></tr>
+  
+  <tr><td>1970</td><td>PPM1F</td></tr>
+  
+  <tr><td>1971</td><td>OSMR</td></tr>
+  
+  <tr><td>1972</td><td>BHLHE22</td></tr>
+  
+  <tr><td>1973</td><td>GRIK5</td></tr>
+  
+  <tr><td>1974</td><td>GPR171</td></tr>
+  
+  <tr><td>1975</td><td>FAM89A</td></tr>
+  
+  <tr><td>1976</td><td>TUBE1</td></tr>
+  
+  <tr><td>1977</td><td>UBXN1</td></tr>
+  
+  <tr><td>1978</td><td>IL4R</td></tr>
+  
+  <tr><td>1979</td><td>SHISAL2A</td></tr>
+  
+  <tr><td>1980</td><td>GUCY1A2</td></tr>
+  
+  <tr><td>1981</td><td>ACTR8</td></tr>
+  
+  <tr><td>1982</td><td>PTCH2</td></tr>
+  
+  <tr><td>1983</td><td>SASH1</td></tr>
+  
+  <tr><td>1984</td><td>RCBTB2</td></tr>
+  
+  <tr><td>1985</td><td>SPART</td></tr>
+  
+  <tr><td>1986</td><td>RBAK</td></tr>
+  
+  <tr><td>1987</td><td>KANK2</td></tr>
+  
+  <tr><td>1988</td><td>IGDCC4</td></tr>
+  
+  <tr><td>1989</td><td>CHKB</td></tr>
+  
+  <tr><td>1990</td><td>NREP</td></tr>
+  
+  <tr><td>1991</td><td>ZBTB2</td></tr>
+  
+  <tr><td>1992</td><td>NEMF</td></tr>
+  
+  <tr><td>1993</td><td>PIGL</td></tr>
+  
+  <tr><td>1994</td><td>DZIP1L</td></tr>
+  
+  <tr><td>1995</td><td>FAM20A</td></tr>
+  
+  <tr><td>1996</td><td>TCERG1</td></tr>
+  
+  <tr><td>1997</td><td>SYCE1L</td></tr>
+  
+  <tr><td>1998</td><td>ZYX</td></tr>
+  
+  <tr><td>1999</td><td>SMIM3</td></tr>
+  
+  <tr><td>2000</td><td>TMEM71</td></tr>
+  
+  <tr><td>2001</td><td>PCSK7</td></tr>
+  
+  <tr><td>2002</td><td>LINC01117</td></tr>
+  
+  <tr><td>2003</td><td>AMPD2</td></tr>
+  
+  <tr><td>2004</td><td>ERC1</td></tr>
+  
+  <tr><td>2005</td><td>WNT2</td></tr>
+  
+  <tr><td>2006</td><td>AC009171.2</td></tr>
+  
+  <tr><td>2007</td><td>INPP5B</td></tr>
+  
+  <tr><td>2008</td><td>ME3</td></tr>
+  
+  <tr><td>2009</td><td>RTN1</td></tr>
+  
+  <tr><td>2010</td><td>CWC22</td></tr>
+  
+  <tr><td>2011</td><td>ZNF175</td></tr>
+  
+  <tr><td>2012</td><td>TPST1</td></tr>
+  
+  <tr><td>2013</td><td>LINC01140</td></tr>
+  
+  <tr><td>2014</td><td>ASGR1</td></tr>
+  
+  <tr><td>2015</td><td>KIAA0355</td></tr>
+  
+  <tr><td>2016</td><td>PHLDA1</td></tr>
+  
+  <tr><td>2017</td><td>OXER1</td></tr>
+  
+  <tr><td>2018</td><td>MTMR9</td></tr>
+  
+  <tr><td>2019</td><td>ETV1</td></tr>
+  
+  <tr><td>2020</td><td>RILPL2</td></tr>
+  
+  <tr><td>2021</td><td>MME</td></tr>
+  
+  <tr><td>2022</td><td>RNF122</td></tr>
+  
+  <tr><td>2023</td><td>UPP1</td></tr>
+  
+  <tr><td>2024</td><td>CLEC2B</td></tr>
+  
+  <tr><td>2025</td><td>WWC1</td></tr>
+  
+  <tr><td>2026</td><td>RIN3</td></tr>
+  
+  <tr><td>2027</td><td>NOSTRIN</td></tr>
+  
+  <tr><td>2028</td><td>IL1B</td></tr>
+  
+  <tr><td>2029</td><td>ABCA10</td></tr>
+  
+  <tr><td>2030</td><td>AC027097.1</td></tr>
+  
+  <tr><td>2031</td><td>TRMT9B</td></tr>
+  
+  <tr><td>2032</td><td>LRMP</td></tr>
+  
+  <tr><td>2033</td><td>RNASE6</td></tr>
+  
+  <tr><td>2034</td><td>MINDY4</td></tr>
+  
+  <tr><td>2035</td><td>ANKRD26</td></tr>
+  
+  <tr><td>2036</td><td>CEP112</td></tr>
+  
+  <tr><td>2037</td><td>FLI1</td></tr>
+  
+  <tr><td>2038</td><td>ARHGAP31</td></tr>
+  
+  <tr><td>2039</td><td>CD302</td></tr>
+  
+  <tr><td>2040</td><td>CD40LG</td></tr>
+  
+  <tr><td>2041</td><td>OAF</td></tr>
+  
+  <tr><td>2042</td><td>AGAP9</td></tr>
+  
+  <tr><td>2043</td><td>CD27</td></tr>
+  
+  <tr><td>2044</td><td>DCHS1</td></tr>
+  
+  <tr><td>2045</td><td>MEOX1</td></tr>
+  
+  <tr><td>2046</td><td>TTLL4</td></tr>
+  
+  <tr><td>2047</td><td>CAMK2D</td></tr>
+  
+  <tr><td>2048</td><td>GUCY1A1</td></tr>
+  
+  <tr><td>2049</td><td>ZNF292</td></tr>
+  
+  <tr><td>2050</td><td>PCDH7</td></tr>
+  
+  <tr><td>2051</td><td>ZNF75D</td></tr>
+  
+  <tr><td>2052</td><td>NMT2</td></tr>
+  
+  <tr><td>2053</td><td>SORL1</td></tr>
+  
+  <tr><td>2054</td><td>PTPRO</td></tr>
+  
+  <tr><td>2055</td><td>KLRB1</td></tr>
+  
+  <tr><td>2056</td><td>CMTM3</td></tr>
+  
+  <tr><td>2057</td><td>SLC17A9</td></tr>
+  
+  <tr><td>2058</td><td>PPFIBP1</td></tr>
+  
+  <tr><td>2059</td><td>PLA2R1</td></tr>
+  
+  <tr><td>2060</td><td>TRAPPC10</td></tr>
+  
+  <tr><td>2061</td><td>PPP1R1B</td></tr>
+  
+  <tr><td>2062</td><td>ZNF860</td></tr>
+  
+  <tr><td>2063</td><td>ERAP2</td></tr>
+  
+  <tr><td>2064</td><td>L3MBTL3</td></tr>
+  
+  <tr><td>2065</td><td>AC018755.4</td></tr>
+  
+  <tr><td>2066</td><td>ARL4C</td></tr>
+  
+  <tr><td>2067</td><td>DENND3</td></tr>
+  
+  <tr><td>2068</td><td>ARHGAP23</td></tr>
+  
+  <tr><td>2069</td><td>LILRA6</td></tr>
+  
+  <tr><td>2070</td><td>SH3PXD2A</td></tr>
+  
+  <tr><td>2071</td><td>TCN2</td></tr>
+  
+  <tr><td>2072</td><td>ST3GAL6</td></tr>
+  
+  <tr><td>2073</td><td>CDK5RAP2</td></tr>
+  
+  <tr><td>2074</td><td>MAP3K4</td></tr>
+  
+  <tr><td>2075</td><td>PLPPR3</td></tr>
+  
+  <tr><td>2076</td><td>SLC16A1-AS1</td></tr>
+  
+  <tr><td>2077</td><td>PRDM2</td></tr>
+  
+  <tr><td>2078</td><td>RUNDC3B</td></tr>
+  
+  <tr><td>2079</td><td>STEAP4</td></tr>
+  
+  <tr><td>2080</td><td>SLC35B4</td></tr>
+  
+  <tr><td>2081</td><td>BCL6B</td></tr>
+  
+  <tr><td>2082</td><td>FAM13A</td></tr>
+  
+  <tr><td>2083</td><td>CCDC146</td></tr>
+  
+  <tr><td>2084</td><td>B4GALT5</td></tr>
+  
+  <tr><td>2085</td><td>SLC27A6</td></tr>
+  
+  <tr><td>2086</td><td>GBGT1</td></tr>
+  
+  <tr><td>2087</td><td>MRVI1</td></tr>
+  
+  <tr><td>2088</td><td>P2RY6</td></tr>
+  
+  <tr><td>2089</td><td>SEPTIN6</td></tr>
+  
+  <tr><td>2090</td><td>CLK1</td></tr>
+  
+  <tr><td>2091</td><td>RNF125</td></tr>
+  
+  <tr><td>2092</td><td>SLC26A2</td></tr>
+  
+  <tr><td>2093</td><td>PPP1R26-AS1</td></tr>
+  
+  <tr><td>2094</td><td>GCNT2</td></tr>
+  
+  <tr><td>2095</td><td>DPYSL2</td></tr>
+  
+  <tr><td>2096</td><td>RFX8</td></tr>
+  
+  <tr><td>2097</td><td>HOXB3</td></tr>
+  
+  <tr><td>2098</td><td>AL450384.2</td></tr>
+  
+  <tr><td>2099</td><td>RSBN1</td></tr>
+  
+  <tr><td>2100</td><td>IL18R1</td></tr>
+  
+  <tr><td>2101</td><td>RHOD</td></tr>
+  
+  <tr><td>2102</td><td>HOXB7</td></tr>
+  
+  <tr><td>2103</td><td>EXTL3</td></tr>
+  
+  <tr><td>2104</td><td>NOS3</td></tr>
+  
+  <tr><td>2105</td><td>AFDN</td></tr>
+  
+  <tr><td>2106</td><td>RP2</td></tr>
+  
+  <tr><td>2107</td><td>PCDHB4</td></tr>
+  
+  <tr><td>2108</td><td>FAM110D</td></tr>
+  
+  <tr><td>2109</td><td>ADAMTS12</td></tr>
+  
+  <tr><td>2110</td><td>SHE</td></tr>
+  
+  <tr><td>2111</td><td>TBRG1</td></tr>
+  
+  <tr><td>2112</td><td>AASS</td></tr>
+  
+  <tr><td>2113</td><td>AL139289.2</td></tr>
+  
+  <tr><td>2114</td><td>ME1</td></tr>
+  
+  <tr><td>2115</td><td>CLEC14A</td></tr>
+  
+  <tr><td>2116</td><td>TFEB</td></tr>
+  
+  <tr><td>2117</td><td>ATXN3</td></tr>
+  
+  <tr><td>2118</td><td>CASP3</td></tr>
+  
+  <tr><td>2119</td><td>NKTR</td></tr>
+  
+  <tr><td>2120</td><td>AC114296.1</td></tr>
+  
+  <tr><td>2121</td><td>UBE3D</td></tr>
+  
+  <tr><td>2122</td><td>ETFDH</td></tr>
+  
+  <tr><td>2123</td><td>PLEKHG2</td></tr>
+  
+  <tr><td>2124</td><td>CPNE8</td></tr>
+  
+  <tr><td>2125</td><td>MIR205HG</td></tr>
+  
+  <tr><td>2126</td><td>DOK4</td></tr>
+  
+  <tr><td>2127</td><td>CECR2</td></tr>
+  
+  <tr><td>2128</td><td>TBX18</td></tr>
+  
+  <tr><td>2129</td><td>SKI</td></tr>
+  
+  <tr><td>2130</td><td>B4GALT2</td></tr>
+  
+  <tr><td>2131</td><td>SH3D21</td></tr>
+  
+  <tr><td>2132</td><td>NIBAN3</td></tr>
+  
+  <tr><td>2133</td><td>PIK3CG</td></tr>
+  
+  <tr><td>2134</td><td>TEK</td></tr>
+  
+  <tr><td>2135</td><td>LRRC25</td></tr>
+  
+  <tr><td>2136</td><td>RASAL2</td></tr>
+  
+  <tr><td>2137</td><td>MIR22HG</td></tr>
+  
+  <tr><td>2138</td><td>MNS1</td></tr>
+  
+  <tr><td>2139</td><td>WDR97</td></tr>
+  
+  <tr><td>2140</td><td>WWOX</td></tr>
+  
+  <tr><td>2141</td><td>GEMIN8</td></tr>
+  
+  <tr><td>2142</td><td>C1QTNF4</td></tr>
+  
+  <tr><td>2143</td><td>RNLS</td></tr>
+  
+  <tr><td>2144</td><td>LINC01004</td></tr>
+  
+  <tr><td>2145</td><td>MAFB</td></tr>
+  
+  <tr><td>2146</td><td>APOBEC3D</td></tr>
+  
+  <tr><td>2147</td><td>LILRA2</td></tr>
+  
+  <tr><td>2148</td><td>CHST3</td></tr>
+  
+  <tr><td>2149</td><td>KDR</td></tr>
+  
+  <tr><td>2150</td><td>DYNC2H1</td></tr>
+  
+  <tr><td>2151</td><td>SLIT2</td></tr>
+  
+  <tr><td>2152</td><td>LINC00662</td></tr>
+  
+  <tr><td>2153</td><td>DUSP18</td></tr>
+  
+  <tr><td>2154</td><td>AL139393.3</td></tr>
+  
+  <tr><td>2155</td><td>CD300LF</td></tr>
+  
+  <tr><td>2156</td><td>BCAR3</td></tr>
+  
+  <tr><td>2157</td><td>CNRIP1</td></tr>
+  
+  <tr><td>2158</td><td>CD300E</td></tr>
+  
+  <tr><td>2159</td><td>VEGFC</td></tr>
+  
+  <tr><td>2160</td><td>MEI1</td></tr>
+  
+  <tr><td>2161</td><td>OTOA</td></tr>
+  
+  <tr><td>2162</td><td>FABP4</td></tr>
+  
+  <tr><td>2163</td><td>FGF18</td></tr>
+  
+  <tr><td>2164</td><td>C2CD4B</td></tr>
+  
+  <tr><td>2165</td><td>CD300A</td></tr>
+  
+  <tr><td>2166</td><td>PAX8-AS1</td></tr>
+  
+  <tr><td>2167</td><td>STX1A</td></tr>
+  
+  <tr><td>2168</td><td>NRM</td></tr>
+  
+  <tr><td>2169</td><td>NEK1</td></tr>
+  
+  <tr><td>2170</td><td>IFNGR1</td></tr>
+  
+  <tr><td>2171</td><td>KAT6B</td></tr>
+  
+  <tr><td>2172</td><td>ENPP2</td></tr>
+  
+  <tr><td>2173</td><td>PTPRE</td></tr>
+  
+  <tr><td>2174</td><td>ARHGAP28</td></tr>
+  
+  <tr><td>2175</td><td>SHPRH</td></tr>
+  
+  <tr><td>2176</td><td>TSPAN32</td></tr>
+  
+  <tr><td>2177</td><td>PRDM1</td></tr>
+  
+  <tr><td>2178</td><td>TMEM123</td></tr>
+  
+  <tr><td>2179</td><td>GNB5</td></tr>
+  
+  <tr><td>2180</td><td>INO80D</td></tr>
+  
+  <tr><td>2181</td><td>AC004943.2</td></tr>
+  
+  <tr><td>2182</td><td>LINC02362</td></tr>
+  
+  <tr><td>2183</td><td>AC067838.1</td></tr>
+  
+  <tr><td>2184</td><td>HOXD9</td></tr>
+  
+  <tr><td>2185</td><td>PLXNA2</td></tr>
+  
+  <tr><td>2186</td><td>NCKAP5L</td></tr>
+  
+  <tr><td>2187</td><td>PPP1R14D</td></tr>
+  
+  <tr><td>2188</td><td>MID1</td></tr>
+  
+  <tr><td>2189</td><td>NXPE3</td></tr>
+  
+  <tr><td>2190</td><td>PPL</td></tr>
+  
+  <tr><td>2191</td><td>RGL1</td></tr>
+  
+  <tr><td>2192</td><td>CD19</td></tr>
+  
+  <tr><td>2193</td><td>CAMK4</td></tr>
+  
+  <tr><td>2194</td><td>FSCN1</td></tr>
+  
+  <tr><td>2195</td><td>CCDC88B</td></tr>
+  
+  <tr><td>2196</td><td>AFAP1L1</td></tr>
+  
+  <tr><td>2197</td><td>CCDC18</td></tr>
+  
+  <tr><td>2198</td><td>CCDC142</td></tr>
+  
+  <tr><td>2199</td><td>RAB7B</td></tr>
+  
+  <tr><td>2200</td><td>KPNA5</td></tr>
+  
+  <tr><td>2201</td><td>NTN4</td></tr>
+  
+  <tr><td>2202</td><td>FAM180A</td></tr>
+  
+  <tr><td>2203</td><td>LILRA4</td></tr>
+  
+  <tr><td>2204</td><td>RALGAPA2</td></tr>
+  
+  <tr><td>2205</td><td>ZNF277</td></tr>
+  
+  <tr><td>2206</td><td>LKAAEAR1</td></tr>
+  
+  <tr><td>2207</td><td>DNAJB5</td></tr>
+  
+  <tr><td>2208</td><td>CX3CL1</td></tr>
+  
+  <tr><td>2209</td><td>MFSD4B</td></tr>
+  
+  <tr><td>2210</td><td>IL15RA</td></tr>
+  
+  <tr><td>2211</td><td>MZB1</td></tr>
+  
+  <tr><td>2212</td><td>KLF9</td></tr>
+  
+  <tr><td>2213</td><td>HOXC8</td></tr>
+  
+  <tr><td>2214</td><td>MOB3C</td></tr>
+  
+  <tr><td>2215</td><td>VIPR2</td></tr>
+  
+  <tr><td>2216</td><td>CMIP</td></tr>
+  
+  <tr><td>2217</td><td>FZD10-AS1</td></tr>
+  
+  <tr><td>2218</td><td>TRARG1</td></tr>
+  
+  <tr><td>2219</td><td>ARHGAP21</td></tr>
+  
+  <tr><td>2220</td><td>SH2D3C</td></tr>
+  
+  <tr><td>2221</td><td>PTGER3</td></tr>
+  
+  <tr><td>2222</td><td>CCN4</td></tr>
+  
+  <tr><td>2223</td><td>IFFO1</td></tr>
+  
+  <tr><td>2224</td><td>SLC22A4</td></tr>
+  
+  <tr><td>2225</td><td>TNFRSF17</td></tr>
+  
+  <tr><td>2226</td><td>MEMO1</td></tr>
+  
+  <tr><td>2227</td><td>MIATNB</td></tr>
+  
+  <tr><td>2228</td><td>C8orf58</td></tr>
+  
+  <tr><td>2229</td><td>DNASE1</td></tr>
+  
+  <tr><td>2230</td><td>PLEKHN1</td></tr>
+  
+  <tr><td>2231</td><td>NRP2</td></tr>
+  
+  <tr><td>2232</td><td>LRIG2</td></tr>
+  
+  <tr><td>2233</td><td>MEDAG</td></tr>
+  
+  <tr><td>2234</td><td>MARCKS</td></tr>
+  
+  <tr><td>2235</td><td>PKDCC</td></tr>
+  
+  <tr><td>2236</td><td>RMRP</td></tr>
+  
+  <tr><td>2237</td><td>RIMS2</td></tr>
+  
+  <tr><td>2238</td><td>AMDHD1</td></tr>
+  
+  <tr><td>2239</td><td>BNC2</td></tr>
+  
+  <tr><td>2240</td><td>FMO2</td></tr>
+  
+  <tr><td>2241</td><td>SELENON</td></tr>
+  
+  <tr><td>2242</td><td>AC104530.1</td></tr>
+  
+  <tr><td>2243</td><td>TMEM273</td></tr>
+  
+  <tr><td>2244</td><td>EPHB2</td></tr>
+  
+  <tr><td>2245</td><td>EPHB4</td></tr>
+  
+  <tr><td>2246</td><td>EEPD1</td></tr>
+  
+  <tr><td>2247</td><td>TNFAIP8L3</td></tr>
+  
+  <tr><td>2248</td><td>SLC11A1</td></tr>
+  
+  <tr><td>2249</td><td>FHL3</td></tr>
+  
+  <tr><td>2250</td><td>GGT6</td></tr>
+  
+  <tr><td>2251</td><td>CNNM2</td></tr>
+  
+  <tr><td>2252</td><td>CAPN5</td></tr>
+  
+  <tr><td>2253</td><td>ARID4A</td></tr>
+  
+  <tr><td>2254</td><td>MLLT10</td></tr>
+  
+  <tr><td>2255</td><td>CENPC</td></tr>
+  
+  <tr><td>2256</td><td>ENDOD1</td></tr>
+  
+  <tr><td>2257</td><td>HVCN1</td></tr>
+  
+  <tr><td>2258</td><td>SLC9A6</td></tr>
+  
+  <tr><td>2259</td><td>AVPR2</td></tr>
+  
+  <tr><td>2260</td><td>IRX1</td></tr>
+  
+  <tr><td>2261</td><td>TSPAN11</td></tr>
+  
+  <tr><td>2262</td><td>CAPN10-DT</td></tr>
+  
+  <tr><td>2263</td><td>MSC-AS1</td></tr>
+  
+  <tr><td>2264</td><td>BCL6</td></tr>
+  
+  <tr><td>2265</td><td>VSIG4</td></tr>
+  
+  <tr><td>2266</td><td>CCL22</td></tr>
+  
+  <tr><td>2267</td><td>FKBP14</td></tr>
+  
+  <tr><td>2268</td><td>CNTNAP1</td></tr>
+  
+  <tr><td>2269</td><td>ATM</td></tr>
+  
+  <tr><td>2270</td><td>POLR2J3</td></tr>
+  
+  <tr><td>2271</td><td>ZNF230</td></tr>
+  
+  <tr><td>2272</td><td>DISP2</td></tr>
+  
+  <tr><td>2273</td><td>SH3D19</td></tr>
+  
+  <tr><td>2274</td><td>MCTP1</td></tr>
+  
+  <tr><td>2275</td><td>ITGB7</td></tr>
+  
+  <tr><td>2276</td><td>DYNC1I2</td></tr>
+  
+  <tr><td>2277</td><td>SNN</td></tr>
+  
+  <tr><td>2278</td><td>FBXW7</td></tr>
+  
+  <tr><td>2279</td><td>ZEB2</td></tr>
+  
+  <tr><td>2280</td><td>SYDE1</td></tr>
+  
+  <tr><td>2281</td><td>SH2D1A</td></tr>
+  
+  <tr><td>2282</td><td>EFNB2</td></tr>
+  
+  <tr><td>2283</td><td>CDC42EP1</td></tr>
+  
+  <tr><td>2284</td><td>HSD17B11</td></tr>
+  
+  <tr><td>2285</td><td>ANK2</td></tr>
+  
+  <tr><td>2286</td><td>AOX1</td></tr>
+  
+  <tr><td>2287</td><td>NOTCH4</td></tr>
+  
+  <tr><td>2288</td><td>SCML4</td></tr>
+  
+  <tr><td>2289</td><td>CIDEC</td></tr>
+  
+  <tr><td>2290</td><td>AC245060.5</td></tr>
+  
+  <tr><td>2291</td><td>ADGRA2</td></tr>
+  
+  <tr><td>2292</td><td>HDAC4</td></tr>
+  
+  <tr><td>2293</td><td>LRRN4CL</td></tr>
+  
+  <tr><td>2294</td><td>ASRGL1</td></tr>
+  
+  <tr><td>2295</td><td>CCM2</td></tr>
+  
+  <tr><td>2296</td><td>GABRE</td></tr>
+  
+  <tr><td>2297</td><td>AC092683.1</td></tr>
+  
+  <tr><td>2298</td><td>ARHGEF25</td></tr>
+  
+  <tr><td>2299</td><td>CTSG</td></tr>
+  
+  <tr><td>2300</td><td>SNAI2</td></tr>
+  
+  <tr><td>2301</td><td>SGCD</td></tr>
+  
+  <tr><td>2302</td><td>AL355816.2</td></tr>
+  
+  <tr><td>2303</td><td>SLC7A5</td></tr>
+  
+  <tr><td>2304</td><td>CORO7</td></tr>
+  
+  <tr><td>2305</td><td>GOLIM4</td></tr>
+  
+  <tr><td>2306</td><td>FBXL19</td></tr>
+  
+  <tr><td>2307</td><td>MAL</td></tr>
+  
+  <tr><td>2308</td><td>RASL10A</td></tr>
+  
+  <tr><td>2309</td><td>GPRASP1</td></tr>
+  
+  <tr><td>2310</td><td>ANKRD36</td></tr>
+  
+  <tr><td>2311</td><td>AL158152.1</td></tr>
+  
+  <tr><td>2312</td><td>RHOU</td></tr>
+  
+  <tr><td>2313</td><td>PLD1</td></tr>
+  
+  <tr><td>2314</td><td>GDPD5</td></tr>
+  
+  <tr><td>2315</td><td>SOBP</td></tr>
+  
+  <tr><td>2316</td><td>MOSPD3</td></tr>
+  
+  <tr><td>2317</td><td>PLXDC2</td></tr>
+  
+  <tr><td>2318</td><td>PWWP2A</td></tr>
+  
+  <tr><td>2319</td><td>RSKR</td></tr>
+  
+  <tr><td>2320</td><td>OTULINL</td></tr>
+  
+  <tr><td>2321</td><td>VPREB3</td></tr>
+  
+  <tr><td>2322</td><td>LCAT</td></tr>
+  
+  <tr><td>2323</td><td>CALB2</td></tr>
+  
+  <tr><td>2324</td><td>WWTR1</td></tr>
+  
+  <tr><td>2325</td><td>SPARC</td></tr>
+  
+  <tr><td>2326</td><td>CEP152</td></tr>
+  
+  <tr><td>2327</td><td>MBD4</td></tr>
+  
+  <tr><td>2328</td><td>ADAM12</td></tr>
+  
+  <tr><td>2329</td><td>TMCC3</td></tr>
+  
+  <tr><td>2330</td><td>AL591845.1</td></tr>
+  
+  <tr><td>2331</td><td>PLCD4</td></tr>
+  
+  <tr><td>2332</td><td>THOC2</td></tr>
+  
+  <tr><td>2333</td><td>EPN2</td></tr>
+  
+  <tr><td>2334</td><td>ZNF714</td></tr>
+  
+  <tr><td>2335</td><td>AC124798.1</td></tr>
+  
+  <tr><td>2336</td><td>CIDEA</td></tr>
+  
+  <tr><td>2337</td><td>AL845472.1</td></tr>
+  
+  <tr><td>2338</td><td>PLTP</td></tr>
+  
+  <tr><td>2339</td><td>NAP1L3</td></tr>
+  
+  <tr><td>2340</td><td>METTL25</td></tr>
+  
+  <tr><td>2341</td><td>OSBPL3</td></tr>
+  
+  <tr><td>2342</td><td>ADAMTSL1</td></tr>
+  
+  <tr><td>2343</td><td>PPARA</td></tr>
+  
+  <tr><td>2344</td><td>FBLIM1</td></tr>
+  
+  <tr><td>2345</td><td>FBXL6</td></tr>
+  
+  <tr><td>2346</td><td>PRUNE2</td></tr>
+  
+  <tr><td>2347</td><td>PLPP1</td></tr>
+  
+  <tr><td>2348</td><td>TNFRSF11B</td></tr>
+  
+  <tr><td>2349</td><td>PPIL4</td></tr>
+  
+  <tr><td>2350</td><td>GPIHBP1</td></tr>
+  
+  <tr><td>2351</td><td>CFD</td></tr>
+  
+  <tr><td>2352</td><td>DNM3OS</td></tr>
+  
+  <tr><td>2353</td><td>SNHG26</td></tr>
+  
+  <tr><td>2354</td><td>MICU3</td></tr>
+  
+  <tr><td>2355</td><td>FAM25A</td></tr>
+  
+  <tr><td>2356</td><td>THOC6</td></tr>
+  
+  <tr><td>2357</td><td>FAM171A1</td></tr>
+  
+  <tr><td>2358</td><td>SLC25A37</td></tr>
+  
+  <tr><td>2359</td><td>FLCN</td></tr>
+  
+  <tr><td>2360</td><td>COL8A2</td></tr>
+  
+  <tr><td>2361</td><td>LPIN2</td></tr>
+  
+  <tr><td>2362</td><td>LIX1L</td></tr>
+  
+  <tr><td>2363</td><td>ZNF223</td></tr>
+  
+  <tr><td>2364</td><td>F2RL3</td></tr>
+  
+  <tr><td>2365</td><td>SPAG16</td></tr>
+  
+  <tr><td>2366</td><td>CACNB2</td></tr>
+  
+  <tr><td>2367</td><td>CIB2</td></tr>
+  
+  <tr><td>2368</td><td>CEP126</td></tr>
+  
+  <tr><td>2369</td><td>CFLAR</td></tr>
+  
+  <tr><td>2370</td><td>FCRL3</td></tr>
+  
+  <tr><td>2371</td><td>FUT10</td></tr>
+  
+  <tr><td>2372</td><td>NFIX</td></tr>
+  
+  <tr><td>2373</td><td>PDE3A</td></tr>
+  
+  <tr><td>2374</td><td>EEF2K</td></tr>
+  
+  <tr><td>2375</td><td>SMIM10</td></tr>
+  
+  <tr><td>2376</td><td>EIF1AD</td></tr>
+  
+  <tr><td>2377</td><td>COL16A1</td></tr>
+  
+  <tr><td>2378</td><td>ROBO3</td></tr>
+  
+  <tr><td>2379</td><td>LYST</td></tr>
+  
+  <tr><td>2380</td><td>PDE10A</td></tr>
+  
+  <tr><td>2381</td><td>PGM2L1</td></tr>
+  
+  <tr><td>2382</td><td>ALKBH3</td></tr>
+  
+  <tr><td>2383</td><td>CIP2A</td></tr>
+  
+  <tr><td>2384</td><td>BOD1L1</td></tr>
+  
+  <tr><td>2385</td><td>EHBP1L1</td></tr>
+  
+  <tr><td>2386</td><td>P2RY8</td></tr>
+  
+  <tr><td>2387</td><td>MTA2</td></tr>
+  
+  <tr><td>2388</td><td>SDK1</td></tr>
+  
+  <tr><td>2389</td><td>PIK3R1</td></tr>
+  
+  <tr><td>2390</td><td>PTPN14</td></tr>
+  
+  <tr><td>2391</td><td>RPS6KA4</td></tr>
+  
+  <tr><td>2392</td><td>THSD7A</td></tr>
+  
+  <tr><td>2393</td><td>FERMT2</td></tr>
+  
+  <tr><td>2394</td><td>CREB5</td></tr>
+  
+  <tr><td>2395</td><td>TRMT2B</td></tr>
+  
+  <tr><td>2396</td><td>AC147067.1</td></tr>
+  
+  <tr><td>2397</td><td>SGPP2</td></tr>
+  
+  <tr><td>2398</td><td>MAN1B1</td></tr>
+  
+  <tr><td>2399</td><td>SCN7A</td></tr>
+  
+  <tr><td>2400</td><td>SEC31B</td></tr>
+  
+  <tr><td>2401</td><td>ARMCX1</td></tr>
+  
+  <tr><td>2402</td><td>RAI2</td></tr>
+  
+  <tr><td>2403</td><td>CD180</td></tr>
+  
+  <tr><td>2404</td><td>P2RX1</td></tr>
+  
+  <tr><td>2405</td><td>BACE2</td></tr>
+  
+  <tr><td>2406</td><td>SYNE1</td></tr>
+  
+  <tr><td>2407</td><td>ADAMTS2</td></tr>
+  
+  <tr><td>2408</td><td>AVPR1A</td></tr>
+  
+  <tr><td>2409</td><td>KNTC1</td></tr>
+  
+  <tr><td>2410</td><td>PPP2R3A</td></tr>
+  
+  <tr><td>2411</td><td>FUT4</td></tr>
+  
+  <tr><td>2412</td><td>EPB41L4A</td></tr>
+  
+  <tr><td>2413</td><td>DENND4C</td></tr>
+  
+  <tr><td>2414</td><td>SORBS2</td></tr>
+  
+  <tr><td>2415</td><td>HOXB5</td></tr>
+  
+  <tr><td>2416</td><td>ADAM19</td></tr>
+  
+  <tr><td>2417</td><td>RCAN1</td></tr>
+  
+  <tr><td>2418</td><td>IL3RA</td></tr>
+  
+  <tr><td>2419</td><td>HAND2</td></tr>
+  
+  <tr><td>2420</td><td>PALM2-AKAP2</td></tr>
+  
+  <tr><td>2421</td><td>TMEM240</td></tr>
+  
+  <tr><td>2422</td><td>TBC1D4</td></tr>
+  
+  <tr><td>2423</td><td>DNAJC4</td></tr>
+  
+  <tr><td>2424</td><td>PTPRG</td></tr>
+  
+  <tr><td>2425</td><td>KRT15</td></tr>
+  
+  <tr><td>2426</td><td>ALG11</td></tr>
+  
+  <tr><td>2427</td><td>EVA1B</td></tr>
+  
+  <tr><td>2428</td><td>AL357568.2</td></tr>
+  
+  <tr><td>2429</td><td>GALNT18</td></tr>
+  
+  <tr><td>2430</td><td>UNC5B</td></tr>
+  
+  <tr><td>2431</td><td>WNT11</td></tr>
+  
+  <tr><td>2432</td><td>PRH1</td></tr>
+  
+  <tr><td>2433</td><td>PTGFR</td></tr>
+  
+  <tr><td>2434</td><td>TPSAB1</td></tr>
+  
+  <tr><td>2435</td><td>TMEM198</td></tr>
+  
+  <tr><td>2436</td><td>SNCAIP</td></tr>
+  
+  <tr><td>2437</td><td>PAPSS2</td></tr>
+  
+  <tr><td>2438</td><td>FNDC4</td></tr>
+  
+  <tr><td>2439</td><td>CARMIL2</td></tr>
+  
+  <tr><td>2440</td><td>ANPEP</td></tr>
+  
+  <tr><td>2441</td><td>STARD8</td></tr>
+  
+  <tr><td>2442</td><td>AC004847.1</td></tr>
+  
+  <tr><td>2443</td><td>GRAP</td></tr>
+  
+  <tr><td>2444</td><td>DCLK1</td></tr>
+  
+  <tr><td>2445</td><td>IGF1</td></tr>
+  
+  <tr><td>2446</td><td>MTMR11</td></tr>
+  
+  <tr><td>2447</td><td>TMEM255B</td></tr>
+  
+  <tr><td>2448</td><td>ROR1</td></tr>
+  
+  <tr><td>2449</td><td>DLEU2</td></tr>
+  
+  <tr><td>2450</td><td>DCLK2</td></tr>
+  
+  <tr><td>2451</td><td>AL365361.1</td></tr>
+  
+  <tr><td>2452</td><td>HLX</td></tr>
+  
+  <tr><td>2453</td><td>LBH</td></tr>
+  
+  <tr><td>2454</td><td>KCND2</td></tr>
+  
+  <tr><td>2455</td><td>NOVA1</td></tr>
+  
+  <tr><td>2456</td><td>UCHL1</td></tr>
+  
+  <tr><td>2457</td><td>CHEK2</td></tr>
+  
+  <tr><td>2458</td><td>SARDH</td></tr>
+  
+  <tr><td>2459</td><td>CDH24</td></tr>
+  
+  <tr><td>2460</td><td>ABCB1</td></tr>
+  
+  <tr><td>2461</td><td>FOXO1</td></tr>
+  
+  <tr><td>2462</td><td>VHL</td></tr>
+  
+  <tr><td>2463</td><td>GRB14</td></tr>
+  
+  <tr><td>2464</td><td>RBP1</td></tr>
+  
+  <tr><td>2465</td><td>SLC43A2</td></tr>
+  
+  <tr><td>2466</td><td>WNT7B</td></tr>
+  
+  <tr><td>2467</td><td>RGS16</td></tr>
+  
+  <tr><td>2468</td><td>EPHA2</td></tr>
+  
+  <tr><td>2469</td><td>REM1</td></tr>
+  
+  <tr><td>2470</td><td>SLC22A3</td></tr>
+  
+  <tr><td>2471</td><td>ANXA3</td></tr>
+  
+  <tr><td>2472</td><td>PINLYP</td></tr>
+  
+  <tr><td>2473</td><td>ADAMTSL2</td></tr>
+  
+  <tr><td>2474</td><td>FOXF2</td></tr>
+  
+  <tr><td>2475</td><td>CTTNBP2</td></tr>
+  
+  <tr><td>2476</td><td>TPSB2</td></tr>
+  
+  <tr><td>2477</td><td>SLC10A3</td></tr>
+  
+  <tr><td>2478</td><td>SOCS3</td></tr>
+  
+  <tr><td>2479</td><td>HEY1</td></tr>
+  
+  <tr><td>2480</td><td>BAALC</td></tr>
+  
+  <tr><td>2481</td><td>REV1</td></tr>
+  
+  <tr><td>2482</td><td>HS6ST2</td></tr>
+  
+  <tr><td>2483</td><td>REV3L</td></tr>
+  
+  <tr><td>2484</td><td>BHMT2</td></tr>
+  
+  <tr><td>2485</td><td>UNC93B1</td></tr>
+  
+  <tr><td>2486</td><td>PRICKLE2</td></tr>
+  
+  <tr><td>2487</td><td>DNAJB4</td></tr>
+  
+  <tr><td>2488</td><td>WASHC4</td></tr>
+  
+  <tr><td>2489</td><td>S1PR1</td></tr>
+  
+  <tr><td>2490</td><td>SLC38A5</td></tr>
+  
+  <tr><td>2491</td><td>OLFML1</td></tr>
+  
+  <tr><td>2492</td><td>SEMA5A</td></tr>
+  
+  <tr><td>2493</td><td>MIR503HG</td></tr>
+  
+  <tr><td>2494</td><td>DNM1</td></tr>
+  
+  <tr><td>2495</td><td>CCDC186</td></tr>
+  
+  <tr><td>2496</td><td>HOXA10</td></tr>
+  
+  <tr><td>2497</td><td>JAM2</td></tr>
+  
+  <tr><td>2498</td><td>ANKZF1</td></tr>
+  
+  <tr><td>2499</td><td>PTEN</td></tr>
+  
+  <tr><td>2500</td><td>NDRG4</td></tr>
+  
+  <tr><td>2501</td><td>PDE4A</td></tr>
+  
+  <tr><td>2502</td><td>TNFAIP8L1</td></tr>
+  
+  <tr><td>2503</td><td>AC110995.1</td></tr>
+  
+  <tr><td>2504</td><td>DIRAS1</td></tr>
+  
+  <tr><td>2505</td><td>COL4A1</td></tr>
+  
+  <tr><td>2506</td><td>CDK11B</td></tr>
+  
+  <tr><td>2507</td><td>GDF15</td></tr>
+  
+  <tr><td>2508</td><td>HOXB4</td></tr>
+  
+  <tr><td>2509</td><td>TINCR</td></tr>
+  
+  <tr><td>2510</td><td>C20orf194</td></tr>
+  
+  <tr><td>2511</td><td>Z93241.1</td></tr>
+  
+  <tr><td>2512</td><td>CFP</td></tr>
+  
+  <tr><td>2513</td><td>MEIS2</td></tr>
+  
+  <tr><td>2514</td><td>PLCG2</td></tr>
+  
+  <tr><td>2515</td><td>CDH6</td></tr>
+  
+  <tr><td>2516</td><td>APLNR</td></tr>
+  
+  <tr><td>2517</td><td>PLEKHG1</td></tr>
+  
+  <tr><td>2518</td><td>MUC5B</td></tr>
+  
+  <tr><td>2519</td><td>SMAD1</td></tr>
+  
+  <tr><td>2520</td><td>PLK3</td></tr>
+  
+  <tr><td>2521</td><td>SOX17</td></tr>
+  
+  <tr><td>2522</td><td>SNED1</td></tr>
+  
+  <tr><td>2523</td><td>NES</td></tr>
+  
+  <tr><td>2524</td><td>SCLT1</td></tr>
+  
+  <tr><td>2525</td><td>KLHL3</td></tr>
+  
+  <tr><td>2526</td><td>AL590617.2</td></tr>
+  
+  <tr><td>2527</td><td>EGR3</td></tr>
+  
+  <tr><td>2528</td><td>AARD</td></tr>
+  
+  <tr><td>2529</td><td>TEC</td></tr>
+  
+  <tr><td>2530</td><td>GRTP1</td></tr>
+  
+  <tr><td>2531</td><td>TAF3</td></tr>
+  
+  <tr><td>2532</td><td>CR1</td></tr>
+  
+  <tr><td>2533</td><td>NAALADL1</td></tr>
+  
+  <tr><td>2534</td><td>ITGA1</td></tr>
+  
+  <tr><td>2535</td><td>FCRL2</td></tr>
+  
+  <tr><td>2536</td><td>TMEM86B</td></tr>
+  
+  <tr><td>2537</td><td>KSR1</td></tr>
+  
+  <tr><td>2538</td><td>OLFML3</td></tr>
+  
+  <tr><td>2539</td><td>BTG1</td></tr>
+  
+  <tr><td>2540</td><td>SLC36A4</td></tr>
+  
+  <tr><td>2541</td><td>ARHGAP26</td></tr>
+  
+  <tr><td>2542</td><td>PI15</td></tr>
+  
+  <tr><td>2543</td><td>WDR60</td></tr>
+  
+  <tr><td>2544</td><td>NDN</td></tr>
+  
+  <tr><td>2545</td><td>GCM1</td></tr>
+  
+  <tr><td>2546</td><td>STRA6</td></tr>
+  
+  <tr><td>2547</td><td>RASGRF2</td></tr>
+  
+  <tr><td>2548</td><td>CLEC11A</td></tr>
+  
+  <tr><td>2549</td><td>TSPAN2</td></tr>
+  
+  <tr><td>2550</td><td>MYCT1</td></tr>
+  
+  <tr><td>2551</td><td>CCDC93</td></tr>
+  
+  <tr><td>2552</td><td>TENM4</td></tr>
+  
+  <tr><td>2553</td><td>TXNIP</td></tr>
+  
+  <tr><td>2554</td><td>ZC4H2</td></tr>
+  
+  <tr><td>2555</td><td>TSPAN7</td></tr>
+  
+  <tr><td>2556</td><td>ACAN</td></tr>
+  
+  <tr><td>2557</td><td>PREX2</td></tr>
+  
+  <tr><td>2558</td><td>ITGBL1</td></tr>
+  
+  <tr><td>2559</td><td>SOX7</td></tr>
+  
+  <tr><td>2560</td><td>FLT4</td></tr>
+  
+  <tr><td>2561</td><td>FZD4</td></tr>
+  
+  <tr><td>2562</td><td>CPLANE2</td></tr>
+  
+  <tr><td>2563</td><td>SRSF11</td></tr>
+  
+  <tr><td>2564</td><td>SPRED1</td></tr>
+  
+  <tr><td>2565</td><td>OAT</td></tr>
+  
+  <tr><td>2566</td><td>FCN1</td></tr>
+  
+  <tr><td>2567</td><td>PDE2A</td></tr>
+  
+  <tr><td>2568</td><td>LINC01503</td></tr>
+  
+  <tr><td>2569</td><td>CEPT1</td></tr>
+  
+  <tr><td>2570</td><td>ZNF117</td></tr>
+  
+  <tr><td>2571</td><td>ELOVL4</td></tr>
+  
+  <tr><td>2572</td><td>SAMD5</td></tr>
+  
+  <tr><td>2573</td><td>FPGS</td></tr>
+  
+  <tr><td>2574</td><td>RESF1</td></tr>
+  
+  <tr><td>2575</td><td>FHOD1</td></tr>
+  
+  <tr><td>2576</td><td>NPR2</td></tr>
+  
+  <tr><td>2577</td><td>KIF20A</td></tr>
+  
+  <tr><td>2578</td><td>NXN</td></tr>
+  
+  <tr><td>2579</td><td>SEC16B</td></tr>
+  
+  <tr><td>2580</td><td>ARSJ</td></tr>
+  
+  <tr><td>2581</td><td>PRKAR1B</td></tr>
+  
+  <tr><td>2582</td><td>FOXJ1</td></tr>
+  
+  <tr><td>2583</td><td>FYB1</td></tr>
+  
+  <tr><td>2584</td><td>FAM76B</td></tr>
+  
+  <tr><td>2585</td><td>ADIPOQ</td></tr>
+  
+  <tr><td>2586</td><td>ALDH1A3</td></tr>
+  
+  <tr><td>2587</td><td>NAB1</td></tr>
+  
+  <tr><td>2588</td><td>AMOT</td></tr>
+  
+  <tr><td>2589</td><td>PLEKHA4</td></tr>
+  
+  <tr><td>2590</td><td>FXYD6</td></tr>
+  
+  <tr><td>2591</td><td>ANKRD35</td></tr>
+  
+  <tr><td>2592</td><td>CYYR1</td></tr>
+  
+  <tr><td>2593</td><td>MAP3K11</td></tr>
+  
+  <tr><td>2594</td><td>ZFP36L1</td></tr>
+  
+  <tr><td>2595</td><td>EDIL3</td></tr>
+  
+  <tr><td>2596</td><td>VGLL3</td></tr>
+  
+  <tr><td>2597</td><td>CTTNBP2NL</td></tr>
+  
+  <tr><td>2598</td><td>MGLL</td></tr>
+  
+  <tr><td>2599</td><td>TAL1</td></tr>
+  
+  <tr><td>2600</td><td>KCNMB4</td></tr>
+  
+  <tr><td>2601</td><td>DAAM2</td></tr>
+  
+  <tr><td>2602</td><td>PLPP7</td></tr>
+  
+  <tr><td>2603</td><td>KCNJ2</td></tr>
+  
+  <tr><td>2604</td><td>MMP28</td></tr>
+  
+  <tr><td>2605</td><td>BIN1</td></tr>
+  
+  <tr><td>2606</td><td>TREM2</td></tr>
+  
+  <tr><td>2607</td><td>KMT2A</td></tr>
+  
+  <tr><td>2608</td><td>GRK5</td></tr>
+  
+  <tr><td>2609</td><td>AK9</td></tr>
+  
+  <tr><td>2610</td><td>GDF10</td></tr>
+  
+  <tr><td>2611</td><td>MGAT3</td></tr>
+  
+  <tr><td>2612</td><td>CUTC</td></tr>
+  
+  <tr><td>2613</td><td>SNHG18</td></tr>
+  
+  <tr><td>2614</td><td>RAPGEF2</td></tr>
+  
+  <tr><td>2615</td><td>TP63</td></tr>
+  
+  <tr><td>2616</td><td>HACD4</td></tr>
+  
+  <tr><td>2617</td><td>ARAP3</td></tr>
+  
+  <tr><td>2618</td><td>JAML</td></tr>
+  
+  <tr><td>2619</td><td>CORIN</td></tr>
+  
+  <tr><td>2620</td><td>CHEK1</td></tr>
+  
+  <tr><td>2621</td><td>GSPT2</td></tr>
+  
+  <tr><td>2622</td><td>EGFLAM</td></tr>
+  
+  <tr><td>2623</td><td>PTGIR</td></tr>
+  
+  <tr><td>2624</td><td>KCNQ1OT1</td></tr>
+  
+  <tr><td>2625</td><td>CHRDL2</td></tr>
+  
+  <tr><td>2626</td><td>WNT10A</td></tr>
+  
+  <tr><td>2627</td><td>PHTF1</td></tr>
+  
+  <tr><td>2628</td><td>MAML3</td></tr>
+  
+  <tr><td>2629</td><td>CD209</td></tr>
+  
+  <tr><td>2630</td><td>AL034397.3</td></tr>
+  
+  <tr><td>2631</td><td>ITGA4</td></tr>
+  
+  <tr><td>2632</td><td>TGFBR1</td></tr>
+  
+  <tr><td>2633</td><td>TCIRG1</td></tr>
+  
+  <tr><td>2634</td><td>EPHB6</td></tr>
+  
+  <tr><td>2635</td><td>TAF1D</td></tr>
+  
+  <tr><td>2636</td><td>MAP3K7CL</td></tr>
+  
+  <tr><td>2637</td><td>LXN</td></tr>
+  
+  <tr><td>2638</td><td>CASC15</td></tr>
+  
+  <tr><td>2639</td><td>DSEL</td></tr>
+  
+  <tr><td>2640</td><td>ATP10A</td></tr>
+  
+  <tr><td>2641</td><td>MPZL2</td></tr>
+  
+  <tr><td>2642</td><td>ADM5</td></tr>
+  
+  <tr><td>2643</td><td>DIAPH2</td></tr>
+  
+  <tr><td>2644</td><td>ZEB1</td></tr>
+  
+  <tr><td>2645</td><td>SEMA3G</td></tr>
+  
+  <tr><td>2646</td><td>MAPRE2</td></tr>
+  
+  <tr><td>2647</td><td>KIF18A</td></tr>
+  
+  <tr><td>2648</td><td>AC097376.3</td></tr>
+  
+  <tr><td>2649</td><td>SCUBE1</td></tr>
+  
+  <tr><td>2650</td><td>NFKBIZ</td></tr>
+  
+  <tr><td>2651</td><td>MIR497HG</td></tr>
+  
+  <tr><td>2652</td><td>FILIP1</td></tr>
+  
+  <tr><td>2653</td><td>CCDC71L</td></tr>
+  
+  <tr><td>2654</td><td>RUBCNL</td></tr>
+  
+  <tr><td>2655</td><td>TCTN2</td></tr>
+  
+  <tr><td>2656</td><td>TUBB6</td></tr>
+  
+  <tr><td>2657</td><td>NECTIN3</td></tr>
+  
+  <tr><td>2658</td><td>CD1D</td></tr>
+  
+  <tr><td>2659</td><td>MAP4K4</td></tr>
+  
+  <tr><td>2660</td><td>CEP128</td></tr>
+  
+  <tr><td>2661</td><td>DMD</td></tr>
+  
+  <tr><td>2662</td><td>AKR1C2</td></tr>
+  
+  <tr><td>2663</td><td>IER5L</td></tr>
+  
+  <tr><td>2664</td><td>HEPH</td></tr>
+  
+  <tr><td>2665</td><td>ARL13B</td></tr>
+  
+  <tr><td>2666</td><td>RENBP</td></tr>
+  
+  <tr><td>2667</td><td>TFB1M</td></tr>
+  
+  <tr><td>2668</td><td>ZNF736</td></tr>
+  
+  <tr><td>2669</td><td>VLDLR</td></tr>
+  
+  <tr><td>2670</td><td>MSC</td></tr>
+  
+  <tr><td>2671</td><td>SGSM1</td></tr>
+  
+  <tr><td>2672</td><td>AL021155.5</td></tr>
+  
+  <tr><td>2673</td><td>INAFM1</td></tr>
+  
+  <tr><td>2674</td><td>MAP3K6</td></tr>
+  
+  <tr><td>2675</td><td>TRPC6</td></tr>
+  
+  <tr><td>2676</td><td>ZCCHC24</td></tr>
+  
+  <tr><td>2677</td><td>FMO1</td></tr>
+  
+  <tr><td>2678</td><td>PHLDB2</td></tr>
+  
+  <tr><td>2679</td><td>ISM1</td></tr>
+  
+  <tr><td>2680</td><td>RNF24</td></tr>
+  
+  <tr><td>2681</td><td>NOX4</td></tr>
+  
+  <tr><td>2682</td><td>TBX15</td></tr>
+  
+  <tr><td>2683</td><td>PLEKHH2</td></tr>
+  
+  <tr><td>2684</td><td>KYAT1</td></tr>
+  
+  <tr><td>2685</td><td>AC104083.1</td></tr>
+  
+  <tr><td>2686</td><td>SYNE3</td></tr>
+  
+  <tr><td>2687</td><td>SAMD13</td></tr>
+  
+  <tr><td>2688</td><td>CARD11</td></tr>
+  
+  <tr><td>2689</td><td>MAPK10</td></tr>
+  
+  <tr><td>2690</td><td>MPRIP</td></tr>
+  
+  <tr><td>2691</td><td>EBF2</td></tr>
+  
+  <tr><td>2692</td><td>FBXO17</td></tr>
+  
+  <tr><td>2693</td><td>AKR1C1</td></tr>
+  
+  <tr><td>2694</td><td>TWIST2</td></tr>
+  
+  <tr><td>2695</td><td>CDC14A</td></tr>
+  
+  <tr><td>2696</td><td>TGM2</td></tr>
+  
+  <tr><td>2697</td><td>KCTD12</td></tr>
+  
+  <tr><td>2698</td><td>CLMP</td></tr>
+  
+  <tr><td>2699</td><td>NBPF20</td></tr>
+  
+  <tr><td>2700</td><td>FCRLA</td></tr>
+  
+  <tr><td>2701</td><td>AOPEP</td></tr>
+  
+  <tr><td>2702</td><td>SAMD4A</td></tr>
+  
+  <tr><td>2703</td><td>CARD6</td></tr>
+  
+  <tr><td>2704</td><td>PCDHB10</td></tr>
+  
+  <tr><td>2705</td><td>ENPEP</td></tr>
+  
+  <tr><td>2706</td><td>ERG</td></tr>
+  
+  <tr><td>2707</td><td>QKI</td></tr>
+  
+  <tr><td>2708</td><td>ALPL</td></tr>
+  
+  <tr><td>2709</td><td>JRKL</td></tr>
+  
+  <tr><td>2710</td><td>ADAMTSL5</td></tr>
+  
+  <tr><td>2711</td><td>FAM13C</td></tr>
+  
+  <tr><td>2712</td><td>LAX1</td></tr>
+  
+  <tr><td>2713</td><td>PDGFA</td></tr>
+  
+  <tr><td>2714</td><td>NRN1</td></tr>
+  
+  <tr><td>2715</td><td>MT-ND4L</td></tr>
+  
+  <tr><td>2716</td><td>NRIP2</td></tr>
+  
+  <tr><td>2717</td><td>TNNI2</td></tr>
+  
+  <tr><td>2718</td><td>VWA5A</td></tr>
+  
+  <tr><td>2719</td><td>ARHGEF10</td></tr>
+  
+  <tr><td>2720</td><td>PSCA</td></tr>
+  
+  <tr><td>2721</td><td>CHSY3</td></tr>
+  
+  <tr><td>2722</td><td>SCG5</td></tr>
+  
+  <tr><td>2723</td><td>MMP11</td></tr>
+  
+  <tr><td>2724</td><td>TLR10</td></tr>
+  
+  <tr><td>2725</td><td>NYNRIN</td></tr>
+  
+  <tr><td>2726</td><td>FRZB</td></tr>
+  
+  <tr><td>2727</td><td>ODF2L</td></tr>
+  
+  <tr><td>2728</td><td>MYCBP2</td></tr>
+  
+  <tr><td>2729</td><td>FUT9</td></tr>
+  
+  <tr><td>2730</td><td>LRCH2</td></tr>
+  
+  <tr><td>2731</td><td>PAG1</td></tr>
+  
+  <tr><td>2732</td><td>ITPRIP</td></tr>
+  
+  <tr><td>2733</td><td>PRRX1</td></tr>
+  
+  <tr><td>2734</td><td>PCED1B</td></tr>
+  
+  <tr><td>2735</td><td>MROH6</td></tr>
+  
+  <tr><td>2736</td><td>ANTXR2</td></tr>
+  
+  <tr><td>2737</td><td>FRMD4B</td></tr>
+  
+  <tr><td>2738</td><td>NT5DC2</td></tr>
+  
+  <tr><td>2739</td><td>AHNAK2</td></tr>
+  
+  <tr><td>2740</td><td>PTPRB</td></tr>
+  
+  <tr><td>2741</td><td>ATP6V0A4</td></tr>
+  
+  <tr><td>2742</td><td>SLCO2A1</td></tr>
+  
+  <tr><td>2743</td><td>TMEM100</td></tr>
+  
+  <tr><td>2744</td><td>PRKCB</td></tr>
+  
+  <tr><td>2745</td><td>NUDT8</td></tr>
+  
+  <tr><td>2746</td><td>ZFAT</td></tr>
+  
+  <tr><td>2747</td><td>SH2B2</td></tr>
+  
+  <tr><td>2748</td><td>TNFRSF13C</td></tr>
+  
+  <tr><td>2749</td><td>HOTAIRM1</td></tr>
+  
+  <tr><td>2750</td><td>COMP</td></tr>
+  
+  <tr><td>2751</td><td>ETS2</td></tr>
+  
+  <tr><td>2752</td><td>CPNE5</td></tr>
+  
+  <tr><td>2753</td><td>DPP4</td></tr>
+  
+  <tr><td>2754</td><td>CSF1R</td></tr>
+  
+  <tr><td>2755</td><td>COL4A2</td></tr>
+  
+  <tr><td>2756</td><td>MTRNR2L8</td></tr>
+  
+  <tr><td>2757</td><td>PRPF38B</td></tr>
+  
+  <tr><td>2758</td><td>TSPYL2</td></tr>
+  
+  <tr><td>2759</td><td>HRH1</td></tr>
+  
+  <tr><td>2760</td><td>NHSL1</td></tr>
+  
+  <tr><td>2761</td><td>STEAP1</td></tr>
+  
+  <tr><td>2762</td><td>SMAD9</td></tr>
+  
+  <tr><td>2763</td><td>AHI1</td></tr>
+  
+  <tr><td>2764</td><td>ARMCX2</td></tr>
+  
+  <tr><td>2765</td><td>BCL11A</td></tr>
+  
+  <tr><td>2766</td><td>SMOC2</td></tr>
+  
+  <tr><td>2767</td><td>GLDN</td></tr>
+  
+  <tr><td>2768</td><td>PLB1</td></tr>
+  
+  <tr><td>2769</td><td>COL5A3</td></tr>
+  
+  <tr><td>2770</td><td>LIF</td></tr>
+  
+  <tr><td>2771</td><td>ZFP28</td></tr>
+  
+  <tr><td>2772</td><td>AGPAT4</td></tr>
+  
+  <tr><td>2773</td><td>KCNK6</td></tr>
+  
+  <tr><td>2774</td><td>LIMS1</td></tr>
+  
+  <tr><td>2775</td><td>STARD9</td></tr>
+  
+  <tr><td>2776</td><td>AL356488.2</td></tr>
+  
+  <tr><td>2777</td><td>MMRN2</td></tr>
+  
+  <tr><td>2778</td><td>MMP3</td></tr>
+  
+  <tr><td>2779</td><td>BOP1</td></tr>
+  
+  <tr><td>2780</td><td>FOXN3</td></tr>
+  
+  <tr><td>2781</td><td>PALD1</td></tr>
+  
+  <tr><td>2782</td><td>CPE</td></tr>
+  
+  <tr><td>2783</td><td>LIMCH1</td></tr>
+  
+  <tr><td>2784</td><td>IFI16</td></tr>
+  
+  <tr><td>2785</td><td>PDLIM2</td></tr>
+  
+  <tr><td>2786</td><td>PLA2G2A</td></tr>
+  
+  <tr><td>2787</td><td>RAB3IL1</td></tr>
+  
+  <tr><td>2788</td><td>NCOA7</td></tr>
+  
+  <tr><td>2789</td><td>PDE1B</td></tr>
+  
+  <tr><td>2790</td><td>P3H1</td></tr>
+  
+  <tr><td>2791</td><td>ESM1</td></tr>
+  
+  <tr><td>2792</td><td>ADAMTS9</td></tr>
+  
+  <tr><td>2793</td><td>TMEM156</td></tr>
+  
+  <tr><td>2794</td><td>MAOB</td></tr>
+  
+  <tr><td>2795</td><td>VSIR</td></tr>
+  
+  <tr><td>2796</td><td>ELK3</td></tr>
+  
+  <tr><td>2797</td><td>WDSUB1</td></tr>
+  
+  <tr><td>2798</td><td>PPM1K</td></tr>
+  
+  <tr><td>2799</td><td>GPC3</td></tr>
+  
+  <tr><td>2800</td><td>CALCRL</td></tr>
+  
+  <tr><td>2801</td><td>CNKSR3</td></tr>
+  
+  <tr><td>2802</td><td>SYNPO2</td></tr>
+  
+  <tr><td>2803</td><td>NRGN</td></tr>
+  
+  <tr><td>2804</td><td>GABRP</td></tr>
+  
+  <tr><td>2805</td><td>COX4I2</td></tr>
+  
+  <tr><td>2806</td><td>RHOJ</td></tr>
+  
+  <tr><td>2807</td><td>AC008760.2</td></tr>
+  
+  <tr><td>2808</td><td>APOLD1</td></tr>
+  
+  <tr><td>2809</td><td>OSR1</td></tr>
+  
+  <tr><td>2810</td><td>IMP4</td></tr>
+  
+  <tr><td>2811</td><td>TAF4B</td></tr>
+  
+  <tr><td>2812</td><td>ZFHX4</td></tr>
+  
+  <tr><td>2813</td><td>TCF7L1</td></tr>
+  
+  <tr><td>2814</td><td>NPR3</td></tr>
+  
+  <tr><td>2815</td><td>NFIB</td></tr>
+  
+  <tr><td>2816</td><td>DUSP6</td></tr>
+  
+  <tr><td>2817</td><td>IMMP2L</td></tr>
+  
+  <tr><td>2818</td><td>IQCA1</td></tr>
+  
+  <tr><td>2819</td><td>LPL</td></tr>
+  
+  <tr><td>2820</td><td>COL4A4</td></tr>
+  
+  <tr><td>2821</td><td>CACNA1C</td></tr>
+  
+  <tr><td>2822</td><td>PDE1A</td></tr>
+  
+  <tr><td>2823</td><td>RBPMS</td></tr>
+  
+  <tr><td>2824</td><td>HS3ST2</td></tr>
+  
+  <tr><td>2825</td><td>MFAP5</td></tr>
+  
+  <tr><td>2826</td><td>GAS1</td></tr>
+  
+  <tr><td>2827</td><td>ARHGEF15</td></tr>
+  
+  <tr><td>2828</td><td>SH3RF3</td></tr>
+  
+  <tr><td>2829</td><td>PYGM</td></tr>
+  
+  <tr><td>2830</td><td>PTP4A3</td></tr>
+  
+  <tr><td>2831</td><td>ADAMTSL4</td></tr>
+  
+  <tr><td>2832</td><td>EGFL7</td></tr>
+  
+  <tr><td>2833</td><td>KCNK2</td></tr>
+  
+  <tr><td>2834</td><td>BMPR2</td></tr>
+  
+  <tr><td>2835</td><td>ANXA2</td></tr>
+  
+  <tr><td>2836</td><td>RNPC3</td></tr>
+  
+  <tr><td>2837</td><td>IL1RN</td></tr>
+  
+  <tr><td>2838</td><td>FAM30A</td></tr>
+  
+  <tr><td>2839</td><td>CCL7</td></tr>
+  
+  <tr><td>2840</td><td>C1orf21</td></tr>
+  
+  <tr><td>2841</td><td>SOX18</td></tr>
+  
+  <tr><td>2842</td><td>KLF7</td></tr>
+  
+  <tr><td>2843</td><td>MUSTN1</td></tr>
+  
+  <tr><td>2844</td><td>HMOX1</td></tr>
+  
+  <tr><td>2845</td><td>FCGR2B</td></tr>
+  
+  <tr><td>2846</td><td>KLF2</td></tr>
+  
+  <tr><td>2847</td><td>CARTPT</td></tr>
+  
+  <tr><td>2848</td><td>FBLN5</td></tr>
+  
+  <tr><td>2849</td><td>CFI</td></tr>
+  
+  <tr><td>2850</td><td>SLC39A8</td></tr>
+  
+  <tr><td>2851</td><td>EGFR</td></tr>
+  
+  <tr><td>2852</td><td>CCDC8</td></tr>
+  
+  <tr><td>2853</td><td>SIGLEC12</td></tr>
+  
+  <tr><td>2854</td><td>ZNF250</td></tr>
+  
+  <tr><td>2855</td><td>MOB2</td></tr>
+  
+  <tr><td>2856</td><td>ARID5A</td></tr>
+  
+  <tr><td>2857</td><td>CNTFR</td></tr>
+  
+  <tr><td>2858</td><td>NCOR1</td></tr>
+  
+  <tr><td>2859</td><td>GTF2H2</td></tr>
+  
+  <tr><td>2860</td><td>TANC1</td></tr>
+  
+  <tr><td>2861</td><td>ADRB2</td></tr>
+  
+  <tr><td>2862</td><td>GSTM5</td></tr>
+  
+  <tr><td>2863</td><td>AHDC1</td></tr>
+  
+  <tr><td>2864</td><td>EDNRB</td></tr>
+  
+  <tr><td>2865</td><td>CCDC102B</td></tr>
+  
+  <tr><td>2866</td><td>JSRP1</td></tr>
+  
+  <tr><td>2867</td><td>NTRK2</td></tr>
+  
+  <tr><td>2868</td><td>HIST1H4C</td></tr>
+  
+  <tr><td>2869</td><td>SEMA6D</td></tr>
+  
+  <tr><td>2870</td><td>JMJD1C</td></tr>
+  
+  <tr><td>2871</td><td>TCF7L2</td></tr>
+  
+  <tr><td>2872</td><td>SH3PXD2B</td></tr>
+  
+  <tr><td>2873</td><td>ALDH3B1</td></tr>
+  
+  <tr><td>2874</td><td>MYMX</td></tr>
+  
+  <tr><td>2875</td><td>ARSI</td></tr>
+  
+  <tr><td>2876</td><td>ZFPM2</td></tr>
+  
+  <tr><td>2877</td><td>ARID5B</td></tr>
+  
+  <tr><td>2878</td><td>CNOT9</td></tr>
+  
+  <tr><td>2879</td><td>PRRC2C</td></tr>
+  
+  <tr><td>2880</td><td>MAN1A1</td></tr>
+  
+  <tr><td>2881</td><td>C11orf24</td></tr>
+  
+  <tr><td>2882</td><td>FHL1</td></tr>
+  
+  <tr><td>2883</td><td>ITGA7</td></tr>
+  
+  <tr><td>2884</td><td>NLRP1</td></tr>
+  
+  <tr><td>2885</td><td>YBX3</td></tr>
+  
+  <tr><td>2886</td><td>NEGR1</td></tr>
+  
+  <tr><td>2887</td><td>RIF1</td></tr>
+  
+  <tr><td>2888</td><td>DUSP13</td></tr>
+  
+  <tr><td>2889</td><td>ZNF503</td></tr>
+  
+  <tr><td>2890</td><td>ATP2B1</td></tr>
+  
+  <tr><td>2891</td><td>RPS6KA2</td></tr>
+  
+  <tr><td>2892</td><td>CYP7B1</td></tr>
+  
+  <tr><td>2893</td><td>ZNF697</td></tr>
+  
+  <tr><td>2894</td><td>CYS1</td></tr>
+  
+  <tr><td>2895</td><td>KIFC3</td></tr>
+  
+  <tr><td>2896</td><td>GLIS3</td></tr>
+  
+  <tr><td>2897</td><td>RASIP1</td></tr>
+  
+  <tr><td>2898</td><td>BMP1</td></tr>
+  
+  <tr><td>2899</td><td>PLCB2</td></tr>
+  
+  <tr><td>2900</td><td>AC087379.2</td></tr>
+  
+  <tr><td>2901</td><td>CH25H</td></tr>
+  
+  <tr><td>2902</td><td>CYP4F22</td></tr>
+  
+  <tr><td>2903</td><td>WFDC1</td></tr>
+  
+  <tr><td>2904</td><td>EPB41L2</td></tr>
+  
+  <tr><td>2905</td><td>ITGA6</td></tr>
+  
+  <tr><td>2906</td><td>SESN3</td></tr>
+  
+  <tr><td>2907</td><td>GOLGA6L4</td></tr>
+  
+  <tr><td>2908</td><td>CEMIP</td></tr>
+  
+  <tr><td>2909</td><td>PHIP</td></tr>
+  
+  <tr><td>2910</td><td>ACVRL1</td></tr>
+  
+  <tr><td>2911</td><td>PAM</td></tr>
+  
+  <tr><td>2912</td><td>RCAN2</td></tr>
+  
+  <tr><td>2913</td><td>NAV3</td></tr>
+  
+  <tr><td>2914</td><td>CAVIN2</td></tr>
+  
+  <tr><td>2915</td><td>RRAD</td></tr>
+  
+  <tr><td>2916</td><td>CIDEB</td></tr>
+  
+  <tr><td>2917</td><td>PLAC8</td></tr>
+  
+  <tr><td>2918</td><td>HTRA3</td></tr>
+  
+  <tr><td>2919</td><td>C1RL-AS1</td></tr>
+  
+  <tr><td>2920</td><td>PCDH17</td></tr>
+  
+  <tr><td>2921</td><td>ABCA6</td></tr>
+  
+  <tr><td>2922</td><td>ZNF506</td></tr>
+  
+  <tr><td>2923</td><td>SMTN</td></tr>
+  
+  <tr><td>2924</td><td>GULP1</td></tr>
+  
+  <tr><td>2925</td><td>RGS5</td></tr>
+  
+  <tr><td>2926</td><td>EMP3</td></tr>
+  
+  <tr><td>2927</td><td>MFAP2</td></tr>
+  
+  <tr><td>2928</td><td>PHACTR2</td></tr>
+  
+  <tr><td>2929</td><td>DIO2</td></tr>
+  
+  <tr><td>2930</td><td>PPP1R3C</td></tr>
+  
+  <tr><td>2931</td><td>LYL1</td></tr>
+  
+  <tr><td>2932</td><td>FILIP1L</td></tr>
+  
+  <tr><td>2933</td><td>TMEM173</td></tr>
+  
+  <tr><td>2934</td><td>MAST4</td></tr>
+  
+  <tr><td>2935</td><td>MS4A1</td></tr>
+  
+  <tr><td>2936</td><td>PNMA8B</td></tr>
+  
+  <tr><td>2937</td><td>KMT2E</td></tr>
+  
+  <tr><td>2938</td><td>TMTC2</td></tr>
+  
+  <tr><td>2939</td><td>TTC28</td></tr>
+  
+  <tr><td>2940</td><td>RPS6KA5</td></tr>
+  
+  <tr><td>2941</td><td>SPRY2</td></tr>
+  
+  <tr><td>2942</td><td>MAP3K20</td></tr>
+  
+  <tr><td>2943</td><td>FZD1</td></tr>
+  
+  <tr><td>2944</td><td>KLK13</td></tr>
+  
+  <tr><td>2945</td><td>LAMC2</td></tr>
+  
+  <tr><td>2946</td><td>KCNJ15</td></tr>
+  
+  <tr><td>2947</td><td>GCC2</td></tr>
+  
+  <tr><td>2948</td><td>RGS4</td></tr>
+  
+  <tr><td>2949</td><td>SPRY1</td></tr>
+  
+  <tr><td>2950</td><td>ARHGAP4</td></tr>
+  
+  <tr><td>2951</td><td>AC006141.1</td></tr>
+  
+  <tr><td>2952</td><td>PID1</td></tr>
+  
+  <tr><td>2953</td><td>CSPG4</td></tr>
+  
+  <tr><td>2954</td><td>TRIP10</td></tr>
+  
+  <tr><td>2955</td><td>SULF1</td></tr>
+  
+  <tr><td>2956</td><td>ADH1B</td></tr>
+  
+  <tr><td>2957</td><td>BARX1</td></tr>
+  
+  <tr><td>2958</td><td>ZNF662</td></tr>
+  
+  <tr><td>2959</td><td>CRYBG3</td></tr>
+  
+  <tr><td>2960</td><td>TRAF3IP1</td></tr>
+  
+  <tr><td>2961</td><td>IGHA2</td></tr>
+  
+  <tr><td>2962</td><td>ITIH5</td></tr>
+  
+  <tr><td>2963</td><td>ROBO4</td></tr>
+  
+  <tr><td>2964</td><td>FOLR2</td></tr>
+  
+  <tr><td>2965</td><td>PSIP1</td></tr>
+  
+  <tr><td>2966</td><td>PAPPA</td></tr>
+  
+  <tr><td>2967</td><td>SPON1</td></tr>
+  
+  <tr><td>2968</td><td>KCNN3</td></tr>
+  
+  <tr><td>2969</td><td>AP000487.1</td></tr>
+  
+  <tr><td>2970</td><td>SEC23A</td></tr>
+  
+  <tr><td>2971</td><td>FES</td></tr>
+  
+  <tr><td>2972</td><td>CPED1</td></tr>
+  
+  <tr><td>2973</td><td>TGFB2</td></tr>
+  
+  <tr><td>2974</td><td>MAMSTR</td></tr>
+  
+  <tr><td>2975</td><td>TGFB1</td></tr>
+  
+  <tr><td>2976</td><td>LSAMP</td></tr>
+  
+  <tr><td>2977</td><td>MALL</td></tr>
+  
+  <tr><td>2978</td><td>CDH5</td></tr>
+  
+  <tr><td>2979</td><td>FLNC</td></tr>
+  
+  <tr><td>2980</td><td>PHYHIP</td></tr>
+  
+  <tr><td>2981</td><td>ATP2B4</td></tr>
+  
+  <tr><td>2982</td><td>TNC</td></tr>
+  
+  <tr><td>2983</td><td>PHLDB1</td></tr>
+  
+  <tr><td>2984</td><td>FCER2</td></tr>
+  
+  <tr><td>2985</td><td>SDK2</td></tr>
+  
+  <tr><td>2986</td><td>POU2AF1</td></tr>
+  
+  <tr><td>2987</td><td>HMCN1</td></tr>
+  
+  <tr><td>2988</td><td>MXD3</td></tr>
+  
+  <tr><td>2989</td><td>RECK</td></tr>
+  
+  <tr><td>2990</td><td>MIA</td></tr>
+  
+  <tr><td>2991</td><td>SCN4B</td></tr>
+  
+  <tr><td>2992</td><td>DLC1</td></tr>
+  
+  <tr><td>2993</td><td>EPAS1</td></tr>
+  
+  <tr><td>2994</td><td>AZGP1</td></tr>
+  
+  <tr><td>2995</td><td>MECOM</td></tr>
+  
+  <tr><td>2996</td><td>IL33</td></tr>
+  
+  <tr><td>2997</td><td>MYLK</td></tr>
+  
+  <tr><td>2998</td><td>RAB31</td></tr>
+  
+  <tr><td>2999</td><td>LINC00926</td></tr>
+  
+  <tr><td>3000</td><td>F3</td></tr>
+  
+  <tr><td>3001</td><td>DPT</td></tr>
+  
+  <tr><td>3002</td><td>PDGFD</td></tr>
+  
+  <tr><td>3003</td><td>DIPK2B</td></tr>
+  
+  <tr><td>3004</td><td>GRASP</td></tr>
+  
+  <tr><td>3005</td><td>EIF4EBP1</td></tr>
+  
+  <tr><td>3006</td><td>AKT3</td></tr>
+  
+  <tr><td>3007</td><td>FSTL3</td></tr>
+  
+  <tr><td>3008</td><td>IL34</td></tr>
+  
+  <tr><td>3009</td><td>TNS1</td></tr>
+  
+  <tr><td>3010</td><td>LTBP4</td></tr>
+  
+  <tr><td>3011</td><td>CCDC88A</td></tr>
+  
+  <tr><td>3012</td><td>GPAT2</td></tr>
+  
+  <tr><td>3013</td><td>FOSL2</td></tr>
+  
+  <tr><td>3014</td><td>KLHL29</td></tr>
+  
+  <tr><td>3015</td><td>ST5</td></tr>
+  
+  <tr><td>3016</td><td>CD34</td></tr>
+  
+  <tr><td>3017</td><td>DOCK5</td></tr>
+  
+  <tr><td>3018</td><td>SYNE2</td></tr>
+  
+  <tr><td>3019</td><td>GYPC</td></tr>
+  
+  <tr><td>3020</td><td>DTX1</td></tr>
+  
+  <tr><td>3021</td><td>MAGI2-AS3</td></tr>
+  
+  <tr><td>3022</td><td>TPPP3</td></tr>
+  
+  <tr><td>3023</td><td>CYTL1</td></tr>
+  
+  <tr><td>3024</td><td>A4GALT</td></tr>
+  
+  <tr><td>3025</td><td>RASL12</td></tr>
+  
+  <tr><td>3026</td><td>USHBP1</td></tr>
+  
+  <tr><td>3027</td><td>USP53</td></tr>
+  
+  <tr><td>3028</td><td>CNTLN</td></tr>
+  
+  <tr><td>3029</td><td>TNFRSF19</td></tr>
+  
+  <tr><td>3030</td><td>AC005224.2</td></tr>
+  
+  <tr><td>3031</td><td>ATF3</td></tr>
+  
+  <tr><td>3032</td><td>LILRB1</td></tr>
+  
+  <tr><td>3033</td><td>SCG2</td></tr>
+  
+  <tr><td>3034</td><td>FXYD5</td></tr>
+  
+  <tr><td>3035</td><td>LAMA2</td></tr>
+  
+  <tr><td>3036</td><td>PLAGL1</td></tr>
+  
+  <tr><td>3037</td><td>SLITRK5</td></tr>
+  
+  <tr><td>3038</td><td>ZNF521</td></tr>
+  
+  <tr><td>3039</td><td>TMTC1</td></tr>
+  
+  <tr><td>3040</td><td>SWAP70</td></tr>
+  
+  <tr><td>3041</td><td>ARHGEF28</td></tr>
+  
+  <tr><td>3042</td><td>CD79B</td></tr>
+  
+  <tr><td>3043</td><td>MAP2</td></tr>
+  
+  <tr><td>3044</td><td>HIC1</td></tr>
+  
+  <tr><td>3045</td><td>CXCL1</td></tr>
+  
+  <tr><td>3046</td><td>LINC01615</td></tr>
+  
+  <tr><td>3047</td><td>ATOH8</td></tr>
+  
+  <tr><td>3048</td><td>VCL</td></tr>
+  
+  <tr><td>3049</td><td>TMEM204</td></tr>
+  
+  <tr><td>3050</td><td>ABCC4</td></tr>
+  
+  <tr><td>3051</td><td>PLPP3</td></tr>
+  
+  <tr><td>3052</td><td>EDNRA</td></tr>
+  
+  <tr><td>3053</td><td>MS4A4E</td></tr>
+  
+  <tr><td>3054</td><td>RSPO3</td></tr>
+  
+  <tr><td>3055</td><td>AC134312.5</td></tr>
+  
+  <tr><td>3056</td><td>GSTP1</td></tr>
+  
+  <tr><td>3057</td><td>SORCS2</td></tr>
+  
+  <tr><td>3058</td><td>NUDT22</td></tr>
+  
+  <tr><td>3059</td><td>DPYSL3</td></tr>
+  
+  <tr><td>3060</td><td>DOC2B</td></tr>
+  
+  <tr><td>3061</td><td>WDR86</td></tr>
+  
+  <tr><td>3062</td><td>SCARF1</td></tr>
+  
+  <tr><td>3063</td><td>RERGL</td></tr>
+  
+  <tr><td>3064</td><td>CFH</td></tr>
+  
+  <tr><td>3065</td><td>CD248</td></tr>
+  
+  <tr><td>3066</td><td>LOXL2</td></tr>
+  
+  <tr><td>3067</td><td>MS4A7</td></tr>
+  
+  <tr><td>3068</td><td>NPIPB5</td></tr>
+  
+  <tr><td>3069</td><td>FAM133B</td></tr>
+  
+  <tr><td>3070</td><td>MXRA8</td></tr>
+  
+  <tr><td>3071</td><td>UACA</td></tr>
+  
+  <tr><td>3072</td><td>ICAM2</td></tr>
+  
+  <tr><td>3073</td><td>BANK1</td></tr>
+  
+  <tr><td>3074</td><td>TGFBI</td></tr>
+  
+  <tr><td>3075</td><td>S100A3</td></tr>
+  
+  <tr><td>3076</td><td>NID2</td></tr>
+  
+  <tr><td>3077</td><td>FLT1</td></tr>
+  
+  <tr><td>3078</td><td>BTG3</td></tr>
+  
+  <tr><td>3079</td><td>PHLDA2</td></tr>
+  
+  <tr><td>3080</td><td>GPC6</td></tr>
+  
+  <tr><td>3081</td><td>MTRNR2L12</td></tr>
+  
+  <tr><td>3082</td><td>BLK</td></tr>
+  
+  <tr><td>3083</td><td>TPM1</td></tr>
+  
+  <tr><td>3084</td><td>MRC2</td></tr>
+  
+  <tr><td>3085</td><td>TENT5A</td></tr>
+  
+  <tr><td>3086</td><td>GLT8D2</td></tr>
+  
+  <tr><td>3087</td><td>CLIP3</td></tr>
+  
+  <tr><td>3088</td><td>GJA5</td></tr>
+  
+  <tr><td>3089</td><td>SFRP4</td></tr>
+  
+  <tr><td>3090</td><td>SSC5D</td></tr>
+  
+  <tr><td>3091</td><td>PI16</td></tr>
+  
+  <tr><td>3092</td><td>TIMP2</td></tr>
+  
+  <tr><td>3093</td><td>RUNX1</td></tr>
+  
+  <tr><td>3094</td><td>NCK2</td></tr>
+  
+  <tr><td>3095</td><td>JAG1</td></tr>
+  
+  <tr><td>3096</td><td>PTH1R</td></tr>
+  
+  <tr><td>3097</td><td>WLS</td></tr>
+  
+  <tr><td>3098</td><td>BOC</td></tr>
+  
+  <tr><td>3099</td><td>NR2F1-AS1</td></tr>
+  
+  <tr><td>3100</td><td>FAM43A</td></tr>
+  
+  <tr><td>3101</td><td>ADGRD1</td></tr>
+  
+  <tr><td>3102</td><td>RAI14</td></tr>
+  
+  <tr><td>3103</td><td>FGD5</td></tr>
+  
+  <tr><td>3104</td><td>RBMS3</td></tr>
+  
+  <tr><td>3105</td><td>PTPRM</td></tr>
+  
+  <tr><td>3106</td><td>CX3CR1</td></tr>
+  
+  <tr><td>3107</td><td>LOX</td></tr>
+  
+  <tr><td>3108</td><td>HEG1</td></tr>
+  
+  <tr><td>3109</td><td>NAV2</td></tr>
+  
+  <tr><td>3110</td><td>SAA2</td></tr>
+  
+  <tr><td>3111</td><td>COL15A1</td></tr>
+  
+  <tr><td>3112</td><td>JAK1</td></tr>
+  
+  <tr><td>3113</td><td>DAB2</td></tr>
+  
+  <tr><td>3114</td><td>CACNA2D1</td></tr>
+  
+  <tr><td>3115</td><td>GPR4</td></tr>
+  
+  <tr><td>3116</td><td>MAF</td></tr>
+  
+  <tr><td>3117</td><td>PTX3</td></tr>
+  
+  <tr><td>3118</td><td>MYO10</td></tr>
+  
+  <tr><td>3119</td><td>CPXM1</td></tr>
+  
+  <tr><td>3120</td><td>SLX1A</td></tr>
+  
+  <tr><td>3121</td><td>ACTN1</td></tr>
+  
+  <tr><td>3122</td><td>HEYL</td></tr>
+  
+  <tr><td>3123</td><td>KIAA1755</td></tr>
+  
+  <tr><td>3124</td><td>MAP1A</td></tr>
+  
+  <tr><td>3125</td><td>RGS2</td></tr>
+  
+  <tr><td>3126</td><td>TIE1</td></tr>
+  
+  <tr><td>3127</td><td>NBPF10</td></tr>
+  
+  <tr><td>3128</td><td>MRC1</td></tr>
+  
+  <tr><td>3129</td><td>IFI27L2</td></tr>
+  
+  <tr><td>3130</td><td>RASGRP2</td></tr>
+  
+  <tr><td>3131</td><td>PTPRK</td></tr>
+  
+  <tr><td>3132</td><td>LTBP1</td></tr>
+  
+  <tr><td>3133</td><td>ARHGEF17</td></tr>
+  
+  <tr><td>3134</td><td>SYNDIG1</td></tr>
+  
+  <tr><td>3135</td><td>YAP1</td></tr>
+  
+  <tr><td>3136</td><td>IGLV3-10</td></tr>
+  
+  <tr><td>3137</td><td>CWF19L2</td></tr>
+  
+  <tr><td>3138</td><td>HSPA12B</td></tr>
+  
+  <tr><td>3139</td><td>ADM</td></tr>
+  
+  <tr><td>3140</td><td>MIR210HG</td></tr>
+  
+  <tr><td>3141</td><td>ANKRD17</td></tr>
+  
+  <tr><td>3142</td><td>ZNF462</td></tr>
+  
+  <tr><td>3143</td><td>FABP5</td></tr>
+  
+  <tr><td>3144</td><td>CADM3</td></tr>
+  
+  <tr><td>3145</td><td>MAP3K8</td></tr>
+  
+  <tr><td>3146</td><td>ADCY4</td></tr>
+  
+  <tr><td>3147</td><td>HOXA7</td></tr>
+  
+  <tr><td>3148</td><td>TGFB1I1</td></tr>
+  
+  <tr><td>3149</td><td>GPR176</td></tr>
+  
+  <tr><td>3150</td><td>ADGRL4</td></tr>
+  
+  <tr><td>3151</td><td>NTAN1</td></tr>
+  
+  <tr><td>3152</td><td>POR</td></tr>
+  
+  <tr><td>3153</td><td>DDR2</td></tr>
+  
+  <tr><td>3154</td><td>MAMDC2</td></tr>
+  
+  <tr><td>3155</td><td>ANXA1</td></tr>
+  
+  <tr><td>3156</td><td>GAL</td></tr>
+  
+  <tr><td>3157</td><td>PDLIM5</td></tr>
+  
+  <tr><td>3158</td><td>ECRG4</td></tr>
+  
+  <tr><td>3159</td><td>PCDH18</td></tr>
+  
+  <tr><td>3160</td><td>HCFC1R1</td></tr>
+  
+  <tr><td>3161</td><td>SGCE</td></tr>
+  
+  <tr><td>3162</td><td>AGPAT2</td></tr>
+  
+  <tr><td>3163</td><td>PLXDC1</td></tr>
+  
+  <tr><td>3164</td><td>EMCN</td></tr>
+  
+  <tr><td>3165</td><td>IGFN1</td></tr>
+  
+  <tr><td>3166</td><td>SPHK1</td></tr>
+  
+  <tr><td>3167</td><td>ANGPTL4</td></tr>
+  
+  <tr><td>3168</td><td>ECSCR</td></tr>
+  
+  <tr><td>3169</td><td>RND3</td></tr>
+  
+  <tr><td>3170</td><td>TMEM37</td></tr>
+  
+  <tr><td>3171</td><td>GNG12</td></tr>
+  
+  <tr><td>3172</td><td>GJC2</td></tr>
+  
+  <tr><td>3173</td><td>MSRB3</td></tr>
+  
+  <tr><td>3174</td><td>LMOD1</td></tr>
+  
+  <tr><td>3175</td><td>PNISR</td></tr>
+  
+  <tr><td>3176</td><td>DACT1</td></tr>
+  
+  <tr><td>3177</td><td>RAB34</td></tr>
+  
+  <tr><td>3178</td><td>PEAR1</td></tr>
+  
+  <tr><td>3179</td><td>F2R</td></tr>
+  
+  <tr><td>3180</td><td>FAXDC2</td></tr>
+  
+  <tr><td>3181</td><td>ST6GALNAC4</td></tr>
+  
+  <tr><td>3182</td><td>RASGRP4</td></tr>
+  
+  <tr><td>3183</td><td>KIRREL1</td></tr>
+  
+  <tr><td>3184</td><td>PLCE1</td></tr>
+  
+  <tr><td>3185</td><td>CTHRC1</td></tr>
+  
+  <tr><td>3186</td><td>CTSD</td></tr>
+  
+  <tr><td>3187</td><td>CCL19</td></tr>
+  
+  <tr><td>3188</td><td>PLD4</td></tr>
+  
+  <tr><td>3189</td><td>ACTG2</td></tr>
+  
+  <tr><td>3190</td><td>MEF2C</td></tr>
+  
+  <tr><td>3191</td><td>RASA4</td></tr>
+  
+  <tr><td>3192</td><td>METTL7A</td></tr>
+  
+  <tr><td>3193</td><td>CCL13</td></tr>
+  
+  <tr><td>3194</td><td>LAMA4</td></tr>
+  
+  <tr><td>3195</td><td>ITGAV</td></tr>
+  
+  <tr><td>3196</td><td>NDUFA4L2</td></tr>
+  
+  <tr><td>3197</td><td>ZFP36</td></tr>
+  
+  <tr><td>3198</td><td>ADGRF5</td></tr>
+  
+  <tr><td>3199</td><td>GNG11</td></tr>
+  
+  <tr><td>3200</td><td>SP3</td></tr>
+  
+  <tr><td>3201</td><td>OLFML2A</td></tr>
+  
+  <tr><td>3202</td><td>ALDH1L2</td></tr>
+  
+  <tr><td>3203</td><td>MIR100HG</td></tr>
+  
+  <tr><td>3204</td><td>FAT1</td></tr>
+  
+  <tr><td>3205</td><td>ID1</td></tr>
+  
+  <tr><td>3206</td><td>PLN</td></tr>
+  
+  <tr><td>3207</td><td>FGD3</td></tr>
+  
+  <tr><td>3208</td><td>CYGB</td></tr>
+  
+  <tr><td>3209</td><td>FIBIN</td></tr>
+  
+  <tr><td>3210</td><td>ESF1</td></tr>
+  
+  <tr><td>3211</td><td>ABCA8</td></tr>
+  
+  <tr><td>3212</td><td>ITSN1</td></tr>
+  
+  <tr><td>3213</td><td>HES6</td></tr>
+  
+  <tr><td>3214</td><td>PDE5A</td></tr>
+  
+  <tr><td>3215</td><td>PROCR</td></tr>
+  
+  <tr><td>3216</td><td>MIR4435-2HG</td></tr>
+  
+  <tr><td>3217</td><td>JADE1</td></tr>
+  
+  <tr><td>3218</td><td>CPT1C</td></tr>
+  
+  <tr><td>3219</td><td>NT5E</td></tr>
+  
+  <tr><td>3220</td><td>COL6A3</td></tr>
+  
+  <tr><td>3221</td><td>HP</td></tr>
+  
+  <tr><td>3222</td><td>SPARCL1</td></tr>
+  
+  <tr><td>3223</td><td>INHBA</td></tr>
+  
+  <tr><td>3224</td><td>MMP23B</td></tr>
+  
+  <tr><td>3225</td><td>FCER1A</td></tr>
+  
+  <tr><td>3226</td><td>STC2</td></tr>
+  
+  <tr><td>3227</td><td>CD79A</td></tr>
+  
+  <tr><td>3228</td><td>GALNT15</td></tr>
+  
+  <tr><td>3229</td><td>HTRA1</td></tr>
+  
+  <tr><td>3230</td><td>RBM41</td></tr>
+  
+  <tr><td>3231</td><td>FKBP7</td></tr>
+  
+  <tr><td>3232</td><td>IGSF21</td></tr>
+  
+  <tr><td>3233</td><td>ASNSD1</td></tr>
+  
+  <tr><td>3234</td><td>NGFR</td></tr>
+  
+  <tr><td>3235</td><td>ECE1</td></tr>
+  
+  <tr><td>3236</td><td>AOC3</td></tr>
+  
+  <tr><td>3237</td><td>DIXDC1</td></tr>
+  
+  <tr><td>3238</td><td>CRIM1</td></tr>
+  
+  <tr><td>3239</td><td>ESAM</td></tr>
+  
+  <tr><td>3240</td><td>FOXP1</td></tr>
+  
+  <tr><td>3241</td><td>MFAP4</td></tr>
+  
+  <tr><td>3242</td><td>ADAMTS1</td></tr>
+  
+  <tr><td>3243</td><td>TENT5C</td></tr>
+  
+  <tr><td>3244</td><td>ECM2</td></tr>
+  
+  <tr><td>3245</td><td>ABCA9</td></tr>
+  
+  <tr><td>3246</td><td>INMT</td></tr>
+  
+  <tr><td>3247</td><td>MDFI</td></tr>
+  
+  <tr><td>3248</td><td>WSB1</td></tr>
+  
+  <tr><td>3249</td><td>RBMS1</td></tr>
+  
+  <tr><td>3250</td><td>EPS8</td></tr>
+  
+  <tr><td>3251</td><td>EBF3</td></tr>
+  
+  <tr><td>3252</td><td>FAP</td></tr>
+  
+  <tr><td>3253</td><td>AC004951.1</td></tr>
+  
+  <tr><td>3254</td><td>CCN5</td></tr>
+  
+  <tr><td>3255</td><td>SELP</td></tr>
+  
+  <tr><td>3256</td><td>OMD</td></tr>
+  
+  <tr><td>3257</td><td>MAP7D3</td></tr>
+  
+  <tr><td>3258</td><td>IGHD</td></tr>
+  
+  <tr><td>3259</td><td>AMIGO2</td></tr>
+  
+  <tr><td>3260</td><td>PDLIM4</td></tr>
+  
+  <tr><td>3261</td><td>EBF1</td></tr>
+  
+  <tr><td>3262</td><td>WFDC2</td></tr>
+  
+  <tr><td>3263</td><td>SULT2B1</td></tr>
+  
+  <tr><td>3264</td><td>MPHOSPH8</td></tr>
+  
+  <tr><td>3265</td><td>COL17A1</td></tr>
+  
+  <tr><td>3266</td><td>SHOX2</td></tr>
+  
+  <tr><td>3267</td><td>CP</td></tr>
+  
+  <tr><td>3268</td><td>KLK10</td></tr>
+  
+  <tr><td>3269</td><td>FGF2</td></tr>
+  
+  <tr><td>3270</td><td>TTLL12</td></tr>
+  
+  <tr><td>3271</td><td>KRT80</td></tr>
+  
+  <tr><td>3272</td><td>ITPRIPL2</td></tr>
+  
+  <tr><td>3273</td><td>TLL1</td></tr>
+  
+  <tr><td>3274</td><td>G0S2</td></tr>
+  
+  <tr><td>3275</td><td>TMEM45A</td></tr>
+  
+  <tr><td>3276</td><td>TTN</td></tr>
+  
+  <tr><td>3277</td><td>POSTN</td></tr>
+  
+  <tr><td>3278</td><td>IGLV6-57</td></tr>
+  
+  <tr><td>3279</td><td>DIO3OS</td></tr>
+  
+  <tr><td>3280</td><td>LAMA1</td></tr>
+  
+  <tr><td>3281</td><td>SERPINE1</td></tr>
+  
+  <tr><td>3282</td><td>LTBP3</td></tr>
+  
+  <tr><td>3283</td><td>SVEP1</td></tr>
+  
+  <tr><td>3284</td><td>BDP1</td></tr>
+  
+  <tr><td>3285</td><td>CD109</td></tr>
+  
+  <tr><td>3286</td><td>SGIP1</td></tr>
+  
+  <tr><td>3287</td><td>AGR2</td></tr>
+  
+  <tr><td>3288</td><td>PCSK5</td></tr>
+  
+  <tr><td>3289</td><td>MMP13</td></tr>
+  
+  <tr><td>3290</td><td>KLF4</td></tr>
+  
+  <tr><td>3291</td><td>ADRA2A</td></tr>
+  
+  <tr><td>3292</td><td>OGN</td></tr>
+  
+  <tr><td>3293</td><td>VWF</td></tr>
+  
+  <tr><td>3294</td><td>IL6</td></tr>
+  
+  <tr><td>3295</td><td>MMP1</td></tr>
+  
+  <tr><td>3296</td><td>RBP4</td></tr>
+  
+  <tr><td>3297</td><td>DST</td></tr>
+  
+  <tr><td>3298</td><td>SYT1</td></tr>
+  
+  <tr><td>3299</td><td>AC020916.1</td></tr>
+  
+  <tr><td>3300</td><td>TMEM119</td></tr>
+  
+  <tr><td>3301</td><td>SCARA5</td></tr>
+  
+  <tr><td>3302</td><td>ANKRD36C</td></tr>
+  
+  <tr><td>3303</td><td>POU2F2</td></tr>
+  
+  <tr><td>3304</td><td>SYNPO</td></tr>
+  
+  <tr><td>3305</td><td>MT-ND5</td></tr>
+  
+  <tr><td>3306</td><td>ARRDC3</td></tr>
+  
+  <tr><td>3307</td><td>ROCK1</td></tr>
+  
+  <tr><td>3308</td><td>MRGPRF</td></tr>
+  
+  <tr><td>3309</td><td>ANGPT2</td></tr>
+  
+  <tr><td>3310</td><td>SCUBE2</td></tr>
+  
+  <tr><td>3311</td><td>TGFBR3</td></tr>
+  
+  <tr><td>3312</td><td>COL10A1</td></tr>
+  
+  <tr><td>3313</td><td>CAV2</td></tr>
+  
+  <tr><td>3314</td><td>SAMHD1</td></tr>
+  
+  <tr><td>3315</td><td>DERL3</td></tr>
+  
+  <tr><td>3316</td><td>PPIG</td></tr>
+  
+  <tr><td>3317</td><td>SPOCK1</td></tr>
+  
+  <tr><td>3318</td><td>ASS1</td></tr>
+  
+  <tr><td>3319</td><td>VASN</td></tr>
+  
+  <tr><td>3320</td><td>PALMD</td></tr>
+  
+  <tr><td>3321</td><td>GSN</td></tr>
+  
+  <tr><td>3322</td><td>AKAP12</td></tr>
+  
+  <tr><td>3323</td><td>FLRT2</td></tr>
+  
+  <tr><td>3324</td><td>FNDC1</td></tr>
+  
+  <tr><td>3325</td><td>PYDC1</td></tr>
+  
+  <tr><td>3326</td><td>EDN1</td></tr>
+  
+  <tr><td>3327</td><td>SORBS3</td></tr>
+  
+  <tr><td>3328</td><td>SCARA3</td></tr>
+  
+  <tr><td>3329</td><td>GPX8</td></tr>
+  
+  <tr><td>3330</td><td>SEPTIN4</td></tr>
+  
+  <tr><td>3331</td><td>S100A14</td></tr>
+  
+  <tr><td>3332</td><td>HSPB2</td></tr>
+  
+  <tr><td>3333</td><td>LCN2</td></tr>
+  
+  <tr><td>3334</td><td>PTGIS</td></tr>
+  
+  <tr><td>3335</td><td>CXCL2</td></tr>
+  
+  <tr><td>3336</td><td>ARHGAP24</td></tr>
+  
+  <tr><td>3337</td><td>VEGFB</td></tr>
+  
+  <tr><td>3338</td><td>TSHZ2</td></tr>
+  
+  <tr><td>3339</td><td>SPON2</td></tr>
+  
+  <tr><td>3340</td><td>CARMN</td></tr>
+  
+  <tr><td>3341</td><td>KRT6B</td></tr>
+  
+  <tr><td>3342</td><td>PLVAP</td></tr>
+  
+  <tr><td>3343</td><td>MEGF6</td></tr>
+  
+  <tr><td>3344</td><td>PODNL1</td></tr>
+  
+  <tr><td>3345</td><td>GLI1</td></tr>
+  
+  <tr><td>3346</td><td>ZBTB16</td></tr>
+  
+  <tr><td>3347</td><td>MIR99AHG</td></tr>
+  
+  <tr><td>3348</td><td>CYTH3</td></tr>
+  
+  <tr><td>3349</td><td>PRG4</td></tr>
+  
+  <tr><td>3350</td><td>GJA1</td></tr>
+  
+  <tr><td>3351</td><td>CBLN2</td></tr>
+  
+  <tr><td>3352</td><td>AC104809.2</td></tr>
+  
+  <tr><td>3353</td><td>LTBP2</td></tr>
+  
+  <tr><td>3354</td><td>UBE2E3</td></tr>
+  
+  <tr><td>3355</td><td>VTCN1</td></tr>
+  
+  <tr><td>3356</td><td>KLF12</td></tr>
+  
+  <tr><td>3357</td><td>HBA1</td></tr>
+  
+  <tr><td>3358</td><td>DACT3</td></tr>
+  
+  <tr><td>3359</td><td>UTRN</td></tr>
+  
+  <tr><td>3360</td><td>ZFP36L2</td></tr>
+  
+  <tr><td>3361</td><td>ELN</td></tr>
+  
+  <tr><td>3362</td><td>GAS6</td></tr>
+  
+  <tr><td>3363</td><td>MSMB</td></tr>
+  
+  <tr><td>3364</td><td>SNHG22</td></tr>
+  
+  <tr><td>3365</td><td>CXCL8</td></tr>
+  
+  <tr><td>3366</td><td>FOSB</td></tr>
+  
+  <tr><td>3367</td><td>LCN6</td></tr>
+  
+  <tr><td>3368</td><td>ZDBF2</td></tr>
+  
+  <tr><td>3369</td><td>MXRA5</td></tr>
+  
+  <tr><td>3370</td><td>COL8A1</td></tr>
+  
+  <tr><td>3371</td><td>LIMS2</td></tr>
+  
+  <tr><td>3372</td><td>SPNS2</td></tr>
+  
+  <tr><td>3373</td><td>CCND1</td></tr>
+  
+  <tr><td>3374</td><td>FN1</td></tr>
+  
+  <tr><td>3375</td><td>CRAT</td></tr>
+  
+  <tr><td>3376</td><td>CCN3</td></tr>
+  
+  <tr><td>3377</td><td>TRIM29</td></tr>
+  
+  <tr><td>3378</td><td>LDB2</td></tr>
+  
+  <tr><td>3379</td><td>KRT81</td></tr>
+  
+  <tr><td>3380</td><td>SDC2</td></tr>
+  
+  <tr><td>3381</td><td>RAMP3</td></tr>
+  
+  <tr><td>3382</td><td>IGF1R</td></tr>
+  
+  <tr><td>3383</td><td>F13A1</td></tr>
+  
+  <tr><td>3384</td><td>KCNK15</td></tr>
+  
+  <tr><td>3385</td><td>HSPB8</td></tr>
+  
+  <tr><td>3386</td><td>NEXN</td></tr>
+  
+  <tr><td>3387</td><td>RUNX1T1</td></tr>
+  
+  <tr><td>3388</td><td>HSPB6</td></tr>
+  
+  <tr><td>3389</td><td>ZNF385D</td></tr>
+  
+  <tr><td>3390</td><td>TGFBR2</td></tr>
+  
+  <tr><td>3391</td><td>COX7A1</td></tr>
+  
+  <tr><td>3392</td><td>FOXS1</td></tr>
+  
+  <tr><td>3393</td><td>KCNJ8</td></tr>
+  
+  <tr><td>3394</td><td>TMEM47</td></tr>
+  
+  <tr><td>3395</td><td>SETBP1</td></tr>
+  
+  <tr><td>3396</td><td>LRRC15</td></tr>
+  
+  <tr><td>3397</td><td>MCAM</td></tr>
+  
+  <tr><td>3398</td><td>AC245297.3</td></tr>
+  
+  <tr><td>3399</td><td>CNN1</td></tr>
+  
+  <tr><td>3400</td><td>BMP4</td></tr>
+  
+  <tr><td>3401</td><td>FMOD</td></tr>
+  
+  <tr><td>3402</td><td>CD93</td></tr>
+  
+  <tr><td>3403</td><td>FAM126A</td></tr>
+  
+  <tr><td>3404</td><td>STAT6</td></tr>
+  
+  <tr><td>3405</td><td>LEPR</td></tr>
+  
+  <tr><td>3406</td><td>AKR1C3</td></tr>
+  
+  <tr><td>3407</td><td>CDKN1A</td></tr>
+  
+  <tr><td>3408</td><td>CDC42EP5</td></tr>
+  
+  <tr><td>3409</td><td>TFPI</td></tr>
+  
+  <tr><td>3410</td><td>BICC1</td></tr>
+  
+  <tr><td>3411</td><td>FST</td></tr>
+  
+  <tr><td>3412</td><td>AL627171.2</td></tr>
+  
+  <tr><td>3413</td><td>SNAP25</td></tr>
+  
+  <tr><td>3414</td><td>FBN1</td></tr>
+  
+  <tr><td>3415</td><td>GPR143</td></tr>
+  
+  <tr><td>3416</td><td>S100A7</td></tr>
+  
+  <tr><td>3417</td><td>MT1M</td></tr>
+  
+  <tr><td>3418</td><td>PLEC</td></tr>
+  
+  <tr><td>3419</td><td>VIM</td></tr>
+  
+  <tr><td>3420</td><td>CNN3</td></tr>
+  
+  <tr><td>3421</td><td>GJA4</td></tr>
+  
+  <tr><td>3422</td><td>RNF145</td></tr>
+  
+  <tr><td>3423</td><td>PDGFRB</td></tr>
+  
+  <tr><td>3424</td><td>SPTSSB</td></tr>
+  
+  <tr><td>3425</td><td>CNN2</td></tr>
+  
+  <tr><td>3426</td><td>CCDC3</td></tr>
+  
+  <tr><td>3427</td><td>BASP1</td></tr>
+  
+  <tr><td>3428</td><td>TINAGL1</td></tr>
+  
+  <tr><td>3429</td><td>PROS1</td></tr>
+  
+  <tr><td>3430</td><td>NPR1</td></tr>
+  
+  <tr><td>3431</td><td>COL5A1</td></tr>
+  
+  <tr><td>3432</td><td>NBPF14</td></tr>
+  
+  <tr><td>3433</td><td>PLSCR4</td></tr>
+  
+  <tr><td>3434</td><td>CDH11</td></tr>
+  
+  <tr><td>3435</td><td>MMP14</td></tr>
+  
+  <tr><td>3436</td><td>CES1</td></tr>
+  
+  <tr><td>3437</td><td>PDPN</td></tr>
+  
+  <tr><td>3438</td><td>PECAM1</td></tr>
+  
+  <tr><td>3439</td><td>DEPP1</td></tr>
+  
+  <tr><td>3440</td><td>PFKFB3</td></tr>
+  
+  <tr><td>3441</td><td>CYP1B1</td></tr>
+  
+  <tr><td>3442</td><td>MYH11</td></tr>
+  
+  <tr><td>3443</td><td>FXYD1</td></tr>
+  
+  <tr><td>3444</td><td>PDK4</td></tr>
+  
+  <tr><td>3445</td><td>PLS3</td></tr>
+  
+  <tr><td>3446</td><td>MEOX2</td></tr>
+  
+  <tr><td>3447</td><td>STEAP2</td></tr>
+  
+  <tr><td>3448</td><td>BNIP3</td></tr>
+  
+  <tr><td>3449</td><td>OLFML2B</td></tr>
+  
+  <tr><td>3450</td><td>ENG</td></tr>
+  
+  <tr><td>3451</td><td>CEACAM6</td></tr>
+  
+  <tr><td>3452</td><td>GNG5</td></tr>
+  
+  <tr><td>3453</td><td>SSTR2</td></tr>
+  
+  <tr><td>3454</td><td>PTGFRN</td></tr>
+  
+  <tr><td>3455</td><td>S100A9</td></tr>
+  
+  <tr><td>3456</td><td>LAMB1</td></tr>
+  
+  <tr><td>3457</td><td>LRRC32</td></tr>
+  
+  <tr><td>3458</td><td>NID1</td></tr>
+  
+  <tr><td>3459</td><td>PDLIM3</td></tr>
+  
+  <tr><td>3460</td><td>BAZ2B</td></tr>
+  
+  <tr><td>3461</td><td>PXDN</td></tr>
+  
+  <tr><td>3462</td><td>CSRP2</td></tr>
+  
+  <tr><td>3463</td><td>LGI4</td></tr>
+  
+  <tr><td>3464</td><td>AKAP9</td></tr>
+  
+  <tr><td>3465</td><td>SERPINF1</td></tr>
+  
+  <tr><td>3466</td><td>PGM5-AS1</td></tr>
+  
+  <tr><td>3467</td><td>NRP1</td></tr>
+  
+  <tr><td>3468</td><td>NOTCH3</td></tr>
+  
+  <tr><td>3469</td><td>CAV1</td></tr>
+  
+  <tr><td>3470</td><td>ANGPTL2</td></tr>
+  
+  <tr><td>3471</td><td>EHD2</td></tr>
+  
+  <tr><td>3472</td><td>SERPINH1</td></tr>
+  
+  <tr><td>3473</td><td>DKK3</td></tr>
+  
+  <tr><td>3474</td><td>GPX3</td></tr>
+  
+  <tr><td>3475</td><td>C11orf96</td></tr>
+  
+  <tr><td>3476</td><td>CXCL12</td></tr>
+  
+  <tr><td>3477</td><td>RASD1</td></tr>
+  
+  <tr><td>3478</td><td>ANKRD36B</td></tr>
+  
+  <tr><td>3479</td><td>GEM</td></tr>
+  
+  <tr><td>3480</td><td>MMRN1</td></tr>
+  
+  <tr><td>3481</td><td>CLEC3A</td></tr>
+  
+  <tr><td>3482</td><td>CRISPLD2</td></tr>
+  
+  <tr><td>3483</td><td>MEG3</td></tr>
+  
+  <tr><td>3484</td><td>PGF</td></tr>
+  
+  <tr><td>3485</td><td>PDLIM7</td></tr>
+  
+  <tr><td>3486</td><td>C1S</td></tr>
+  
+  <tr><td>3487</td><td>ECM1</td></tr>
+  
+  <tr><td>3488</td><td>KLK7</td></tr>
+  
+  <tr><td>3489</td><td>THBS4</td></tr>
+  
+  <tr><td>3490</td><td>PDGFRA</td></tr>
+  
+  <tr><td>3491</td><td>XIST</td></tr>
+  
+  <tr><td>3492</td><td>PPP1R14A</td></tr>
+  
+  <tr><td>3493</td><td>NFIA</td></tr>
+  
+  <tr><td>3494</td><td>CRYAB</td></tr>
+  
+  <tr><td>3495</td><td>CAVIN3</td></tr>
+  
+  <tr><td>3496</td><td>THY1</td></tr>
+  
+  <tr><td>3497</td><td>SLPI</td></tr>
+  
+  <tr><td>3498</td><td>CYBA</td></tr>
+  
+  <tr><td>3499</td><td>LGALS3</td></tr>
+  
+  <tr><td>3500</td><td>NR2F1</td></tr>
+  
+  <tr><td>3501</td><td>JCHAIN</td></tr>
+  
+  <tr><td>3502</td><td>LINC02544</td></tr>
+  
+  <tr><td>3503</td><td>MT1X</td></tr>
+  
+  <tr><td>3504</td><td>FCRL5</td></tr>
+  
+  <tr><td>3505</td><td>LRP1</td></tr>
+  
+  <tr><td>3506</td><td>LINC00645</td></tr>
+  
+  <tr><td>3507</td><td>S100A4</td></tr>
+  
+  <tr><td>3508</td><td>HSPG2</td></tr>
+  
+  <tr><td>3509</td><td>CTSK</td></tr>
+  
+  <tr><td>3510</td><td>CCNO</td></tr>
+  
+  <tr><td>3511</td><td>MMP2</td></tr>
+  
+  <tr><td>3512</td><td>CHRDL1</td></tr>
+  
+  <tr><td>3513</td><td>ZBTB20</td></tr>
+  
+  <tr><td>3514</td><td>SLC43A1</td></tr>
+  
+  <tr><td>3515</td><td>NDRG1</td></tr>
+  
+  <tr><td>3516</td><td>NR4A2</td></tr>
+  
+  <tr><td>3517</td><td>CCL14</td></tr>
+  
+  <tr><td>3518</td><td>NR4A1</td></tr>
+  
+  <tr><td>3519</td><td>ISLR</td></tr>
+  
+  <tr><td>3520</td><td>HMGB3</td></tr>
+  
+  <tr><td>3521</td><td>SERPINE2</td></tr>
+  
+  <tr><td>3522</td><td>FGF7</td></tr>
+  
+  <tr><td>3523</td><td>CKB</td></tr>
+  
+  <tr><td>3524</td><td>KRT37</td></tr>
+  
+  <tr><td>3525</td><td>STAB1</td></tr>
+  
+  <tr><td>3526</td><td>SRPX</td></tr>
+  
+  <tr><td>3527</td><td>IGFBP6</td></tr>
+  
+  <tr><td>3528</td><td>RMND1</td></tr>
+  
+  <tr><td>3529</td><td>EFEMP2</td></tr>
+  
+  <tr><td>3530</td><td>EGR1</td></tr>
+  
+  <tr><td>3531</td><td>AC129507.4</td></tr>
+  
+  <tr><td>3532</td><td>ANKRD12</td></tr>
+  
+  <tr><td>3533</td><td>COL5A2</td></tr>
+  
+  <tr><td>3534</td><td>LMCD1</td></tr>
+  
+  <tr><td>3535</td><td>MAP1B</td></tr>
+  
+  <tr><td>3536</td><td>THBS2</td></tr>
+  
+  <tr><td>3537</td><td>CPXM2</td></tr>
+  
+  <tr><td>3538</td><td>ADGRG6</td></tr>
+  
+  <tr><td>3539</td><td>COL11A1</td></tr>
+  
+  <tr><td>3540</td><td>COL12A1</td></tr>
+  
+  <tr><td>3541</td><td>ITGA5</td></tr>
+  
+  <tr><td>3542</td><td>SFRP1</td></tr>
+  
+  <tr><td>3543</td><td>EIF5B</td></tr>
+  
+  <tr><td>3544</td><td>C1R</td></tr>
+  
+  <tr><td>3545</td><td>IGHA1</td></tr>
+  
+  <tr><td>3546</td><td>PRKACB</td></tr>
+  
+  <tr><td>3547</td><td>SAA1</td></tr>
+  
+  <tr><td>3548</td><td>ADAM33</td></tr>
+  
+  <tr><td>3549</td><td>LDHA</td></tr>
+  
+  <tr><td>3550</td><td>ID4</td></tr>
+  
+  <tr><td>3551</td><td>TCF4</td></tr>
+  
+  <tr><td>3552</td><td>C3</td></tr>
+  
+  <tr><td>3553</td><td>THBS1</td></tr>
+  
+  <tr><td>3554</td><td>KRT5</td></tr>
+  
+  <tr><td>3555</td><td>IL20</td></tr>
+  
+  <tr><td>3556</td><td>CCN1</td></tr>
+  
+  <tr><td>3557</td><td>KRT7</td></tr>
+  
+  <tr><td>3558</td><td>PRSS23</td></tr>
+  
+  <tr><td>3559</td><td>MT-ATP8</td></tr>
+  
+  <tr><td>3560</td><td>PIP</td></tr>
+  
+  <tr><td>3561</td><td>GREM1</td></tr>
+  
+  <tr><td>3562</td><td>FSTL1</td></tr>
+  
+  <tr><td>3563</td><td>COL18A1</td></tr>
+  
+  <tr><td>3564</td><td>IGFBP2</td></tr>
+  
+  <tr><td>3565</td><td>HBB</td></tr>
+  
+  <tr><td>3566</td><td>KRT14</td></tr>
+  
+  <tr><td>3567</td><td>PRELP</td></tr>
+  
+  <tr><td>3568</td><td>ARMT1</td></tr>
+  
+  <tr><td>3569</td><td>SH3BGRL</td></tr>
+  
+  <tr><td>3570</td><td>PCOLCE</td></tr>
+  
+  <tr><td>3571</td><td>SULF2</td></tr>
+  
+  <tr><td>3572</td><td>SLC40A1</td></tr>
+  
+  <tr><td>3573</td><td>C1QTNF1</td></tr>
+  
+  <tr><td>3574</td><td>ADD3</td></tr>
+  
+  <tr><td>3575</td><td>PODN</td></tr>
+  
+  <tr><td>3576</td><td>FLNA</td></tr>
+  
+  <tr><td>3577</td><td>LHFPL6</td></tr>
+  
+  <tr><td>3578</td><td>PDZK1IP1</td></tr>
+  
+  <tr><td>3579</td><td>VCAN</td></tr>
+  
+  <tr><td>3580</td><td>Z82214.2</td></tr>
+  
+  <tr><td>3581</td><td>CYBRD1</td></tr>
+  
+  <tr><td>3582</td><td>ACKR1</td></tr>
+  
+  <tr><td>3583</td><td>MFGE8</td></tr>
+  
+  <tr><td>3584</td><td>NBL1</td></tr>
+  
+  <tr><td>3585</td><td>ID3</td></tr>
+  
+  <tr><td>3586</td><td>PDLIM1</td></tr>
+  
+  <tr><td>3587</td><td>PMP22</td></tr>
+  
+  <tr><td>3588</td><td>ZNF350-AS1</td></tr>
+  
+  <tr><td>3589</td><td>ASPN</td></tr>
+  
+  <tr><td>3590</td><td>TPM2</td></tr>
+  
+  <tr><td>3591</td><td>RARRES2</td></tr>
+  
+  <tr><td>3592</td><td>MGST1</td></tr>
+  
+  <tr><td>3593</td><td>IGHE</td></tr>
+  
+  <tr><td>3594</td><td>PGC</td></tr>
+  
+  <tr><td>3595</td><td>GGT5</td></tr>
+  
+  <tr><td>3596</td><td>COL6A1</td></tr>
+  
+  <tr><td>3597</td><td>SPAG6</td></tr>
+  
+  <tr><td>3598</td><td>TIMP1</td></tr>
+  
+  <tr><td>3599</td><td>CLDN5</td></tr>
+  
+  <tr><td>3600</td><td>C1orf116</td></tr>
+  
+  <tr><td>3601</td><td>PLAC9</td></tr>
+  
+  <tr><td>3602</td><td>LUM</td></tr>
+  
+  <tr><td>3603</td><td>C7</td></tr>
+  
+  <tr><td>3604</td><td>TNXB</td></tr>
+  
+  <tr><td>3605</td><td>SLIT3</td></tr>
+  
+  <tr><td>3606</td><td>IGFBP7</td></tr>
+  
+  <tr><td>3607</td><td>COL14A1</td></tr>
+  
+  <tr><td>3608</td><td>IGHG2</td></tr>
+  
+  <tr><td>3609</td><td>AQP1</td></tr>
+  
+  <tr><td>3610</td><td>S100A2</td></tr>
+  
+  <tr><td>3611</td><td>EMILIN1</td></tr>
+  
+  <tr><td>3612</td><td>KRT17</td></tr>
+  
+  <tr><td>3613</td><td>C6orf141</td></tr>
+  
+  <tr><td>3614</td><td>EFHD1</td></tr>
+  
+  <tr><td>3615</td><td>HBA2</td></tr>
+  
+  <tr><td>3616</td><td>EMP1</td></tr>
+  
+  <tr><td>3617</td><td>ARPP21</td></tr>
+  
+  <tr><td>3618</td><td>IGHG1</td></tr>
+  
+  <tr><td>3619</td><td>CCN2</td></tr>
+  
+  <tr><td>3620</td><td>SOD3</td></tr>
+  
+  <tr><td>3621</td><td>ABCC11</td></tr>
+  
+  <tr><td>3622</td><td>FBLN2</td></tr>
+  
+  <tr><td>3623</td><td>FBLN1</td></tr>
+  
+  <tr><td>3624</td><td>ALB</td></tr>
+  
+  <tr><td>3625</td><td>DEGS2</td></tr>
+  
+  <tr><td>3626</td><td>CAVIN1</td></tr>
+  
+  <tr><td>3627</td><td>LINC00052</td></tr>
+  
+  <tr><td>3628</td><td>DCN</td></tr>
+  
+  <tr><td>3629</td><td>IGLC3</td></tr>
+  
+  <tr><td>3630</td><td>LGALS1</td></tr>
+  
+  <tr><td>3631</td><td>TM4SF1</td></tr>
+  
+  <tr><td>3632</td><td>SHISA2</td></tr>
+  
+  <tr><td>3633</td><td>FOS</td></tr>
+  
+  <tr><td>3634</td><td>H19</td></tr>
+  
+  <tr><td>3635</td><td>NNMT</td></tr>
+  
+  <tr><td>3636</td><td>S100A10</td></tr>
+  
+  <tr><td>3637</td><td>COL3A1</td></tr>
+  
+  <tr><td>3638</td><td>SFRP2</td></tr>
+  
+  <tr><td>3639</td><td>RAMP1</td></tr>
+  
+  <tr><td>3640</td><td>ACTA2</td></tr>
+  
+  <tr><td>3641</td><td>CALD1</td></tr>
+  
+  <tr><td>3642</td><td>CCL21</td></tr>
+  
+  <tr><td>3643</td><td>BGN</td></tr>
+  
+  <tr><td>3644</td><td>COL1A1</td></tr>
+  
+  <tr><td>3645</td><td>CXCL14</td></tr>
+  
+  <tr><td>3646</td><td>CCDC80</td></tr>
+  
+  <tr><td>3647</td><td>AEBP1</td></tr>
+  
+  <tr><td>3648</td><td>EFEMP1</td></tr>
+  
+  <tr><td>3649</td><td>SLITRK6</td></tr>
+  
+  <tr><td>3650</td><td>DEGS1</td></tr>
+  
+  <tr><td>3651</td><td>COL6A2</td></tr>
+  
+  <tr><td>3652</td><td>MYL9</td></tr>
+  
+  <tr><td>3653</td><td>TAGLN</td></tr>
+  
+  <tr><td>3654</td><td>COL1A2</td></tr>
+  
+  <tr><td>3655</td><td>IGLC1</td></tr>
+  
+  <tr><td>3656</td><td>CRISP3</td></tr>
+  
+  <tr><td>3657</td><td>RNASE1</td></tr>
+  
+  <tr><td>3658</td><td>APOD</td></tr>
+  
+  <tr><td>3659</td><td>SPP1</td></tr>
+  
+  <tr><td>3660</td><td>S100A6</td></tr>
+  
+  <tr><td>3661</td><td>MALAT1</td></tr>
+  
+</table>
+
+<h2>Pathway Enrichment</h2>
+
+<h3>Cluster 0</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Phagosome</td>
+    <td>0.00016532263497629965</td>
+    <td>COLEC12;FCGR3B;TAP1;HLA-DRA;HLA-DQA1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Staphylococcus aureus infection</td>
+    <td>0.00016532263497629965</td>
+    <td>FCGR3B;HLA-DRA;HLA-DQA1;CFB;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Autoimmune thyroid disease</td>
+    <td>0.00026195503032500127</td>
+    <td>HLA-DRA;CGA;HLA-DQA1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Leishmaniasis</td>
+    <td>0.0007312572081295185</td>
+    <td>FCGR3B;HLA-DRA;HLA-DQA1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Antigen processing and presentation</td>
+    <td>0.0007312572081295185</td>
+    <td>TAP1;HLA-DRA;HLA-DQA1;HLA-DPA1</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 1</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>IL-17 signaling pathway</td>
+    <td>0.4136812018788293</td>
+    <td>TRAF5;MUC5B</td>
+  </tr>
+  
+  <tr>
+    <td>Viral protein interaction with cytokine and cytokine receptor</td>
+    <td>0.4136812018788293</td>
+    <td>IL20;TNFSF10</td>
+  </tr>
+  
+  <tr>
+    <td>Cytokine-cytokine receptor interaction</td>
+    <td>0.4136812018788293</td>
+    <td>IL20;GDF15;TNFSF10</td>
+  </tr>
+  
+  <tr>
+    <td>Apelin signaling pathway</td>
+    <td>0.4136812018788293</td>
+    <td>GNG5;SPP1</td>
+  </tr>
+  
+  <tr>
+    <td>Necroptosis</td>
+    <td>0.4136812018788293</td>
+    <td>TRAF5;TNFSF10</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 2</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Staphylococcus aureus infection</td>
+    <td>1.3366542702858056e-10</td>
+    <td>C3;C1QA;HLA-DRB5;C1S;C1R;HLA-DPB1;HLA-DRA;HLA-DRB1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Systemic lupus erythematosus</td>
+    <td>1.6509048790646676e-09</td>
+    <td>C3;C1QA;HLA-DRB5;C1S;C1R;HLA-DPB1;HLA-DRA;HLA-DRB1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Phagosome</td>
+    <td>3.199120671473196e-09</td>
+    <td>C3;HLA-DRB5;C1R;HLA-DPB1;HLA-DRA;CYBA;CORO1A;HLA-DRB1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Leishmaniasis</td>
+    <td>1.5555048994188806e-08</td>
+    <td>C3;HLA-DRB5;HLA-DPB1;HLA-DRA;CYBA;HLA-DRB1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Asthma</td>
+    <td>1.7900869557497818e-07</td>
+    <td>HLA-DRB5;HLA-DPB1;HLA-DRA;HLA-DRB1;HLA-DPA1</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 3</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Chemokine signaling pathway</td>
+    <td>0.0610913902259247</td>
+    <td>CCL14;CCL21;PRKCB;CCL19</td>
+  </tr>
+  
+  <tr>
+    <td>Viral protein interaction with cytokine and cytokine receptor</td>
+    <td>0.0610913902259247</td>
+    <td>CCL14;CCL21;CCL19</td>
+  </tr>
+  
+  <tr>
+    <td>Protein digestion and absorption</td>
+    <td>0.0610913902259247</td>
+    <td>COL1A2;CPB1;COL6A2</td>
+  </tr>
+  
+  <tr>
+    <td>NF-kappa B signaling pathway</td>
+    <td>0.0610913902259247</td>
+    <td>CCL21;PRKCB;CCL19</td>
+  </tr>
+  
+  <tr>
+    <td>Leukocyte transendothelial migration</td>
+    <td>0.0634168390053065</td>
+    <td>CLDN5;PRKCB;PECAM1</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 4</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Estrogen signaling pathway</td>
+    <td>0.1227863551918956</td>
+    <td>KRT15;KRT37;TFF1</td>
+  </tr>
+  
+  <tr>
+    <td>Glycolysis / Gluconeogenesis</td>
+    <td>0.1227863551918956</td>
+    <td>LDHA;HK2</td>
+  </tr>
+  
+  <tr>
+    <td>Neomycin, kanamycin and gentamicin biosynthesis</td>
+    <td>0.1227863551918956</td>
+    <td>HK2</td>
+  </tr>
+  
+  <tr>
+    <td>Central carbon metabolism in cancer</td>
+    <td>0.1227863551918956</td>
+    <td>LDHA;HK2</td>
+  </tr>
+  
+  <tr>
+    <td>Staphylococcus aureus infection</td>
+    <td>0.1745781856762638</td>
+    <td>KRT15;KRT37</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 5</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>AGE-RAGE signaling pathway in diabetic complications</td>
+    <td>0.0003725355059253223</td>
+    <td>COL1A1;COL3A1;COL1A2;CCND1;FN1</td>
+  </tr>
+  
+  <tr>
+    <td>Amoebiasis</td>
+    <td>0.0003725355059253223</td>
+    <td>COL1A1;COL3A1;COL1A2;FN1;PRKACB</td>
+  </tr>
+  
+  <tr>
+    <td>Proteoglycans in cancer</td>
+    <td>0.0005293049613946748</td>
+    <td>COL1A1;COL1A2;CCND1;FN1;THBS1;PRKACB</td>
+  </tr>
+  
+  <tr>
+    <td>Relaxin signaling pathway</td>
+    <td>0.0005851429912209496</td>
+    <td>COL1A1;COL3A1;COL1A2;GNG5;PRKACB</td>
+  </tr>
+  
+  <tr>
+    <td>ECM-receptor interaction</td>
+    <td>0.0018640999561653</td>
+    <td>COL1A1;COL1A2;FN1;THBS1</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 6</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Hedgehog signaling pathway</td>
+    <td>0.0486302457070785</td>
+    <td>SCUBE2;CCND1;PRKACB</td>
+  </tr>
+  
+  <tr>
+    <td>p53 signaling pathway</td>
+    <td>0.0529523809652034</td>
+    <td>RRM2;CCND1;THBS1</td>
+  </tr>
+  
+  <tr>
+    <td>Human papillomavirus infection</td>
+    <td>0.0605449155159581</td>
+    <td>HES6;COL2A1;CCND1;THBS1;PRKACB</td>
+  </tr>
+  
+  <tr>
+    <td>PI3K-Akt signaling pathway</td>
+    <td>0.0609853736823193</td>
+    <td>NR4A1;COL2A1;CCND1;GNG5;THBS1</td>
+  </tr>
+  
+  <tr>
+    <td>AMPK signaling pathway</td>
+    <td>0.088085370696422</td>
+    <td>SREBF1;PFKFB3;CCND1</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 7</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Staphylococcus aureus infection</td>
+    <td>1.176255757851509e-10</td>
+    <td>C1QB;C3;C1QA;HLA-DRB5;HLA-DPB1;HLA-DRA;CFB;HLA-DRB1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Leishmaniasis</td>
+    <td>2.73768862297723e-08</td>
+    <td>C3;HLA-DRB5;HLA-DPB1;HLA-DRA;CYBA;HLA-DRB1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Systemic lupus erythematosus</td>
+    <td>3.252566097420796e-08</td>
+    <td>C1QB;C3;C1QA;HLA-DRB5;HLA-DPB1;HLA-DRA;HLA-DRB1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Asthma</td>
+    <td>2.1221335570226733e-07</td>
+    <td>HLA-DRB5;HLA-DPB1;HLA-DRA;HLA-DRB1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Allograft rejection</td>
+    <td>4.949911747607974e-07</td>
+    <td>HLA-DRB5;HLA-DPB1;HLA-DRA;HLA-DRB1;HLA-DPA1</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 8</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Asthma</td>
+    <td>5.386170573568879e-05</td>
+    <td>HLA-DRB5;HLA-DRA;HLA-DQA2;HLA-DRB1</td>
+  </tr>
+  
+  <tr>
+    <td>Antigen processing and presentation</td>
+    <td>5.386170573568879e-05</td>
+    <td>HLA-DRB5;TAP1;HLA-DRA;HLA-DQA2;HLA-DRB1</td>
+  </tr>
+  
+  <tr>
+    <td>Phagosome</td>
+    <td>5.386170573568879e-05</td>
+    <td>DYNC1LI1;HLA-DRB5;TAP1;HLA-DRA;HLA-DQA2;HLA-DRB1</td>
+  </tr>
+  
+  <tr>
+    <td>Allograft rejection</td>
+    <td>5.386170573568879e-05</td>
+    <td>HLA-DRB5;HLA-DRA;HLA-DQA2;HLA-DRB1</td>
+  </tr>
+  
+  <tr>
+    <td>Graft-versus-host disease</td>
+    <td>5.386170573568879e-05</td>
+    <td>HLA-DRB5;HLA-DRA;HLA-DQA2;HLA-DRB1</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 9</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>cAMP signaling pathway</td>
+    <td>0.1611243937807965</td>
+    <td>ADORA2A;PPP1R1B;ATP2A3;CGA</td>
+  </tr>
+  
+  <tr>
+    <td>Neomycin, kanamycin and gentamicin biosynthesis</td>
+    <td>0.2876741101066473</td>
+    <td>HK2</td>
+  </tr>
+  
+  <tr>
+    <td>Central carbon metabolism in cancer</td>
+    <td>0.2876741101066473</td>
+    <td>SLC7A5;HK2</td>
+  </tr>
+  
+  <tr>
+    <td>PPAR signaling pathway</td>
+    <td>0.2876741101066473</td>
+    <td>SCD;ACSL3</td>
+  </tr>
+  
+  <tr>
+    <td>TGF-beta signaling pathway</td>
+    <td>0.3323565385718795</td>
+    <td>SMAD1;BAMBI</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 10</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Asthma</td>
+    <td>1.0089376038891658e-10</td>
+    <td>HLA-DRB5;HLA-DPB1;HLA-DRA;HLA-DQA1;HLA-DRB1;HLA-DPA1;HLA-DQB1</td>
+  </tr>
+  
+  <tr>
+    <td>Allograft rejection</td>
+    <td>2.389491057654341e-10</td>
+    <td>HLA-DRB5;HLA-DPB1;HLA-DRA;HLA-DQA1;HLA-DRB1;HLA-DPA1;HLA-DQB1</td>
+  </tr>
+  
+  <tr>
+    <td>Graft-versus-host disease</td>
+    <td>2.9600914011491786e-10</td>
+    <td>HLA-DRB5;HLA-DPB1;HLA-DRA;HLA-DQA1;HLA-DRB1;HLA-DPA1;HLA-DQB1</td>
+  </tr>
+  
+  <tr>
+    <td>Type I diabetes mellitus</td>
+    <td>2.9600914011491786e-10</td>
+    <td>HLA-DRB5;HLA-DPB1;HLA-DRA;HLA-DQA1;HLA-DRB1;HLA-DPA1;HLA-DQB1</td>
+  </tr>
+  
+  <tr>
+    <td>Leishmaniasis</td>
+    <td>2.9600914011491786e-10</td>
+    <td>HLA-DRB5;EEF1A2;HLA-DPB1;HLA-DRA;HLA-DQA1;HLA-DRB1;HLA-DQB1;HLA-DPA1</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 11</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Complement and coagulation cascades</td>
+    <td>5.054405187407938e-06</td>
+    <td>C3;VWF;C1S;C1R;SERPING1;A2M</td>
+  </tr>
+  
+  <tr>
+    <td>Focal adhesion</td>
+    <td>2.422797614945465e-05</td>
+    <td>COL1A2;TNXB;VWF;COL6A2;COL6A1;FLNA;MYL9</td>
+  </tr>
+  
+  <tr>
+    <td>ECM-receptor interaction</td>
+    <td>6.662195527907007e-05</td>
+    <td>COL1A2;TNXB;VWF;COL6A2;COL6A1</td>
+  </tr>
+  
+  <tr>
+    <td>Pertussis</td>
+    <td>0.0007280933672093157</td>
+    <td>C3;C1S;C1R;SERPING1</td>
+  </tr>
+  
+  <tr>
+    <td>Protein digestion and absorption</td>
+    <td>0.001910201084123</td>
+    <td>COL1A2;COL14A1;COL6A2;COL6A1</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 12</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Thyroid cancer</td>
+    <td>0.1908693253316209</td>
+    <td>CCND1;BAK1</td>
+  </tr>
+  
+  <tr>
+    <td>Fatty acid degradation</td>
+    <td>0.1908693253316209</td>
+    <td>ACSL3;ACADSB</td>
+  </tr>
+  
+  <tr>
+    <td>Endometrial cancer</td>
+    <td>0.1908693253316209</td>
+    <td>CCND1;BAK1</td>
+  </tr>
+  
+  <tr>
+    <td>Melanoma</td>
+    <td>0.1908693253316209</td>
+    <td>CCND1;BAK1</td>
+  </tr>
+  
+  <tr>
+    <td>Non-small cell lung cancer</td>
+    <td>0.1908693253316209</td>
+    <td>CCND1;BAK1</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 13</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Staphylococcus aureus infection</td>
+    <td>6.383299617758043e-09</td>
+    <td>C1QB;CFD;C3;C1QA;HLA-DRB5;HLA-DPB1;CFB;HLA-DRB1</td>
+  </tr>
+  
+  <tr>
+    <td>Systemic lupus erythematosus</td>
+    <td>3.276041064183884e-05</td>
+    <td>C1QB;C3;C1QA;HLA-DRB5;HLA-DPB1;HLA-DRB1</td>
+  </tr>
+  
+  <tr>
+    <td>Leishmaniasis</td>
+    <td>3.276041064183884e-05</td>
+    <td>C3;HLA-DRB5;HLA-DPB1;CYBA;HLA-DRB1</td>
+  </tr>
+  
+  <tr>
+    <td>Phagosome</td>
+    <td>3.276041064183884e-05</td>
+    <td>COMP;C3;HLA-DRB5;HLA-DPB1;CYBA;HLA-DRB1</td>
+  </tr>
+  
+  <tr>
+    <td>Complement and coagulation cascades</td>
+    <td>3.276041064183884e-05</td>
+    <td>C1QB;CFD;C3;C1QA;CFB</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 14</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Focal adhesion</td>
+    <td>1.8953296185326088e-06</td>
+    <td>COL1A1;COMP;COL1A2;COL6A2;FN1;FLNA;THBS2;MYL9</td>
+  </tr>
+  
+  <tr>
+    <td>ECM-receptor interaction</td>
+    <td>2.324979387642824e-06</td>
+    <td>COL1A1;COMP;COL1A2;COL6A2;FN1;THBS2</td>
+  </tr>
+  
+  <tr>
+    <td>Proteoglycans in cancer</td>
+    <td>0.00021956353954149477</td>
+    <td>COL1A1;COL1A2;LUM;FN1;GPC3;FLNA</td>
+  </tr>
+  
+  <tr>
+    <td>Human papillomavirus infection</td>
+    <td>0.00024226484780945877</td>
+    <td>COL1A1;COMP;COL1A2;COL6A2;FN1;ISG15;THBS2</td>
+  </tr>
+  
+  <tr>
+    <td>Estrogen signaling pathway</td>
+    <td>0.0002596340483284219</td>
+    <td>KRT17;KRT15;KRT14;TFF1;CTSD</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 15</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Central carbon metabolism in cancer</td>
+    <td>0.0600830062276769</td>
+    <td>SLC7A5;LDHA;HK2</td>
+  </tr>
+  
+  <tr>
+    <td>African trypanosomiasis</td>
+    <td>0.1364117810120995</td>
+    <td>HBB;HBA2</td>
+  </tr>
+  
+  <tr>
+    <td>Estrogen signaling pathway</td>
+    <td>0.1364117810120995</td>
+    <td>KRT37;ITPR1;TFF1</td>
+  </tr>
+  
+  <tr>
+    <td>Malaria</td>
+    <td>0.1459562887682948</td>
+    <td>HBB;HBA2</td>
+  </tr>
+  
+  <tr>
+    <td>Glycolysis / Gluconeogenesis</td>
+    <td>0.1741428806988154</td>
+    <td>LDHA;HK2</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 16</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Viral myocarditis</td>
+    <td>0.0329442732761644</td>
+    <td>HLA-DRB5;CCND1;HLA-DRA</td>
+  </tr>
+  
+  <tr>
+    <td>Melanoma</td>
+    <td>0.0329442732761644</td>
+    <td>CDKN1A;CCND1;IGF1R</td>
+  </tr>
+  
+  <tr>
+    <td>Glioma</td>
+    <td>0.0329442732761644</td>
+    <td>CDKN1A;CCND1;IGF1R</td>
+  </tr>
+  
+  <tr>
+    <td>Epstein-Barr virus infection</td>
+    <td>0.0341417653613665</td>
+    <td>HLA-DRB5;CDKN1A;CCND1;HLA-DRA</td>
+  </tr>
+  
+  <tr>
+    <td>Staphylococcus aureus infection</td>
+    <td>0.0341417653613665</td>
+    <td>HLA-DRB5;KRT15;HLA-DRA</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 17</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Staphylococcus aureus infection</td>
+    <td>8.83972616901284e-20</td>
+    <td>C1QB;CFD;C1QA;HLA-DRB5;ITGB2;C3;HLA-DMB;HLA-DPB1;HLA-DRA;HLA-DQA1;HLA-DRB1;HLA-DQB1;C1QC;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Leishmaniasis</td>
+    <td>2.3092558101399893e-17</td>
+    <td>C3;HLA-DRB5;HLA-DMB;NCF1;ITGB2;HLA-DPB1;HLA-DRA;CYBA;HLA-DQA1;HLA-DRB1;HLA-DQB1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Phagosome</td>
+    <td>2.847567743788165e-17</td>
+    <td>HLA-DRB5;NCF1;ITGB2;CYBA;CTSS;C3;HLA-DMB;HLA-DPB1;HLA-DRA;CD14;HLA-DQA1;HLA-DRB1;HLA-DQB1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Tuberculosis</td>
+    <td>2.397709091583414e-16</td>
+    <td>HLA-DRB5;FCER1G;ITGB2;CTSS;C3;HLA-DMB;HLA-DPB1;HLA-DRA;CD14;CTSD;HLA-DQA1;HLA-DRB1;HLA-DQB1;HLA-DPA1</td>
+  </tr>
+  
+  <tr>
+    <td>Asthma</td>
+    <td>6.813337172573928e-16</td>
+    <td>HLA-DRB5;HLA-DMB;FCER1G;HLA-DPB1;HLA-DRA;HLA-DQA1;HLA-DRB1;HLA-DPA1;HLA-DQB1</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 18</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Sphingolipid metabolism</td>
+    <td>0.2841670638568579</td>
+    <td>DEGS1;DEGS2</td>
+  </tr>
+  
+  <tr>
+    <td>Hedgehog signaling pathway</td>
+    <td>0.2841670638568579</td>
+    <td>SCUBE2;CCND1</td>
+  </tr>
+  
+  <tr>
+    <td>PI3K-Akt signaling pathway</td>
+    <td>0.2841670638568579</td>
+    <td>COL2A1;CCND1;GNG5;THBS4</td>
+  </tr>
+  
+  <tr>
+    <td>Focal adhesion</td>
+    <td>0.2841670638568579</td>
+    <td>COL2A1;CCND1;THBS4</td>
+  </tr>
+  
+  <tr>
+    <td>ECM-receptor interaction</td>
+    <td>0.3353886573488572</td>
+    <td>COL2A1;THBS4</td>
+  </tr>
+  
+</table>
+
+<h3>Cluster 19</h3>
+<table>
+  <tr><th>Term</th><th>Adjusted P-value</th><th>Genes</th></tr>
+  
+  <tr>
+    <td>Focal adhesion</td>
+    <td>0.0115939810371168</td>
+    <td>PDGFRB;COL4A1;FLNA;THBS2;MYL9</td>
+  </tr>
+  
+  <tr>
+    <td>Apelin signaling pathway</td>
+    <td>0.015392334005219</td>
+    <td>ACTA2;JAG1;RRAS;CCN2</td>
+  </tr>
+  
+  <tr>
+    <td>Regulation of actin cytoskeleton</td>
+    <td>0.0576722603452264</td>
+    <td>PDGFRB;GSN;RRAS;MYL9</td>
+  </tr>
+  
+  <tr>
+    <td>Vascular smooth muscle contraction</td>
+    <td>0.090835190210335</td>
+    <td>ACTA2;MYL9;RAMP1</td>
+  </tr>
+  
+  <tr>
+    <td>Human papillomavirus infection</td>
+    <td>0.1511244453826266</td>
+    <td>PDGFRB;JAG1;COL4A1;THBS2</td>
+  </tr>
+  
+</table>
+
+
+<h2>Gene Regulatory Network</h2>
+<p>The inferred GRN edge list has been saved to <code>grn_results/grn_edges.csv</code>, detailing regulatory interactions between transcription factors and their target genes.</p>
+
+<p><strong>Final Data:</strong> See <code>results/</code> folder for CSV exports.</p>
+
+</body>
+</html>
